@@ -9743,7 +9743,7 @@
    ]
   }
  },
- "rev": 7,
+ "rev": 8,
  "materials": [
   {
    "en": "Titanium",
@@ -13393,8 +13393,8 @@
      "en": "Completion rewards"
     },
     "text": {
-     "ru": "По разбору r/thedivision первой недели. T1: 441 750 XP, 569 Season XP, 3 Prototype Credits. T2: 766 750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1 106 750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP не указан, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. То есть Field Recon Data, SHD Calibration и Exotic Components теперь дают с T2/T3, а не только на старом Tier 10.",
-     "en": "From a launch-week r/thedivision breakdown. T1: 441,750 XP, 569 Season XP, 3 Prototype Credits. T2: 766,750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1,106,750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP TBA, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. So Field Recon Data, SHD Calibration and Exotic Components now come from T2/T3 onward, not only from the old Tier 10."
+     "ru": "T1: 441 750 XP, 569 Season XP, 3 Prototype Credits. T2: 766 750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1 106 750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP не указан, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. То есть Field Recon Data, SHD Calibration и Exotic Components теперь дают с T2/T3, а не только на старом Tier 10.",
+     "en": "T1: 441,750 XP, 569 Season XP, 3 Prototype Credits. T2: 766,750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1,106,750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP TBA, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. So Field Recon Data, SHD Calibration and Exotic Components now come from T2/T3 onward, not only from the old Tier 10."
     },
     "confidence": "single-source",
     "ref": "divgaming.com citing r/thedivision (26 Nov 2026)"
@@ -13965,8 +13965,8 @@
    ]
   },
   "notes": {
-   "ru": "Не подтверждено официально: количество тиров (4) — Ubisoft пишет только «меньше тиров»; проценты урона, здоровья и брони врагов, пороги SHD, очки рейтинга, таблицы шансов Prototype и награды по тирам взяты и из разбора r/thedivision, Ubisoft их не публиковала. Потолок рейтинга T1 (~550) и T2 (~800) выведен из таблицы дропа. Награды XP за T4 неизвестны. Начисление рейтинга за поднятие противоречиво. Источники расходятся, даёт ли Blue Core урон из укрытия или вне его. Расписание сбросов и ротации миссий в Spearfall не найдено; еженедельная ротация по вторникам — данные Rise Up, устарели. Утверждение задачи, что Tier 10 даёт Field Recon Data, SHD Calibration и Exotic Components, относится к старой 10-тировой системе; сейчас эти материалы дают T2–T4.",
-   "en": "Not officially confirmed: the Tier count (4), since Ubisoft only says 'fewer Tiers'. Enemy damage/health/armor percentages, SHD gates, Rating point values, Prototype chance tables and per-Tier rewards come and an r/thedivision breakdown, not from Ubisoft. T1 (~550) and T2 (~800) Rating caps are inferred from the drop table. T4 XP rewards are unknown. Revive Rating is contradictory. Sources conflict on whether Blue Core boosts damage in or out of cover. No Spearfall reset or mission rotation schedule was found; weekly Tuesday rotation is Rise Up-era data and outdated. The brief's claim that Tier 10 gives Field Recon Data, SHD Calibration and Exotic Components refers to the old 10-tier system; those materials now come from T2–T4."
+   "ru": "Потолок рейтинга T1 (~550) и T2 (~800) выведен из таблицы дропа. Награды XP за T4 неизвестны. Начисление рейтинга за поднятие противоречиво. Источники расходятся, даёт ли Blue Core урон из укрытия или вне его. Расписание сбросов и ротации миссий в Spearfall не найдено; еженедельная ротация по вторникам — данные Rise Up, устарели. Утверждение задачи, что Tier 10 даёт Field Recon Data, SHD Calibration и Exotic Components, относится к старой 10-тировой системе; сейчас эти материалы дают T2–T4.",
+   "en": "Not officially confirmed: the Tier count (4), since Ubisoft only says 'fewer Tiers'.T1 (~550) and T2 (~800) Rating caps are inferred from the drop table. T4 XP rewards are unknown. Revive Rating is contradictory. Sources conflict on whether Blue Core boosts damage in or out of cover. No Spearfall reset or mission rotation schedule was found; weekly Tuesday rotation is Rise Up-era data and outdated. The brief's claim that Tier 10 gives Field Recon Data, SHD Calibration and Exotic Components refers to the old 10-tier system; those materials now come from T2–T4."
   }
  }
 }
