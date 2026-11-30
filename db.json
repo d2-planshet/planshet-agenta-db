@@ -9419,7 +9419,7 @@
    ]
   }
  },
- "rev": 3,
+ "rev": 4,
  "materials": [
   {
    "en": "Titanium",
@@ -9465,13 +9465,15 @@
   },
   {
    "en": "Receiver Components",
-   "ru": "Компоненты ствольной коробки",
-   "farm_ru": ""
+   "ru": "Детали приемника",
+   "farm_ru": "",
+   "cap": 9999
   },
   {
    "en": "Protective Fabric",
    "ru": "Защитная ткань",
-   "farm_ru": ""
+   "farm_ru": "",
+   "cap": 9999
   },
   {
    "en": "SHD Calibration",
