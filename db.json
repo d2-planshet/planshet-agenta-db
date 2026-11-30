@@ -10061,7 +10061,7 @@
    ]
   }
  },
- "rev": 10,
+ "rev": 11,
  "materials": [
   {
    "en": "Titanium",
@@ -14281,10 +14281,6 @@
     "For cap attempts, pick easy missions (Lincoln Memorial, DCD Headquarters, Bank Headquarters) and avoid DARPA Research Labs.",
     "Bank SHD levels ahead of time for T2–T4: 250 / 500 / 1,000."
    ]
-  },
-  "notes": {
-   "ru": "Потолок рейтинга T1 (~550) и T2 (~800) выведен из таблицы дропа. Награды XP за T4 неизвестны. Начисление рейтинга за поднятие противоречиво. Источники расходятся, даёт ли Blue Core урон из укрытия или вне его. Расписание сбросов и ротации миссий в Spearfall не найдено; еженедельная ротация по вторникам — данные Rise Up, устарели. Утверждение задачи, что Tier 10 даёт Field Recon Data, SHD Calibration и Exotic Components, относится к старой 10-тировой системе; сейчас эти материалы дают T2–T4.",
-   "en": "Not officially confirmed: the Tier count (4), since Ubisoft only says 'fewer Tiers'.T1 (~550) and T2 (~800) Rating caps are inferred from the drop table. T4 XP rewards are unknown. Revive Rating is contradictory. Sources conflict on whether Blue Core boosts damage in or out of cover. No Spearfall reset or mission rotation schedule was found; weekly Tuesday rotation is Rise Up-era data and outdated. The brief's claim that Tier 10 gives Field Recon Data, SHD Calibration and Exotic Components refers to the old 10-tier system; those materials now come from T2–T4."
   }
  }
 }
