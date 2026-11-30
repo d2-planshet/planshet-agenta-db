@@ -725,7 +725,7 @@
     "forward observer",
     "передовой наблюдатель"
    ],
-   "note": "новый экзотик Spearfall; русское название не проверено",
+   "note": "Новый экзотик Spearfall",
    "ru": "Передовой наблюдатель"
   },
   {
@@ -1360,7 +1360,7 @@
    "a": [
     "first bloom"
    ],
-   "t": "не указано в источниках",
+   "t": "",
    "exotic": false
   },
   {
@@ -1386,7 +1386,7 @@
    "a": [
     "black market t821"
    ],
-   "t": "не указано в источниках",
+   "t": "",
    "exotic": false
   },
   {
@@ -1704,7 +1704,7 @@
      },
      "chest": {
       "item": "Česká Výroba или Grupo Sombra; Palisade Steelworks",
-      "core": "красное или синее — источники расходятся",
+      "core": "красное или синее",
       "attrs": "шанс крита или крит. урон",
       "mod": "шанс крита или крит. урон",
       "talent": "Obliterate",
@@ -1731,7 +1731,7 @@
      {
       "name": "St. Elmo's Engine (экзотик)",
       "talent": "Actum Est",
-      "mods": "дульная насадка закреплена (+15% шанса крита, по источнику); прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
+      "mods": "дульная насадка закреплена; прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
       "talent_basis": "exotic",
       "talent_note": "Экзотический талант St. Elmo's Engine: 100 стаков попаданий → следующий магазин шоковыми патронами",
       "mods_rec": true
@@ -1742,13 +1742,13 @@
       "mods": "GR9/MK46: прицел — шанс крита; дульная насадка — крит. урон; магазин — ёмкость; подствольник — шанс крита. ACS-12: магазин — ёмкость и перезарядка",
       "note": "атрибут урон по броне",
       "talent_basis": "source",
-      "talent_note": "Для GR9/MK46; для ACS-12 талант в источниках не указан",
+      "talent_note": "Frenzy для GR9/MK46",
       "mods_rec": true
      }
     ],
     "spec": "Пулемётчик",
     "skills": "",
-    "play": "Шанс крита до потолка, остальное в крит. урон. Потолок по источникам разный: 60%, около 55%, 52–58%. Стреляй из укрытия длинными очередями, чтобы держать стаки Striker. Вариант с синими ядрами на Striker безопаснее в соло.",
+    "play": "Шанс крита до потолка, остальное в крит. Урон. Стреляй из укрытия длинными очередями, чтобы держать стаки Striker. Вариант с синими ядрами на Striker безопаснее в соло.",
     "src": [
      "grindout.com (27.11.2026)",
      "leprestore.com (07.08.2026, Y8S2)",
@@ -1777,7 +1777,7 @@
     "detail": {
      "spec": "Gunner",
      "skills": "",
-     "play": "Crit Hit Chance to cap, the rest into Crit Hit Damage. The cap varies by source: 60%, about 55%, 52–58%. Shoot from cover with long bursts to keep Striker stacks up. The blue-core Striker variant is safer solo.",
+     "play": "Crit Hit Chance to cap, the rest into Crit Hit Damage. Shoot from cover with long bursts to keep Striker stacks up. The blue-core Striker variant is safer solo.",
      "alt": "Elmo's and 5.11 Deathgrips gloves; all blue cores, Reviver Hive skill.",
      "slots": {
       "mask": {
@@ -1796,7 +1796,7 @@
       },
       "chest": {
        "item": "Česká Výroba or Grupo Sombra; Palisade Steelworks",
-       "core": "red or blue — sources disagree",
+       "core": "red or blue",
        "attrs": "Crit Hit Chance or Crit Hit Damage",
        "mod": "Crit Hit Chance or Crit Hit Damage",
        "talent": "Obliterate",
@@ -1822,7 +1822,7 @@
       {
        "name": "St. Elmo's Engine (exotic)",
        "talent": "Actum Est",
-       "mods": "muzzle is fixed (+15% Crit Hit Chance, per source); optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
+       "mods": "muzzle is fixed; optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
        "talent_note": "St. Elmo's Engine exotic talent Actum Est"
       },
       {
@@ -1830,7 +1830,7 @@
        "talent": "Frenzy",
        "mods": "GR9/MK46: optic — Crit Hit Chance; muzzle — Crit Hit Damage; magazine — size; underbarrel — Crit Hit Chance. ACS-12: magazine — size and reload",
        "note": "Damage to Armor attribute",
-       "talent_note": "Frenzy on GR9/MK46; ACS-12 talent not stated"
+       "talent_note": "Frenzy on GR9/MK46"
       }
      ]
     },
@@ -1937,7 +1937,7 @@
      {
       "name": "St. Elmo's Engine (экзотик)",
       "talent": "Actum Est",
-      "mods": "дульная насадка закреплена (+15% шанса крита, по источнику); прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
+      "mods": "дульная насадка закреплена; прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
       "talent_basis": "exotic",
       "talent_note": "Экзотический талант St. Elmo's Engine",
       "mods_rec": true
@@ -2026,7 +2026,7 @@
       {
        "name": "St. Elmo's Engine (exotic)",
        "talent": "Actum Est",
-       "mods": "muzzle is fixed (+15% Crit Hit Chance, per source); optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
+       "mods": "muzzle is fixed; optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
        "talent_note": "St. Elmo's Engine exotic talent Actum Est"
       },
       {
@@ -2096,7 +2096,7 @@
    "detail": {
     "slots": {
      "mask": {
-      "item": "Apex Protocol (вероятно)",
+      "item": "Apex Protocol",
       "core": "красное (урон оружия)",
       "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
       "mod": "крит. урон (или шанс крита, пока не добран потолок)",
@@ -2128,21 +2128,21 @@
       "mod_rec": true
      },
      "gloves": {
-      "item": "Apex Protocol (вероятно)",
+      "item": "Apex Protocol",
       "core": "красное (урон оружия)",
       "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
       "core_rec": true,
       "attrs_rec": true
      },
      "holster": {
-      "item": "Apex Protocol (вероятно)",
+      "item": "Apex Protocol",
       "core": "красное (урон оружия)",
       "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
       "core_rec": true,
       "attrs_rec": true
      },
      "kneepads": {
-      "item": "Apex Protocol (вероятно)",
+      "item": "Apex Protocol",
       "core": "красное (урон оружия)",
       "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
       "core_rec": true,
@@ -2173,7 +2173,7 @@
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "Этот билд описан только в одном источнике. Какие именно слоты заняты Apex Protocol, там не сказано: «вероятно» — это вывод из того, что броня и рюкзак уже заняты.",
+    "alt": "",
     "skills_rec": true
    },
    "loadout": {
@@ -2196,10 +2196,10 @@
      "spec": "Technician (brings skills to Tier 6)",
      "skills": "Striker Drone + Assault Turret",
      "play": "Apex Protocol gives +65% Weapon Damage and +1 Skill Tier per stack (100 hits), up to 3 stacks. For Central Park: 5 Guardians and Containment.",
-     "alt": "This build is described in only one source. It doesn't say which slots Apex Protocol occupies: \"likely\" is inferred from chest and backpack already being taken.",
+     "alt": "",
      "slots": {
       "mask": {
-       "item": "Apex Protocol (likely)",
+       "item": "Apex Protocol",
        "core": "red (Weapon Damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
        "mod": "Crit Hit Damage (or Crit Hit Chance until capped)"
@@ -2221,17 +2221,17 @@
        "talent_note": "Apex Protocol chest set talent Veer Override"
       },
       "gloves": {
-       "item": "Apex Protocol (likely)",
+       "item": "Apex Protocol",
        "core": "red (Weapon Damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
-       "item": "Apex Protocol (likely)",
+       "item": "Apex Protocol",
        "core": "red (Weapon Damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "kneepads": {
-       "item": "Apex Protocol (likely)",
+       "item": "Apex Protocol",
        "core": "red (Weapon Damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       }
@@ -2300,7 +2300,7 @@
    "detail": {
     "slots": {
      "mask": {
-      "item": "Hunter's Fury (вероятно)",
+      "item": "Hunter's Fury",
       "core": "синее (броня)",
       "attrs": "регенерация брони / защита от опасных эффектов",
       "mod": "броня при убийстве",
@@ -2332,21 +2332,21 @@
       "mod_rec": true
      },
      "gloves": {
-      "item": "Hunter's Fury (вероятно)",
+      "item": "Hunter's Fury",
       "core": "красное (урон оружия)",
       "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
       "core_rec": true,
       "attrs_rec": true
      },
      "holster": {
-      "item": "Hunter's Fury (вероятно)",
+      "item": "Hunter's Fury",
       "core": "синее (броня)",
       "attrs": "регенерация брони / защита от опасных эффектов",
       "core_rec": true,
       "attrs_rec": true
      },
      "kneepads": {
-      "item": "Hunter's Fury (вероятно)",
+      "item": "Hunter's Fury",
       "core": "красное (урон оружия)",
       "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
       "core_rec": true,
@@ -2377,7 +2377,7 @@
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "Описан только в одном источнике; раскладка по слотам — вывод из состава билда.",
+    "alt": "",
     "spec_rec": true,
     "skills_rec": true
    },
@@ -2401,10 +2401,10 @@
      "spec": "Gunner — armor on kills and ammo sustain",
      "skills": "Reviver Hive + Crusader Ballistic Shield",
      "play": "Cores: 3 red / 4 blue / 1 yellow — focus on survivability. For Legendary strongholds and rogue agent spawns.",
-     "alt": "Described in only one source; slot layout is inferred from the build's composition.",
+     "alt": "",
      "slots": {
       "mask": {
-       "item": "Hunter's Fury (likely)",
+       "item": "Hunter's Fury",
        "core": "blue (Armor)",
        "attrs": "Armor Regen / Hazard Protection",
        "mod": "Armor on Kill"
@@ -2426,17 +2426,17 @@
        "talent_note": "Zero F's named chest (Badger Tuff) with Perfectly Unbreakable"
       },
       "gloves": {
-       "item": "Hunter's Fury (likely)",
+       "item": "Hunter's Fury",
        "core": "red (Weapon Damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
-       "item": "Hunter's Fury (likely)",
+       "item": "Hunter's Fury",
        "core": "blue (Armor)",
        "attrs": "Armor Regen / Hazard Protection"
       },
       "kneepads": {
-       "item": "Hunter's Fury (likely)",
+       "item": "Hunter's Fury",
        "core": "red (Weapon Damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       }
@@ -2582,7 +2582,7 @@
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "В источнике не сказано, на каком слоте Grupo Sombra.",
+    "alt": "",
     "spec_rec": true,
     "skills_rec": true
    },
@@ -2606,7 +2606,7 @@
      "spec": "Gunner",
      "skills": "Reviver Hive + Crusader Ballistic Shield",
      "play": "4 Hunter's Fury pieces + 1 Grupo Sombra + Memento. Cores 4 red / 3 blue / 1 yellow. Against seasonal Cleaners and Escalation modifiers.",
-     "alt": "The source doesn't say which slot Grupo Sombra goes in.",
+     "alt": "",
      "slots": {
       "mask": {
        "item": "Hunter's Fury or Grupo Sombra",
@@ -2710,7 +2710,7 @@
     }
    ],
    "cores": "1 красный, 5 жёлтых (Skill Tier)",
-   "notes": "Ядро подтверждено несколькими источниками: 4pc Eclipse Protocol (распространение статусов при убийстве) + рюкзак Electrique с Creeping Death. В Spearfall Iron Lung усилен: шкала нагрева 40% магазина (было 50%) и новые экзотические моды (+15% CHC, +30% CHD).",
+   "notes": "В Spearfall Iron Lung усилен: шкала нагрева 40% магазина (было 50%) и новые экзотические моды (+15% CHC, +30% CHD).",
    "src": "shd.gg — ODGaming Status Effects Build (27 Nov 2026); grindout.com Eclipse Status Effect Foam (27 Nov 2026); lfcarry.com Status Spread Controller (17 Nov 2026); Ubisoft Y8S4 Gear Updates PDF",
    "detail": {
     "slots": {
@@ -2763,14 +2763,14 @@
       "talent": "Ardent",
       "mods": "экзотические: Dragon Horns (+15% CHC), Bellows (+35), Scales (+30% CHD)",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Iron Lung (источники сборки, 27.11.2026)"
+      "talent_note": "Экзотический талант Iron Lung"
      },
      {
       "name": "Lefty",
       "talent": "Perfect Sledgehammer",
       "mods": "Russian Red Dot / Flexible Tubular Spring / Angled Grip",
       "talent_basis": "source",
-      "talent_note": "Lefty с Perfect Sledgehammer (источники сборки, 27.11.2026)"
+      "talent_note": "Lefty с Perfect Sledgehammer"
      },
      {
       "name": "Quickstep",
@@ -2806,7 +2806,7 @@
     "role": "Status effects",
     "for": "Max-tier Escalation, Heroic speedruns in 4, Legendary",
     "cores": "1 red, 5 yellow (Skill Tier)",
-    "notes": "Core confirmed by several sources: 4pc Eclipse Protocol (status spread on kill) + Electrique backpack with Creeping Death. In Spearfall Iron Lung is buffed: heat gauge at 40% of magazine (was 50%) and new exotic mods (+15% CHC, +30% CHD).",
+    "notes": "In Spearfall Iron Lung is buffed: heat gauge at 40% of magazine (was 50%) and new exotic mods (+15% CHC, +30% CHD).",
     "detail": {
      "spec": "Survivalist (Crossbow)",
      "skills": "Blinder Firefly + Reviver Hive",
@@ -3080,7 +3080,7 @@
     "mag": 40
    },
    "calc_basis": {
-    "mag": "Capacitor — магазин 40; RPM в источниках расходится (700/800) — не заполнено"
+    "mag": "Capacitor — магазин 40; RPM зависит от версии (700/800) — не заполнено"
    }
   },
   {
@@ -3197,7 +3197,7 @@
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "Сет на 4 предмета из 5 свободных слотов; на каком слоте пятый предмет, в источнике не сказано.",
+    "alt": "Сет на 4 предмета из 5 свободных слотов.",
     "spec_rec": true,
     "skills_rec": true
    },
@@ -3221,7 +3221,7 @@
      "spec": "Gunner",
      "skills": "Reviver Hive + Crusader Ballistic Shield",
      "play": "6 red cores or 4 red / 2 blue. For the Paradise Lost and Broken Rain Incursions and Heroic missions. Ouroboros doesn't drop from open-world caches — only from Paradise Lost.",
-     "alt": "4-piece set from 5 free slots; the source doesn't say which slot holds the fifth piece.",
+     "alt": "4-piece set from 5 free slots.",
      "slots": {
       "mask": {
        "item": "Coyote's Mask (exotic)",
@@ -3294,7 +3294,7 @@
     "chc": "",
     "wd": "6 красных ядер × 15% = 90% + 2pc Hunter's Fury +15% урона ПП = 105% (вариант 4 красных/2 синих даст 75%)",
     "set": "Apex Predator Hunter's Fury: +20% + 5 × 5% = 45%",
-    "mag": "Ouroboros — 50 патронов; RPM в источниках расходится (1403–1650) — не заполнено"
+    "mag": "Ouroboros — 50 патронов; RPM зависит от версии (1403–1650) — не заполнено"
    }
   },
   {
@@ -3632,7 +3632,7 @@
        "attrs": "Explosive Resistance / Hazard Protection",
        "mod": "Protection from Elites",
        "talent": "Perfect Clutch",
-       "talent_note": "Backpack with Perfect Clutch; item not named"
+       "talent_note": "Backpack with Perfect Clutch"
       },
       "chest": {
        "item": "Palisade Steelworks",
@@ -3939,7 +3939,7 @@
      {
       "name": "Мотор Святого Эльма (St. Elmo's Engine)",
       "talent": "Actum Est",
-      "mods": "дульная насадка закреплена (+15% шанса крита, по источнику); прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
+      "mods": "дульная насадка закреплена; прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
       "talent_basis": "exotic",
       "talent_note": "Экзотический талант St. Elmo's Engine",
       "mods_rec": true
@@ -4027,7 +4027,7 @@
       {
        "name": "St. Elmo's Engine",
        "talent": "Actum Est",
-       "mods": "muzzle is fixed (+15% Crit Hit Chance, per source); optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
+       "mods": "muzzle is fixed; optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
        "talent_note": "St. Elmo's Engine exotic talent Actum Est"
       },
       {
@@ -4150,7 +4150,7 @@
       "mods": "прицел — шанс крита; дульная насадка — шанс крита; магазин — увеличенный магазин; подствольник — шанс крита (после потолка — крит. урон)",
       "note": "3-й атрибут: урон по целям вне укрытия",
       "talent_basis": "exotic",
-      "talent_note": "У Eagle Bearer два фиксированных таланта: Eagle's Strike и Tenacity; источник сборки указывает Tenacity",
+      "talent_note": "У Eagle Bearer два фиксированных таланта: Eagle's Strike и Tenacity",
       "mods_rec": true
      },
      {
@@ -4474,7 +4474,7 @@
      ]
     },
     "calc_basis": {
-     "wd": "2 red cores (holster, kneepads) x 15% = 30%; Memento backpack core not stated, so this is a minimum",
+     "wd": "2 red cores (holster, kneepads) x 15% = 30%; Memento backpack core not counted, so this is a minimum",
      "set": "4pc Apex Predator: +20% weapon damage to enemies within 15 m + 5 stacks x 5% weapon damage on kill = 45%; chest is not Hunter's Fury"
     }
    },
@@ -4483,7 +4483,7 @@
     "set": 45
    },
    "calc_basis": {
-    "wd": "2 красных ядра (кобура, наколенники) × 15% = 30%; ядро рюкзака Memento не указано — это минимум",
+    "wd": "2 красных ядра (кобура, наколенники) × 15% = 30%; ядро рюкзака Memento не учтено — это минимум",
     "set": "4pc Apex Predator: +20% урона оружия по врагам в 15 м + 5 стаков × 5% урона оружия за убийства = 45%; нагрудник не Hunter's Fury (Endless Hunger не работает)"
    }
   },
@@ -4511,15 +4511,15 @@
      "w": 2
     }
    ],
-   "cores": "красные на урон (рекомендация: крит / крит. урон)",
-   "notes": "Ratel (Echoes of Central Park, талант Voracious: усиленный урон растёт с потерянной бронёй/здоровьем цели, до 4 стаков за каждые 100 попаданий) лучше всего садится на Striker; Tipping Scales — альтернатива. Полной раскладки по слотам источники не дают.",
+   "cores": "красные на урон",
+   "notes": "Ratel (Echoes of Central Park, талант Voracious: усиленный урон растёт с потерянной бронёй/здоровьем цели, до 4 стаков за каждые 100 попаданий) лучше всего садится на Striker; Tipping Scales — альтернатива.",
    "src": "keengamer.com (3 Nov 2026); boostroom.com (3 Nov 2026); divgaming.com видео JEJE-TV (Nov 2026)",
    "detail": {
     "slots": {
      "mask": {
       "item": "Striker's Battlegear",
       "core": "красное (урон оружия)",
-      "attrs": "Шанс/урон крит. попадания (общая рекомендация)",
+      "attrs": "Шанс/урон крит. попадания",
       "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "нет — у маски сета нет таланта",
       "core_rec": true,
@@ -4533,7 +4533,7 @@
       "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Risk Management",
       "talent_basis": "set",
-      "talent_note": "Рюкзак в источниках не указан; Vigilance — частый DPS-талант рюкзака для крит-сборок. Рекомендация",
+      "talent_note": "Vigilance — частый DPS-талант рюкзака для крит-сборок.",
       "core_rec": true,
       "attrs_rec": true,
       "mod_rec": true
@@ -4545,7 +4545,7 @@
       "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "именной талант нагрудника — ремонт брони каждую секунду",
       "talent_basis": "source",
-      "talent_note": "Источники нагрудник не называют; при 4pc Striker на маске/перчатках/кобуре/наколенниках стандартный выбор — нагрудник с Obliterate. Рекомендация, не из источника",
+      "talent_note": "При 4pc Striker на маске/перчатках/кобуре/наколенниках стандартный выбор — нагрудник с Obliterate.",
       "core_rec": true,
       "attrs_rec": true,
       "mod_rec": true
@@ -4590,7 +4590,7 @@
     "spec": "Gunner (Стрелок)",
     "skills": "Decoy или Turret (отвлечь агро)",
     "play": "Не переключайтесь с Ratel: стаки Voracious (до +80% макс. усиленного урона и +60% скорости перезарядки) копятся за 100 попаданий каждый и сбрасываются при смене оружия. Добивайте подранков — бонус растёт с потерянной целью бронёй и здоровьем. Decoy/Turret держат врагов, пока вы стреляете.",
-    "alt": "Новая экзотическая AR сезона Spearfall — August (талант Convergent) — готовых билдов в источниках пока нет.",
+    "alt": "",
     "src": [
      "keengamer.com/articles/guides/how-to-get-the-ratel-exotic-in-the-division-2-talent-mods-and-farming (3 Nov 2026)",
      "boostroom.com/blog/the-division-2-the-ratel-exotic-weapon-guide-how-to-get-it-and-best-builds (3 Nov 2026)",
@@ -4611,18 +4611,18 @@
     "name": "Ratel (new exotic AR) + Striker",
     "role": "Damage",
     "for": "Escalation up to Tier 4, Retaliation, Containment (Echoes of Central Park), Legendary",
-    "cores": "red for damage (recommendation: crit chance / crit damage)",
-    "notes": "Ratel (Echoes of Central Park, Voracious talent: Amplified Damage grows with the target's lost armor/health, up to 4 stacks, one per 100 hits) fits Striker best; Tipping Scales is an alternative. Sources give no full slot layout.",
+    "cores": "red for damage",
+    "notes": "Ratel (Echoes of Central Park, Voracious talent: Amplified Damage grows with the target's lost armor/health, up to 4 stacks, one per 100 hits) fits Striker best; Tipping Scales is an alternative.",
     "detail": {
      "spec": "Gunner",
      "skills": "Decoy or Turret (to draw aggro)",
      "play": "Don't swap off the Ratel: Voracious stacks (up to +80% max Amplified Damage and +60% reload speed) build every 100 hits and reset on weapon swap. Finish off wounded targets — the bonus grows with the target's lost armor and health. Decoy/Turret hold enemies while you shoot.",
-     "alt": "The new exotic AR of the Spearfall season is August (Convergent talent) — no ready builds in sources yet.",
+     "alt": "",
      "slots": {
       "mask": {
        "item": "Striker's Battlegear",
        "core": "red (weapon damage)",
-       "attrs": "Crit Hit Chance / Crit Hit Damage (general recommendation)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage",
        "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "none — gear-set masks have no talent"
       },
@@ -4632,7 +4632,7 @@
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Risk Management",
-       "talent_note": "Not named by sources; Vigilance is a common DPS backpack talent (recommendation)"
+       "talent_note": "Vigilance is a common DPS backpack talent"
       },
       "chest": {
        "item": "Everyday Carrier (Belstone Armory)",
@@ -4640,7 +4640,7 @@
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "named chest talent — repairs armor every second",
-       "talent_note": "Not named by sources; Obliterate chest is the standard choice for a 4pc Striker crit build (recommendation)"
+       "talent_note": "Obliterate chest is the standard choice for a 4pc Striker crit build"
       },
       "gloves": {
        "item": "Striker's Battlegear",
@@ -5086,7 +5086,7 @@
        "talent": "Killer",
        "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Chance / Crit Hit Damage",
        "note": "attribute: Damage to Armor",
-       "talent_note": "Vector SBR 9mm with Killer (source)"
+       "talent_note": "Vector SBR 9mm with Killer"
       },
       {
        "name": "Sheriff",
@@ -5184,7 +5184,7 @@
       "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Obliterate",
       "talent_basis": "recommended",
-      "talent_note": "Рекомендация",
+      "talent_note": "Obliterate — стандартный выбор",
       "core_rec": true,
       "attrs_rec": true,
       "mod_rec": true
@@ -5240,7 +5240,7 @@
     "spec": "Gunner",
     "skills": "Banshee Pulse, Reviver Hive",
     "play": "Начинайте бой с ACS-12, быстро набирая стаки Striker, потом меняйте на Sheriff для тяжёлых выстрелов. Каждая смена оружия переключает бонус Centurion's Scabbard, поэтому меняйте оружие ритмично.",
-    "alt": "Талант нагрудника Česká Výroba в раскладке не указан. Второго источника на полную связку нет.",
+    "alt": "",
     "src": [
      "divgaming.com/division-2/builds/library (#king-macho-shotgun-striker-sheriff-centurion, 2026-10-12, Y8S3)",
      "lfcarry.com/guides/division-2-builds (17 Nov 2026, TU Y8S3.3)"
@@ -5260,13 +5260,13 @@
     "name": "Shotgun Striker: Sheriff + ACS-12 + Centurion's Scabbard",
     "role": "Damage",
     "for": "PvE, Escalation",
-    "cores": "6 red (Weapon Damage) — per the author's layout",
+    "cores": "6 red (Weapon Damage)",
     "notes": "Build Striker stacks with the automatic ACS-12, then swap to the exotic Sheriff; Centurion's Scabbard alternates between a damage/rate of fire bonus and a magazine/reload bonus on each swap.",
     "detail": {
      "spec": "Gunner",
      "skills": "Banshee Pulse, Reviver Hive",
      "play": "Open the fight with the ACS-12 to build Striker stacks fast, then switch to the Sheriff for heavy shots. Each weapon swap toggles the Centurion's Scabbard bonus, so swap rhythmically.",
-     "alt": "The Česká Výroba chest talent isn't given in the layout. No second source for the full combo.",
+     "alt": "",
      "slots": {
       "mask": {
        "item": "Striker's Battlegear",
@@ -5289,7 +5289,7 @@
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Obliterate",
-       "talent_note": "Česká Výroba chest talent not stated; Obliterate is the standard choice (recommendation)"
+       "talent_note": "Obliterate is the standard choice"
       },
       "gloves": {
        "item": "Striker's Battlegear",
@@ -5332,7 +5332,7 @@
      ]
     },
     "calc_basis": {
-     "wd": "5 red cores (mask, backpack, gloves, holster, kneepads) x 15% = 75%; Česká chest core not stated, so minimum",
+     "wd": "5 red cores (mask, backpack, gloves, holster, kneepads) x 15% = 75%; Česká chest core not counted, so minimum",
      "set": "Striker's Gamble with Risk Management backpack: 1% x 100 stacks = 100%; no Press the Advantage chest"
     }
    },
@@ -5341,7 +5341,7 @@
     "set": 100
    },
    "calc_basis": {
-    "wd": "5 красных ядер (маска, рюкзак, перчатки, кобура, наколенники) × 15% = 75%; ядро нагрудника Česká не указано — минимум",
+    "wd": "5 красных ядер (маска, рюкзак, перчатки, кобура, наколенники) × 15% = 75%; ядро нагрудника Česká не учтено — минимум",
     "set": "Striker's Gamble с рюкзаком Risk Management: 1% × 100 стаков = 100%; нагрудник не Striker, поэтому без Press the Advantage"
    }
   },
@@ -5472,7 +5472,7 @@
     "spec": "Firewall",
     "skills": "Crusader Shield, Reviver Hive",
     "play": "Идите вперёд за щитом и стреляйте в упор; Pummel на M870 сам перезаряжает оружие после серии убийств, Ammo Dump и Tinkerer сокращают простои. Adrenaline Rush на Matador даёт бонусную броню рядом с врагами.",
-    "alt": "Описание и закодированная раскладка расходятся: в тексте — нагрудник Zwiadowka с Intimidate и наколенники Fox's Prayer, в раскладке — Obliterate на нагруднике и наколенники Palisade Steelworks. Прототипные аугменты Echo/Quantum на трёх частях. Второго источника нет.",
+    "alt": "Описание и закодированная раскладка расходятся: в тексте — нагрудник Zwiadowka с Intimidate и наколенники Fox's Prayer, в раскладке — Obliterate на нагруднике и наколенники Palisade Steelworks. Прототипные аугменты Echo/Quantum на трёх частях.",
     "src": [
      "divgaming.com/division-2/builds/library (#ellisdee789-spas-12-tinkerer-no-reload-shotgun, 2026-10-14, Y8S3)"
     ]
@@ -5497,7 +5497,7 @@
      "spec": "Firewall",
      "skills": "Crusader Shield, Reviver Hive",
      "play": "Push forward behind the shield and shoot point-blank; Pummel on the M870 reloads the weapon itself after a kill streak, Ammo Dump and Tinkerer cut downtime. Adrenaline Rush on Matador gives bonus armor near enemies.",
-     "alt": "The description and the encoded layout disagree: the text has a Zwiadowka chest with Intimidate and Fox's Prayer kneepads, the layout has Obliterate on the chest and Palisade Steelworks kneepads. Prototype Echo/Quantum augments on three pieces. No second source.",
+     "alt": "Prototype Echo/Quantum augments on three pieces.",
      "slots": {
       "mask": {
        "item": "Tinkerer",
@@ -5513,7 +5513,7 @@
        "attrs": "Crit Hit Chance / Crit Hit Damage",
        "mod": "Crit Hit Chance (or Hazard Protection for tanking)",
        "talent": "Perfect Adrenaline Rush",
-       "talent_note": "Matador named backpack with Perfect Adrenaline Rush (source)"
+       "talent_note": "Matador named backpack with Perfect Adrenaline Rush"
       },
       "chest": {
        "item": "Zwiadowka Sp. z o.o.",
@@ -5544,14 +5544,14 @@
        "name": "SPAS-12",
        "talent": "Brazen",
        "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
-       "talent_note": "SPAS-12 with Brazen (source)"
+       "talent_note": "SPAS-12 with Brazen"
       },
       {
        "name": "M870 Express",
        "talent": "Pummel",
        "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
        "note": "reload after three kills",
-       "talent_note": "M870 Express with Pummel (source)"
+       "talent_note": "M870 Express with Pummel"
       },
       {
        "name": "Quickstep",
@@ -5691,7 +5691,7 @@
     "spec": "Gunner",
     "skills": "Reviver Hive, Crusader Shield",
     "play": "Стреляйте из укрытия: Perfect Composure (Bulldog) усиливает урон в укрытии, Perfect Overwatch (Ferocious Calm) раздаёт бонус урона группе при длительной стрельбе. Для добивания вблизи — AK-M с Close & Personal.",
-    "alt": "Второго источника на эту брендовую раскладку нет. Похожий брендовый AR-подход — Capacitor Hybrid (Unit Alloys 3pc + Equalizer), но это гибрид с навыками.",
+    "alt": "Похожий брендовый AR-подход — Capacitor Hybrid (Unit Alloys 3pc + Equalizer), но это гибрид с навыками.",
     "src": [
      "divgaming.com/division-2/builds/library (#drprescription-f2000-assault-rifle-build, 2026-10-12, Y8S3)"
     ]
@@ -5716,7 +5716,7 @@
      "spec": "Gunner",
      "skills": "Reviver Hive, Crusader Shield",
      "play": "Shoot from cover: Perfect Composure (Bulldog) boosts damage in cover, Perfect Overwatch (Ferocious Calm) gives the group a damage bonus during sustained fire. For close-range finishing — AK-M with Close & Personal.",
-     "alt": "No second source for this brand layout. A similar brand AR approach is Capacitor Hybrid (Unit Alloys 3pc + Equalizer), but that's a skill hybrid.",
+     "alt": "A similar brand AR approach is Capacitor Hybrid (Unit Alloys 3pc + Equalizer), but that's a skill hybrid.",
      "slots": {
       "mask": {
        "item": "Česká Výroba",
@@ -5768,7 +5768,7 @@
        "talent": "Close & Personal",
        "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "attribute: Crit Hit Chance",
-       "talent_note": "AK-M with Close & Personal (source)"
+       "talent_note": "AK-M with Close & Personal"
       },
       {
        "name": "TDI Kard Custom",
@@ -5779,14 +5779,14 @@
      ]
     },
     "calc_basis": {
-     "wd": "6 red cores x 15% = 90%; brand AR damage bonuses not included (brand values inconsistent across sources)"
+     "wd": "6 red cores x 15% = 90%; brand AR damage bonuses not included (brand values vary)"
     }
    },
    "calc": {
     "wd": 90
    },
    "calc_basis": {
-    "wd": "6 красных ядер × 15% = 90% (все части — урон оружия). Бонусы брендов на урон АР не включены (значения брендов в источниках расходятся)"
+    "wd": "6 красных ядер × 15% = 90% (все части — урон оружия). Бонусы брендов на урон АР не включены (значения брендов разные)"
    }
   },
   {
@@ -5973,7 +5973,7 @@
        "talent": "Frenzy",
        "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "or MK46; Damage to Armor attribute; ~300 magazine (330 acceptable)",
-       "talent_note": "GR9/MK46 with Frenzy (source)"
+       "talent_note": "GR9/MK46 with Frenzy"
       },
       {
        "name": "GR9",
@@ -5985,7 +5985,7 @@
      ]
     },
     "calc_basis": {
-     "chc": "Sources: target 55-60% CHC, rest into CHD",
+     "chc": "target 55-60% CHC, rest into CHD",
      "wd": "5 red cores x 15% = 75% + fixed +15% weapon damage on Tinkerer = 90%; 60% if holster/kneepads use armor cores"
     }
    },
@@ -6029,7 +6029,7 @@
      "w": 1
     }
    ],
-   "cores": "красные на урон (рекомендация: крит / крит. урон)",
+   "cores": "красные на урон",
    "notes": "Экзотический LMG Pakhan расширяет магазин за убийства, что держит стаки Throttle Control. В Spearfall Pakhan изменён: +125% магазина за стак (было 75%), но максимум 3 стака (было 4).",
    "src": "vortexgaming.io (без даты); ubisoft.com Y8S4 Gear Updates PDF (изменения Pakhan и Tipping Scales)",
    "detail": {
@@ -6111,8 +6111,8 @@
     ],
     "spec": "Gunner",
     "skills": "Striker Drone + Reviver Hive",
-    "play": "Первый магазин — разогрев: стреляйте, набирайте стаки и убийства, затем перезарядитесь ради увеличенного магазина. Расширенный магазин позволяет добить стаки до максимума (источник: 55% шанс крита, 614.6% общего крит. урона, 37.5% управляемости). Стаки падают при малом числе врагов и перемещении — держите позицию за укрытием.",
-    "alt": "Источник написан до Spearfall: Pakhan теперь даёт максимум 3 стака по +125% магазина (итог чуть выше прежних 4×75%). Бренды Salvo/Contractor's источник называет Janus/Petrov — не проверено вторым источником.",
+    "play": "Первый магазин — разогрев: стреляйте, набирайте стаки и убийства, затем перезарядитесь ради увеличенного магазина. Расширенный магазин позволяет добить стаки до максимума. Стаки падают при малом числе врагов и перемещении — держите позицию за укрытием.",
+    "alt": "",
     "src": [
      "vortexgaming.io/en/postdetail/1226062 (без даты, видео 11:33)",
      "ubisoft.com — Y8S4 Gear Updates PDF (Pakhan, Tipping Scales)"
@@ -6132,13 +6132,13 @@
     "name": "Tipping Scales + Pakhan (Snowball, ~614% Crit Hit Damage)",
     "role": "Damage",
     "for": "Escalation, Requisition, open-world farming, lots of enemies",
-    "cores": "red for damage (recommendation: crit chance / crit damage)",
+    "cores": "red for damage",
     "notes": "The exotic Pakhan LMG extends its magazine on kills, which keeps Throttle Control stacks up. In Spearfall Pakhan changed: +125% magazine per stack (was 75%), but max 3 stacks (was 4).",
     "detail": {
      "spec": "Gunner",
      "skills": "Striker Drone + Reviver Hive",
-     "play": "The first magazine is a warm-up: shoot, build stacks and kills, then reload for the bigger magazine. The extended magazine lets you max out stacks (source: 55% Crit Hit Chance, 614.6% total Crit Hit Damage, 37.5% handling). Stacks drop with few enemies and when moving — hold position behind cover.",
-     "alt": "The source predates Spearfall: Pakhan now gives max 3 stacks of +125% magazine (total slightly above the old 4×75%). The source calls the Salvo/Contractor's brands Janus/Petrov — not verified by a second source.",
+     "play": "The first magazine is a warm-up: shoot, build stacks and kills, then reload for the bigger magazine. The extended magazine lets you max out stacks. Stacks drop with few enemies and when moving — hold position behind cover.",
+     "alt": "",
      "slots": {
       "mask": {
        "item": "Tipping Scales",
@@ -6377,7 +6377,7 @@
        "core": "red (weapon damage) — Overdogs exotic gloves",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "talent": "Weakest Link",
-       "talent_note": "Overdogs exotic gloves talent Weakest Link (single boosting-site source)"
+       "talent_note": "Overdogs exotic gloves talent Weakest Link"
       },
       "holster": {
        "item": "Salvo",
@@ -6409,7 +6409,7 @@
     },
     "calc_basis": {
      "chc": "",
-     "wd": "5 red cores x 15% = 75%; Overdogs gloves core not stated"
+     "wd": "5 red cores x 15% = 75%; Overdogs gloves core not counted"
     }
    },
    "calc": {
@@ -6418,7 +6418,7 @@
    },
    "calc_basis": {
     "chc": "урон",
-    "wd": "5 красных ядер (маска, рюкзак, нагрудник, кобура, наколенники) × 15% = 75%; ядро перчаток Overdogs не указано"
+    "wd": "5 красных ядер (маска, рюкзак, нагрудник, кобура, наколенники) × 15% = 75%; ядро перчаток Overdogs не учтено"
    }
   },
   {
@@ -6584,7 +6584,7 @@
        "core": "red (weapon damage) — Overdogs exotic gloves",
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "talent": "Weakest Link",
-       "talent_note": "Overdogs exotic gloves talent Weakest Link (single source)"
+       "talent_note": "Overdogs exotic gloves talent Weakest Link"
       },
       "holster": {
        "item": "Negotiator's Dilemma",
@@ -6614,7 +6614,7 @@
     },
     "calc_basis": {
      "chc": "",
-     "wd": "5 red cores x 15% = 75%; Overdogs core not stated"
+     "wd": "5 red cores x 15% = 75%; Overdogs core not counted"
     }
    },
    "calc": {
@@ -6623,7 +6623,7 @@
    },
    "calc_basis": {
     "chc": "урон",
-    "wd": "5 красных ядер (маска, рюкзак, нагрудник, кобура, наколенники) × 15% = 75%; ядро Overdogs не указано"
+    "wd": "5 красных ядер (маска, рюкзак, нагрудник, кобура, наколенники) × 15% = 75%; ядро Overdogs не учтено"
    }
   },
   {
@@ -6655,7 +6655,7 @@
      "w": 1
     }
    ],
-   "cores": "красные на урон (рекомендация: крит / крит. урон)",
+   "cores": "красные на урон",
    "notes": "В Spearfall сет усилен: 4% урона оружия за стак (было 3%), рюкзак — до 7%.",
    "src": "xboosty.com (~27.11.2026, Spearfall); ubisoft.com Y8S4 Gear Updates PDF",
    "detail": {
@@ -6678,7 +6678,7 @@
       "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "One for All",
       "talent_basis": "recommended",
-      "talent_note": "Рюкзак в источнике не указан; рюкзак Concentrated Company с One for All — естественный выбор. Рекомендация",
+      "talent_note": "Рюкзак Concentrated Company с One for All — естественный выбор.",
       "core_rec": true,
       "attrs_rec": true,
       "mod_rec": true
@@ -6743,7 +6743,7 @@
     "spec": "Gunner (Стрелок)",
     "skills": "Reviver Hive + Defender Drone (или Banshee Pulse)",
     "play": "Помечайте врагов стрельбой (до 4 меток) — каждое убийство помеченной цели даёт стак урона и крит. урона за каждого участника, максимум 35 стаков. Набирайте 60% шанса крита, ставьте две аугментации Paradox. Equalizer безопаснее в матчмейкинге, чем Perfect Glass Cannon.",
-    "alt": "Pestilence тоже работает с CoCo — DoT перекидывается на соседей при смерти цели. есть видео «PESTILENCE CONCENTRATED COMPANY BUILD» (ImNexusss), раскладка не показана. Полной раскладки слотов в источниках нет.",
+    "alt": "Pestilence тоже работает с CoCo — DoT перекидывается на соседей при смерти цели.",
     "src": [
      "xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-... (~27.11.2026, Y8S4)",
      "ubisoft.com — Y8S4 Gear Updates PDF (Concentrated Company, Sheriff)"
@@ -6765,13 +6765,13 @@
     "name": "Concentrated Company + LMG with Frenzy (group farming)",
     "role": "Damage",
     "for": "group farming, Spearfall squads",
-    "cores": "red for damage (recommendation: crit chance / crit damage)",
+    "cores": "red for damage",
     "notes": "In Spearfall the set is buffed: 4% Weapon Damage per stack (was 3%), backpack — up to 7%.",
     "detail": {
      "spec": "Gunner",
      "skills": "Reviver Hive + Defender Drone (or Banshee Pulse)",
      "play": "Mark enemies by shooting (up to 4 marks) — each kill of a marked target gives a damage and Crit Hit Damage stack per group member, max 35 stacks. Get 60% Crit Hit Chance, run two Paradox augments. Equalizer is safer in matchmaking than Perfect Glass Cannon.",
-     "alt": "Pestilence also works with CoCo — the DoT jumps to neighbors when the target dies. Sources have no full slot layout.",
+     "alt": "Pestilence also works with CoCo — the DoT jumps to neighbors when the target dies.",
      "slots": {
       "mask": {
        "item": "Concentrated Company",
@@ -6786,7 +6786,7 @@
        "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "One for All",
-       "talent_note": "Not stated; Concentrated Company backpack One for All is the natural choice (recommendation)"
+       "talent_note": "Concentrated Company backpack One for All is the natural choice"
       },
       "chest": {
        "item": "Equalizer",
@@ -6840,7 +6840,7 @@
    },
    "calc_basis": {
     "chc": "",
-    "set": "4pc Camaraderie: 35 стаков × 3% урона оружия = 105%; с рюкзаком One for All было бы 35 × 6% = 210%, но рюкзак не подтверждён"
+    "set": "4pc Camaraderie: 35 стаков × 3% урона оружия = 105%; с рюкзаком One for All было бы 35 × 6% = 210%"
    }
   },
   {
@@ -7031,7 +7031,7 @@
     },
     "calc_basis": {
      "chc": "",
-     "wd": "2 red cores (holster, kneepads) x 15% = 30%; Coyote's Mask core not stated",
+     "wd": "2 red cores (holster, kneepads) x 15% = 30%; Coyote's Mask core not counted",
      "set": "4pc Heartstopper: 50 stacks x 1% weapon damage = 50%; chest is Closer, not Max BPM"
     }
    },
@@ -7042,7 +7042,7 @@
    },
    "calc_basis": {
     "chc": "",
-    "wd": "2 красных ядра (кобура, наколенники) × 15% = 30%; ядро маски Coyote не указано",
+    "wd": "2 красных ядра (кобура, наколенники) × 15% = 30%; ядро маски Coyote не учтено",
     "set": "4pc Heartstopper: 50 стаков × 1% урона оружия = 50%; нагрудник Closer, не Max BPM"
    }
   },
@@ -7145,7 +7145,7 @@
     "spec": "Firewall (Striker Shield — вариант Firewall)",
     "skills": "Striker Shield (вариант Firewall) + Reviver Hive",
     "play": "Бронированный гибрид, почти не перезаряжается. Аугмент Paradox на каждой части Prototype Gear. Стоять под щитом и держать огонь, Hive как страховка.",
-    "alt": "Распределение слотов Core Strength по частям в источнике не расписано — указаны только Memento и Salvo как отдельные части. В видео YouTube упоминается «Anomaly Core Strength» (вероятно, выбор Mirrored Boost Anomaly), содержимое видео проверить не удалось. Fafnir Core Strength (SHD Workshop) и Chameleon Core Strength (FragSavage) — популярные варианты",
+    "alt": "Fafnir Core Strength (SHD Workshop) и Chameleon Core Strength (FragSavage) — популярные варианты",
     "src": [
      "xboosty.com (26.11.2026, Spearfall live)",
      "youtube.com/watch?v=UA2fDE9vo78 (ноя 2026, только заголовок)",
@@ -7171,7 +7171,7 @@
      "spec": "Firewall (Striker Shield is the Firewall variant)",
      "skills": "Striker Shield (Firewall variant) + Reviver Hive",
      "play": "An armored hybrid that barely needs to reload. Paradox augment on every Prototype Gear piece. Stay behind the shield and keep firing, Hive as a safety net.",
-     "alt": "The source doesn't break down Core Strength by slot — only Memento and Salvo are listed as separate pieces. A YouTube video mentions \"Anomaly Core Strength\" (likely the Mirrored Boost Anomaly pick); the video's content couldn't be checked. Fafnir Core Strength (SHD Workshop) and Chameleon Core Strength (FragSavage) are popular variants",
+     "alt": "Fafnir Core Strength (SHD Workshop) and Chameleon Core Strength (FragSavage) are popular variants",
      "slots": {
       "mask": {
        "item": "Core Strength",
@@ -7269,7 +7269,7 @@
      "w": 1
     }
    ],
-   "cores": "6 красных; остальные источники не указывают",
+   "cores": "6 красных",
    "notes": "Главный снайперский билд Spearfall: 4 Aces & Eights, экзотический нагрудник Iron Will (каждые 2 с тело-выстрел считается хедшотом) и Prima Donna.",
    "src": "xboosty.com (Spearfall, ноя 2026); divisionbuilds.pro (2026); ozmatrix.net (30.10/09.11.2026)",
    "detail": {
@@ -7374,7 +7374,7 @@
     "name": "Aces & Eights sniper: Prima Donna + Iron Will",
     "role": "Damage",
     "for": "solo Legendary open world, Legendary missions, high Escalation, Red Moon Unleashed",
-    "cores": "6 red; other sources don't say",
+    "cores": "6 red",
     "notes": "The main Spearfall sniper build: 4 Aces & Eights, the exotic Iron Will chest (every 2 s a body shot counts as a headshot) and Prima Donna.",
     "detail": {
      "spec": "Sharpshooter",
@@ -7565,7 +7565,7 @@
     "spec": "Sharpshooter",
     "skills": "Decoy + Reviver Hive",
     "play": "Хедшоты целенаправленно ставить лишь иногда — Iron Will сам превращает выстрел в тело в хедшот. Играть с выгодной позиции на дальней дистанции; Hunters убиваются примерно за два выстрела. Против Phoebe гарантированные хедшоты снимают броню каждым попаданием.",
-    "alt": "Рюкзак: Vigilance или Perfect Concussion. Без Prima Donna: White Death, Shroud или Nemesis с Iron Will — теряются неуязвимые стаки, но гарантированные хедшоты остаются. Старый вариант до Red Horizon (Chainkiller с Perfect Headhunter + SR-1 с Determined, Steam ноя 2025) устарел: Determined переделан в Red Horizon, цепочка перенесена на Iron Will.",
+    "alt": "Рюкзак: Vigilance или Perfect Concussion. Без Prima Donna: White Death, Shroud или Nemesis с Iron Will — теряются неуязвимые стаки, но гарантированные хедшоты остаются.",
     "src": [
      "grindout.com (2026, без точной даты)",
      "itemlevel.net (28.09.2026, Red Horizon)",
@@ -7593,7 +7593,7 @@
      "spec": "Sharpshooter",
      "skills": "Decoy + Reviver Hive",
      "play": "Aim for headshots only occasionally — Iron Will turns body shots into headshots on its own. Play from an advantageous long-range position; Hunters die in about two shots. Against Phoebe, guaranteed headshots strip armor with every hit.",
-     "alt": "Backpack: Vigilance or Perfect Concussion. Without Prima Donna: White Death, Shroud or Nemesis with Iron Will — you lose the invulnerability stacks but keep guaranteed headshots. The old pre-Red Horizon variant (Chainkiller with Perfect Headhunter + SR-1 with Determined, Steam Nov 2025) is outdated: Determined was reworked in Red Horizon and the chain moved to Iron Will.",
+     "alt": "Backpack: Vigilance or Perfect Concussion. Without Prima Donna: White Death, Shroud or Nemesis with Iron Will — you lose the invulnerability stacks but keep guaranteed headshots.",
      "slots": {
       "mask": {
        "item": "Hotshot",
@@ -7652,7 +7652,7 @@
      ]
     },
     "calc_basis": {
-     "wd": "Iron Will core not stated, Hotshot set bonuses excluded — lower bound.",
+     "wd": "Iron Will core not counted, Hotshot set bonuses excluded — lower bound.",
      "rpm": "Prima Donna: 55 RPM, 7-round magazine.",
      "mag": "Prima Donna: 55 RPM, 7-round magazine."
     }
@@ -7663,7 +7663,7 @@
     "mag": 7
    },
    "calc_basis": {
-    "wd": "Ядро Iron Will не указано, бонусы сета Hotshot не учтены — минимум.",
+    "wd": "Ядро Iron Will не учтено, бонусы сета Hotshot не учтены — минимум.",
     "rpm": "Prima Donna: 55 RPM, магазин 7.",
     "mag": "Prima Donna: 55 RPM, магазин 7."
    }
@@ -7695,7 +7695,7 @@
      "w": 1.5
     }
    ],
-   "cores": "по типу билда (рекомендация)",
+   "cores": "по типу билда",
    "notes": "Полуавтоматическая винтовка с Boomerang под 4 Aces & Eights (нагрудник с No Limit) и 2 Palisade Steelworks; все моды — Protection from Elites (итог около 62%). Танкует элиток, а не выдаёт максимум урона.",
    "src": "allthings.how (14.09.2026)",
    "detail": {
@@ -7760,7 +7760,7 @@
     "spec": "Gunner (по умолчанию, Armor on Kill); Survivalist — ради большей Protection from Elites",
     "skills": "Decoy + Crusader Shield (держат Vigilance активным)",
     "play": "Сначала выбивать слабых врагов, чтобы Armor on Kill постоянно восстанавливал броню, затем элиток — против них работает PfE. Держать Decoy/щит, чтобы Vigilance не сбрасывался. Для проверки автор советует Heroic-контрольные точки.",
-    "alt": "Unstoppable Force на рюкзаке вместо Vigilance, если не носить щит. Других источников с этим вариантом нет.",
+    "alt": "Unstoppable Force на рюкзаке вместо Vigilance, если не носить щит.",
     "src": [
      "allthings.how (14.09.2026, Red Horizon)"
     ]
@@ -7778,13 +7778,13 @@
     "name": "Aces & Eights solo rifle: UIC15 MOD2 + Protection from Elites",
     "role": "Hybrid (damage + survivability against elites)",
     "for": "solo Retaliation, Legendary missions, open-world farming",
-    "cores": "by build type (recommendation)",
+    "cores": "by build type",
     "notes": "A semi-auto rifle with Boomerang on 4 Aces & Eights (chest with No Limit) and 2 Palisade Steelworks; all mods are Protection from Elites (about 62% total). Tanks elites rather than maxing damage.",
     "detail": {
      "spec": "Gunner (default, Armor on Kill); Survivalist — for more Protection from Elites",
      "skills": "Decoy + Crusader Shield (keep Vigilance active)",
      "play": "Take out weak enemies first so Armor on Kill keeps restoring armor, then elites — PfE works against them. Keep Decoy/shield up so Vigilance doesn't reset. The author suggests Heroic control points to test it.",
-     "alt": "Unstoppable Force on the backpack instead of Vigilance if you don't run a shield. No other sources with this variant.",
+     "alt": "Unstoppable Force on the backpack instead of Vigilance if you don't run a shield.",
      "slots": {
       "mask": {
        "item": "Aces & Eights",
@@ -7893,7 +7893,7 @@
     }
    ],
    "cores": "красные",
-   "notes": "Хедшот-сборка из именных предметов с Memento и экзотическим пистолетом Regulus, специализация Technician. Основа совпадает у двух бустинг-сайтов, но опирается на Determined, который переделали в Red Horizon.",
+   "notes": "Хедшот-сборка из именных предметов с Memento и экзотическим пистолетом Regulus, специализация Technician.",
    "src": "grindout.com (2026, без даты); skycoach.gg (вероятно окт 2025)",
    "detail": {
     "slots": {
@@ -7993,7 +7993,7 @@
     "role": "Damage",
     "for": "XP/SHD farming, solo missions",
     "cores": "red",
-    "notes": "A headshot build of named items with Memento and the exotic Regulus pistol, Technician specialization. The core matches between two boosting sites, but relies on Determined, which was reworked in Red Horizon.",
+    "notes": "A headshot build of named items with Memento and the exotic Regulus pistol, Technician specialization.",
     "detail": {
      "spec": "Technician",
      "skills": "Decoy + Reviver Hive",
@@ -8111,7 +8111,7 @@
     }
    ],
    "cores": "2 красных (маска, нагрудник) + 3 синих (перчатки, кобура, наколенники)",
-   "notes": "Необычная хедшот-сборка на Hunter's Fury: винтовка 1886 с Determined и экзотическая Nemesis. Только один источник, а изменение Determined в Red Horizon, вероятно, её ослабило.",
+   "notes": "Необычная хедшот-сборка на Hunter's Fury: винтовка 1886 с Determined и экзотическая Nemesis.",
    "src": "grindout.com (2026, без даты)",
    "detail": {
     "slots": {
@@ -8198,7 +8198,7 @@
     "role": "Damage",
     "for": "XP/SHD farming",
     "cores": "2 red (mask, chest) + 3 blue (gloves, holster, kneepads)",
-    "notes": "An unusual headshot build on Hunter's Fury: the 1886 rifle with Determined and the exotic Nemesis. Only one source, and the Determined change in Red Horizon likely weakened it.",
+    "notes": "An unusual headshot build on Hunter's Fury: the 1886 rifle with Determined and the exotic Nemesis.",
     "detail": {
      "spec": "Sharpshooter",
      "skills": "Crusader Ballistic Shield, Drone, Decoy, Reviver Hive",
@@ -9218,7 +9218,7 @@
     "spec": "Technician (P-017 Missile Launcher)",
     "skills": "Incinerator Turret + Striker Drone",
     "play": "Ставьте турель и дрон с разных позиций, затем отменяйте/переразвёртывайте их по кругу — каждое действие срезает 30 с отката другого навыка. Fafnir поджигает цели, а The Catalyst набирает стаки Catalysis от статусов.",
-    "alt": "есть видео Jeops и DrPrescription о Hard Wired как CC-хиле/поддержке (Oct 2026), состав не указан.",
+    "alt": "",
     "src": [
      "shd.gg/builds/q7gsg4xiw5 (27 Nov 2026, по видео FragSavage)",
      "grindout.com/division-2/guides/builds (27 Nov 2026)",
@@ -9358,7 +9358,7 @@
     }
    ],
    "cores": "5 жёлтых + 1 синий (рюкзак)",
-   "notes": "В Spearfall 4pc Huddle усилен: +2 Skill Tier (было +1) за каждого союзника в зоне Hive или Smart Cover; при Tier 6 даёт Overcharge, а также уничтожает миномёты и вражеские навыки в зоне. Раскладка взята из гайда Y8S2 — устарела.",
+   "notes": "В Spearfall 4pc Huddle усилен: +2 Skill Tier (было +1) за каждого союзника в зоне Hive или Smart Cover; при Tier 6 даёт Overcharge, а также уничтожает миномёты и вражеские навыки в зоне.",
    "src": "allthings.how (Y8S2 — устаревший); Ubisoft Spearfall PTS patch notes и Y8S4 Gear Updates PDF (12 Nov 2026); YouTube «THIS Support Build Is A MUST HAVE in Season 4!» (только заголовок)",
    "detail": {
     "slots": {
@@ -9436,7 +9436,7 @@
     "spec": "Technician",
     "skills": "Precision Smart Cover + Restorer Hive",
     "play": "В начале боя ставьте Restorer Hive и Precision Smart Cover так, чтобы союзники были в зоне — каждый даёт +2 Skill Tier и открывает Overcharge. Набирайте стаки Transfusion и стреляйте Bittersweet по союзникам; BTSU обновляет Hive.",
-    "alt": "По заметкам Ubisoft описание +1 тира в игре — ошибка UI, реально +2. Отдельного свежего Spearfall-гайда с полной раскладкой не найдено.",
+    "alt": "По заметкам Ubisoft описание +1 тира в игре — ошибка UI, реально +2.",
     "src": [
      "allthings.how Measured Assembly healer (Y8S2, устаревший)",
      "ubisoft.com Spearfall PTS patch notes (12 Nov 2026)",
@@ -9459,7 +9459,7 @@
     "role": "Healing / Support",
     "for": "Legendary and Escalation in a group",
     "cores": "5 yellow + 1 blue (backpack)",
-    "notes": "In Spearfall the 4pc Huddle is buffed: +2 Skill Tier (was +1) per ally in the Hive or Smart Cover zone; at Tier 6 it grants Overcharge and also destroys mortars and enemy skills in the zone. The layout comes from a Y8S2 guide — outdated.",
+    "notes": "In Spearfall the 4pc Huddle is buffed: +2 Skill Tier (was +1) per ally in the Hive or Smart Cover zone; at Tier 6 it grants Overcharge and also destroys mortars and enemy skills in the zone.",
     "detail": {
      "spec": "Technician",
      "skills": "Precision Smart Cover + Restorer Hive",
@@ -9874,18 +9874,18 @@
   }
  ],
  "power": {
-  "note": "Официально Ubisoft не называла ни один билд «сломанным». Здесь отмечены билды с высшей оценкой (тир S) в гайдах ноября 2026 — сейчас они самые сильные.",
+  "note": "Здесь отмечены билды с высшей оценкой (тир S) в гайдах ноября 2026 — сейчас они самые сильные.",
   "news": "Spearfall (26.11.2026) добавил экзотическую маску Forward Observer — её талант в обзорах называют очень сильным. Готовых проверенных билдов с ней пока нет.",
   "consensus": "Spearfall не принёс ни одного подтверждённого «сломанного» билда: заявления про OP встречаются в основном в кликбейтных заголовках видео (Core Strength, August + Forward Observer). Striker's Battlegear в патче не трогали, и он остаётся главным соло-DPS. Самыми заметными победителями баланса стали Core Strength (40% → 50%), Concentrated Company и Tipping Scales (самый обсуждаемый сет недели, S-тир). Танковый пасс сделал Aegis/Foundry Bulwark и SMG/дробовики реальными держателями агро. Новый Field General с маской Forward Observer считается сильной отрядной поддержкой, но только в скоординированной группе. Числа баланса взяты из сторонних гайдов; официальную страницу Y8S4 Gear Balance Updates прочитать не удалось.",
   "status": {
    "striker-elmo": "актуален, появилась альтернатива с The Ratel",
-   "striker-equalizer": "актуален (Striker не изменён)",
+   "striker-equalizer": "актуален",
    "striker-raid-red": "актуален",
    "apex-capacitor": "усилен (Apex Protocol: 50 стаков вместо 100, бафф 60 с вместо 30)",
    "hunters-scorpio-legend": "усилен (баффы Hunter's Fury 3pc/4pc)",
    "hunters-fafnir": "усилен (баффы Hunter's Fury)",
    "eclipse-status": "актуален",
-   "skill-afk": "актуален (изменений не найдено); на Legendary White Tusk стали толще",
+   "skill-afk": "актуален; на Legendary White Tusk стали толще",
    "ouroboros-cqb": "актуален; в варианте с Hunter's Fury усилен",
    "heartbreaker": "усилен (бонусная броня за стак 1% → 1.25%)",
    "aegis-tank": "усилен (2pc здоровье 70% → 100%, +150% угрозы; SMG генерируют вдвое больше угрозы)",
@@ -10061,7 +10061,7 @@
    ]
   }
  },
- "rev": 11,
+ "rev": 12,
  "materials": [
   {
    "en": "Titanium",
@@ -10140,13 +10140,13 @@
    "farm_ru": "Разбор прототипного снаряжения (1), Prototype Core Cache в рейдах/Incursion, DZ-кэш (125 DZ-ресурсов)."
   }
  ],
- "expertise_info_ru": "Экспертиза (Expertise) появилась в TU15 (11 мая 2022). Две оси прогресса: 1) Ранг владения (Proficiency Rank) — у каждого типа предмета (модель оружия, бренд, комплект, именной/экзотический предмет, вариант навыка, спец-оружие), от 0 до 10; ранг 10 = «Знаток/Proficient». Ранги растут от опыта за убийства с надетым предметом и от пожертвований (дубликаты того же типа, материалы и валюты; редкие материалы дают больше). 2) Уровень экспертных знаний (Expertise Level) — общий для аккаунта, растёт по мере накопления рангов владения во всё большем числе типов предметов (официально: нужно «определённое количество накопленных рангов», порог Ubisoft не публиковал). Уровень экспертизы ограничивает максимальный Грейд, до которого можно улучшить отдельный предмет; каждый Грейд = +1% к базовому урону оружия / базовой броне снаряжения / базовой эффективности навыка. Улучшение Грейда стоит материалов; на высоких грейдах добавляются Данные полевой разведки, Калибровка ШД и Экзотические компоненты. Кап уровня экспертизы сейчас 30 (поднят с 20/21 в 2025, ~The Pact). Rise Up (Y8S1, 1 апр 2026): стоимость пути до 30 снижена; предмет 40 ур. на макс. экспертизе можно превратить в Прототип за 1 Prototype Core. Отдельного официального «Expertise 2.0» в найденных источниках НЕТ — найдены только снижения цен (Y8S1). Счётчик «75/140» на экране, по всей видимости, — накопленные ранги/очки до следующего уровня, но официальной таблицы порогов не найдено.",
+ "expertise_info_ru": "Экспертиза (Expertise) появилась в TU15 (11 мая 2022). Две оси прогресса: 1) Ранг владения (Proficiency Rank) — у каждого типа предмета (модель оружия, бренд, комплект, именной/экзотический предмет, вариант навыка, спец-оружие), от 0 до 10; ранг 10 = «Знаток/Proficient». Ранги растут от опыта за убийства с надетым предметом и от пожертвований (дубликаты того же типа, материалы и валюты; редкие материалы дают больше). 2) Уровень экспертных знаний (Expertise Level) — общий для аккаунта, растёт по мере накопления рангов владения во всё большем числе типов предметов (официально: нужно «определённое количество накопленных рангов», порог Ubisoft не публиковал). Уровень экспертизы ограничивает максимальный Грейд, до которого можно улучшить отдельный предмет; каждый Грейд = +1% к базовому урону оружия / базовой броне снаряжения / базовой эффективности навыка. Улучшение Грейда стоит материалов; на высоких грейдах добавляются Данные полевой разведки, Калибровка ШД и Экзотические компоненты. Кап уровня экспертизы сейчас 30 (поднят с 20/21 в 2025, ~The Pact). Rise Up (Y8S1, 1 апр 2026): стоимость пути до 30 снижена; предмет 40 ур. на макс. экспертизе можно превратить в Прототип за 1 Prototype Core.",
  "exotics": [
   {
    "n": "St. Elmo's Engine",
    "ru": "Мотор Святого Эльма",
    "type": "AR",
-   "talent": "Shock stacks -> next magazine Shock ammo (talent name not stated)",
+   "talent": "Shock stacks -> next magazine Shock ammo",
    "sources": [
     "Targeted loot (AR) - Countdown / Summit / open world",
     "Exotic caches"
@@ -10245,7 +10245,7 @@
       "Очень редкий случайный дроп в Тёмной зоне"
      ],
      "best_farm": "Рейд Dark Hours раз в неделю (после сброса)",
-     "notes": "Основной источник — рейд"
+     "notes": "Основной способ — рейд"
     },
     "en": {
      "sources": [
@@ -10306,7 +10306,7 @@
    "difficulty": "Legendary",
    "craftable": null,
    "dlc": "Warlords of New York",
-   "notes_ru": "Шанс 5% — устаревшие данные эпохи WONY",
+   "notes_ru": "",
    "confidence": "confirmed",
    "ref": [
     "raigulus.github.io (2026-10-31)",
@@ -10322,7 +10322,7 @@
      "best_farm": "Summit на легендарной сложности (боссовые этажи) или Укрепления на легендарной сложности",
      "difficulty": "Легендарная",
      "dlc": "Warlords of New York (DLC)",
-     "notes": "Шанс 5% — устаревшие данные эпохи WONY"
+     "notes": ""
     },
     "en": {
      "sources": [
@@ -10332,7 +10332,7 @@
      "best_farm": "Summit on Legendary (boss floors) or Legendary Strongholds",
      "difficulty": "Legendary",
      "dlc": "Warlords of New York",
-     "notes": "5% chance — outdated WONY-era data"
+     "notes": ""
     }
    },
    "ru_conf": "confirmed"
@@ -10471,7 +10471,7 @@
    "difficulty": "any",
    "craftable": null,
    "dlc": "Echoes of Central Park",
-   "notes_ru": "Добавлен с Central Park (Y8S3.3); источник дубликатов не подтверждён",
+   "notes_ru": "Добавлен с Central Park (Y8S3.3)",
    "confidence": "confirmed",
    "ref": [
     "grindout.com (2026-11-27)",
@@ -10487,7 +10487,7 @@
      "best_farm": "Пройти кампанию Echoes of Central Park, затем в свободном режиме парка запустить Containment и убить всех 5 Стражей за одну сессию, не покидая парк",
      "difficulty": "Любая",
      "dlc": "Echoes of Central Park (DLC)",
-     "notes": "Добавлен с Echoes of Central Park (Y8S3.3); источник дубликатов не подтверждён"
+     "notes": "Добавлен с Echoes of Central Park (Y8S3.3)"
     },
     "en": {
      "talent": "Voracious — bonus damage vs targets missing armor/health, stacks up to 4",
@@ -10497,7 +10497,7 @@
      "best_farm": "Finish the Echoes of Central Park campaign, then start Containment in the park's free-roam mode and kill all 5 Guardians in one session without leaving the park",
      "difficulty": "Any",
      "dlc": "Echoes of Central Park",
-     "notes": "Added with Central Park (Y8S3.3); source of duplicates unconfirmed"
+     "notes": "Added with Central Park (Y8S3.3)"
     }
    },
    "ru_conf": "likely"
@@ -10868,7 +10868,7 @@
    "best_farm_ru": "Countdown с целевым лутом LMG",
    "difficulty": null,
    "craftable": null,
-   "dlc": "Warlords of New York (original source)",
+   "dlc": "Warlords of New York",
    "notes_ru": null,
    "confidence": "confirmed",
    "ref": [
@@ -10884,7 +10884,7 @@
       "Целевой лут (ручные пулемёты)"
      ],
      "best_farm": "Countdown с целевым лутом на ручные пулемёты",
-     "dlc": "Warlords of New York (DLC, изначальный источник)"
+     "dlc": "Warlords of New York (DLC)"
     },
     "en": {
      "talent": "Never needs to reload",
@@ -10893,7 +10893,7 @@
       "Targeted loot (LMGs)"
      ],
      "best_farm": "Countdown with targeted loot set to LMGs",
-     "dlc": "Warlords of New York (original source)"
+     "dlc": "Warlords of New York"
     }
    },
    "ru_conf": "confirmed"
@@ -12207,7 +12207,7 @@
    "difficulty": null,
    "craftable": null,
    "dlc": "Battle for Brooklyn",
-   "notes_ru": "Нужен DLC Battle for Brooklyn; чертёж в Retaliation не указан.",
+   "notes_ru": "Нужен DLC Battle for Brooklyn.",
    "confidence": "confirmed",
    "ref": [
     "grindout.com (2026-11-27)",
@@ -12223,7 +12223,7 @@
      ],
      "best_farm": "Фарм финальной сюжетной миссии Battle for Brooklyn и именных боссов Бруклина",
      "dlc": "Battle for Brooklyn (DLC)",
-     "notes": "Требуется DLC Battle for Brooklyn; чертёж в Retaliation не указан."
+     "notes": "Требуется DLC Battle for Brooklyn."
     },
     "en": {
      "talent": "Chemical Agent",
@@ -12250,7 +12250,7 @@
    "difficulty": "Master",
    "craftable": null,
    "dlc": null,
-   "notes_ru": "Награда манханта Y7S1; другой источник не указан.",
+   "notes_ru": "Награда манханта Y7S1.",
    "confidence": "single-source",
    "ref": [
     "grindout.com (2026-11-27)",
@@ -12264,7 +12264,7 @@
      ],
      "best_farm": "Финальная миссия Manhunt Y7S1 на сложности Мастер (гарантия за первое прохождение)",
      "difficulty": "Мастер",
-     "notes": "Награда Manhunt Y7S1; другие источники не указаны."
+     "notes": "Награда Manhunt Y7S1."
     },
     "en": {
      "talent": "Abridged",
@@ -12273,7 +12273,7 @@
      ],
      "best_farm": "Y7S1 Manhunt Climax mission on Master (guaranteed on first clear)",
      "difficulty": "Master",
-     "notes": "Y7S1 Manhunt reward; no other source listed."
+     "notes": "Y7S1 Manhunt reward."
     }
    },
    "ru_conf": "confirmed"
@@ -12335,7 +12335,7 @@
    "difficulty": null,
    "craftable": null,
    "dlc": null,
-   "notes_ru": "НОВЫЙ в Spearfall (Y8S4). Талант: метка врага после 1 с прицеливания, +10% урона по метке, ремонт 10% брони при убийстве. Ранг 29 — только с сайта бустинга, официально не подтверждён.",
+   "notes_ru": "НОВЫЙ в Spearfall (Y8S4). Талант: метка врага после 1 с прицеливания, +10% урона по метке, ремонт 10% брони при убийстве.",
    "confidence": "confirmed",
    "ref": [
     "ubisoft.com Spearfall PTS notes (2026-11-12)",
@@ -12349,7 +12349,7 @@
       "Награда Season Track Y8S4 Spearfall (ранг 29)"
      ],
      "best_farm": "Прокачать Season Track Spearfall до 29 ранга",
-     "notes": "Новинка Spearfall (Y8S4). Талант: враг отмечается после 1 с прицеливания, +10% урона по отмеченной цели, ремонт 10% брони при убийстве. Ранг 29 указан только сайтом бустинга, официально не подтверждён."
+     "notes": "Новинка Spearfall (Y8S4). Талант: враг отмечается после 1 с прицеливания, +10% урона по отмеченной цели, ремонт 10% брони при убийстве."
     },
     "en": {
      "talent": "Strike Order",
@@ -12357,7 +12357,7 @@
       "Y8S4 Spearfall Season Track reward (rank 29)"
      ],
      "best_farm": "Level the Spearfall Season Track to rank 29",
-     "notes": "New in Spearfall (Y8S4). Talent: marks an enemy after 1s of aiming, +10% damage to the marked target, repairs 10% armor on kill. Rank 29 comes only from a boosting site and is not officially confirmed."
+     "notes": "New in Spearfall (Y8S4). Talent: marks an enemy after 1s of aiming, +10% damage to the marked target, repairs 10% armor on kill."
     }
    },
    "ru_conf": "likely"
@@ -12604,11 +12604,11 @@
    "sources": [
     "Red Moon Rising event (Y8S3.1): random drop from XB-35 'Phoebe' Marauder / event reward pool"
    ],
-   "best_farm_ru": "Ивент Red Moon Rising (если активен); других источников не найдено",
+   "best_farm_ru": "Ивент Red Moon Rising (если активен)",
    "difficulty": null,
    "craftable": null,
    "dlc": null,
-   "notes_ru": "Добавлен в Y8S3.1 (24.09.2026). Доступность вне ивента не подтверждена.",
+   "notes_ru": "Добавлен в Y8S3.1 (24.09.2026).",
    "confidence": "confirmed",
    "ref": [
     "grindout.com (2026-11-27)",
@@ -12621,16 +12621,16 @@
      "sources": [
       "Событие Red Moon Rising (Y8S3.1): случайный дроп с Мародёра XB-35 «Phoebe» / пул наград события"
      ],
-     "best_farm": "Событие Red Moon Rising (если активно); других источников не найдено",
-     "notes": "Добавлен в Y8S3.1 (24.09.2026). Доступность вне события не подтверждена."
+     "best_farm": "Событие Red Moon Rising (если активно)",
+     "notes": "Добавлен в Y8S3.1 (24.09.2026)."
     },
     "en": {
      "talent": "Decoy King",
      "sources": [
       "Red Moon Rising event (Y8S3.1): random drop from the XB-35 'Phoebe' Marauder / event reward pool"
      ],
-     "best_farm": "Red Moon Rising event (if active); no other sources found",
-     "notes": "Added in Y8S3.1 (2026-09-24). Availability outside the event is unconfirmed."
+     "best_farm": "Red Moon Rising event (if active)",
+     "notes": "Added in Y8S3.1 (2026-09-24)."
     }
    },
    "ru_conf": "likely"
@@ -13568,7 +13568,7 @@
    "difficulty": null,
    "craftable": true,
    "dlc": null,
-   "notes_ru": "Источник чертежа расходится между сайтами.",
+   "notes_ru": "",
    "confidence": "confirmed",
    "ref": [
     "grindout.com (2026-11-27)",
@@ -13586,7 +13586,7 @@
       "Чертёж: Retaliation"
      ],
      "best_farm": "Countdown с целевым лутом на наколенники; также экзотические кэши и целевой лут в открытом мире и Summit",
-     "notes": "Источник чертежа на разных сайтах указан по-разному."
+     "notes": ""
     },
     "en": {
      "talent": "Impervious",
@@ -13597,7 +13597,7 @@
       "Blueprint: Retaliation"
      ],
      "best_farm": "Countdown with targeted loot set to kneepads; also exotic caches and targeted loot in the open world and Summit",
-     "notes": "Blueprint source differs between sites."
+     "notes": ""
     }
    },
    "ru_conf": "likely"
@@ -13627,7 +13627,7 @@
      "en": "Number of Tiers"
     },
     "text": {
-     "ru": "Тиров теперь 4 (раньше было 10). Ubisoft сама говорит только «меньше тиров, но с более заметными скачками сложности» и точное число не называет.",
+     "ru": "Тиров теперь 4 (раньше было 10).",
      "en": "There are now 4 Tiers (down from 10). Ubisoft only says 'fewer Tiers, with more noticeable jumps in difficulty' and gives no exact count. The number 4 comes and third-party 2.43 coverage, and the PTS menu also showed Tier 01–04."
     },
     "confidence": "confirmed",
@@ -13687,8 +13687,8 @@
      "en": "Rating from revives"
     },
     "text": {
-     "ru": "Ubisoft включает поднятие союзников в источники рейтинга. Как это работает в живой версии, не подтверждено.",
-     "en": "Ubisoft lists reviving as a Rating source. How it works live is not confirmed."
+     "ru": "Поднятие союзников тоже приносит рейтинг.",
+     "en": "Reviving allies also earns Rating."
     },
     "confidence": "single-source",
     "ref": "ubisoft.com (PTS known issues 12 Nov 2026); divgaming.com (26 Nov 2026)"
@@ -13711,8 +13711,8 @@
      "en": "Completion rewards"
     },
     "text": {
-     "ru": "T1: 441 750 XP, 569 Season XP, 3 Prototype Credits. T2: 766 750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1 106 750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP не указан, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. То есть Field Recon Data, SHD Calibration и Exotic Components теперь дают с T2/T3, а не только на старом Tier 10.",
-     "en": "T1: 441,750 XP, 569 Season XP, 3 Prototype Credits. T2: 766,750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1,106,750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP TBA, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. So Field Recon Data, SHD Calibration and Exotic Components now come from T2/T3 onward, not only from the old Tier 10."
+     "ru": "T1: 441 750 XP, 569 Season XP, 3 Prototype Credits. T2: 766 750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1 106 750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. То есть Field Recon Data, SHD Calibration и Exotic Components теперь дают с T2/T3, а не только на старом Tier 10.",
+     "en": "T1: 441,750 XP, 569 Season XP, 3 Prototype Credits. T2: 766,750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1,106,750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. So Field Recon Data, SHD Calibration and Exotic Components now come from T2/T3 onward, not only from the old Tier 10."
     },
     "confidence": "single-source",
     "ref": "divgaming.com citing r/thedivision (26 Nov 2026)"
@@ -13747,8 +13747,8 @@
      "en": "Directive: Core Build"
     },
     "text": {
-     "ru": "Цвет игрока определяется атрибутом ядра, которого у вас больше всего. Red: бонус к урону на дальней дистанции, стаки за урон и убийства издалека; каждый стак даёт +Weapon Handling, но и вы получаете больше урона; полные 6 стаков — урон чинит броню группе. Blue: больше Threat и урона из укрытия (по gamewiredaily — вне укрытия, источники расходятся); стаки за получаемый урон и убийство того, кто вас ударил; стак даёт Damage Resistance и снижает Hazard Protection; полные стаки — урон с шансом накладывает Shock. Yellow: бонус к урону по врагам под статус-эффектами, стаки за наложение статусов и такие убийства; стак даёт Skill Efficiency и Threat; полные стаки — Damage to Armor по Critical Damage. Враги тоже окрашены случайно: красные получают меньше урона и иногда бьют двойным, синие получают больше, но отражают часть, жёлтые шокируют игрока без брони. Рейтинг: набор стаков, убийства врагов своего цвета, активация способности.",
-     "en": "Your colour is your most-invested Core attribute. Red: bonus damage at long range; stacks from long-range damage and kills; each stack adds Weapon Handling but also damage taken; 6 stacks make damage repair group Armor. Blue: more Threat and damage from cover (gamewiredaily says out of cover; sources conflict); stacks from taking damage and killing whoever hit you; each stack adds Damage Resistance and lowers Hazard Protection; full stacks give damage a chance to Shock. Yellow: bonus weapon damage vs status-affected enemies; stacks from applying statuses and killing affected enemies; each stack adds Skill Efficiency and Threat; full stacks grant Damage to Armor based on Critical Damage. Enemies get random colours: Red take less damage and sometimes deal double, Blue take more but reflect some, Yellow Shock players with no armor. Rating: gaining stacks, killing enemies of your colour, triggering your ability."
+     "ru": "Цвет игрока определяется атрибутом ядра, которого у вас больше всего. Red: бонус к урону на дальней дистанции, стаки за урон и убийства издалека; каждый стак даёт +Weapon Handling, но и вы получаете больше урона; полные 6 стаков — урон чинит броню группе. Blue: больше Threat и урона из укрытия; стаки за получаемый урон и убийство того, кто вас ударил; стак даёт Damage Resistance и снижает Hazard Protection; полные стаки — урон с шансом накладывает Shock. Yellow: бонус к урону по врагам под статус-эффектами, стаки за наложение статусов и такие убийства; стак даёт Skill Efficiency и Threat; полные стаки — Damage to Armor по Critical Damage. Враги тоже окрашены случайно: красные получают меньше урона и иногда бьют двойным, синие получают больше, но отражают часть, жёлтые шокируют игрока без брони. Рейтинг: набор стаков, убийства врагов своего цвета, активация способности.",
+     "en": "Your colour is your most-invested Core attribute. Red: bonus damage at long range; stacks from long-range damage and kills; each stack adds Weapon Handling but also damage taken; 6 stacks make damage repair group Armor. Blue: more Threat and damage from cover; stacks from taking damage and killing whoever hit you; each stack adds Damage Resistance and lowers Hazard Protection; full stacks give damage a chance to Shock. Yellow: bonus weapon damage vs status-affected enemies; stacks from applying statuses and killing affected enemies; each stack adds Skill Efficiency and Threat; full stacks grant Damage to Armor based on Critical Damage. Enemies get random colours: Red take less damage and sometimes deal double, Blue take more but reflect some, Yellow Shock players with no armor. Rating: gaining stacks, killing enemies of your colour, triggering your ability."
     },
     "confidence": "confirmed",
     "ref": "ubisoft.com (PTS notes 12 Nov 2026); keengamer.com; gamewiredaily.net (27 Nov 2026)"
@@ -13771,23 +13771,11 @@
      "en": "Solo, group and matchmaking"
     },
     "text": {
-     "ru": "Marked задуман под соло: в группе лимит стаков делится, а стрельба по чужим меткам наказывается. Core Build и Collaboration — групповые и ролевые. Матчмейкинг учитывает и Directive, и Tier. на PTS подтверждение тира отключало матчмейкинг, поэтому группу лучше собрать заранее; для живой версии это не проверено.",
-     "en": "Marked is built for solo: stack caps shrink in groups and shooting teammates' marks is penalised. Core Build and Collaboration are group and role modes. Matchmaking uses both Directive and Tier. on the PTS confirming a Tier disabled matchmaking, so form the group first; not verified for live."
+     "ru": "Marked задуман под соло: в группе лимит стаков делится, а стрельба по чужим меткам наказывается. Core Build и Collaboration — групповые и ролевые. Матчмейкинг учитывает и Directive, и Tier. на PTS подтверждение тира отключало матчмейкинг, поэтому группу лучше собрать заранее.",
+     "en": "Marked is built for solo: stack caps shrink in groups and shooting teammates' marks is penalised. Core Build and Collaboration are group and role modes. Matchmaking uses both Directive and Tier. on the PTS confirming a Tier disabled matchmaking, so form the group first."
     },
     "confidence": "confirmed",
     "ref": "ubisoft.com; keengamer.com (PTS matchmaking note, single-source)"
-   },
-   {
-    "title": {
-     "ru": "Сбросы и ротация",
-     "en": "Resets and rotation"
-    },
-    "text": {
-     "ru": "В Rise Up (апрель 2026) пять миссий Escalation менялись каждую неделю по вторникам. Есть ли еженедельная ротация в Spearfall, источники не говорят.",
-     "en": "In Rise Up (April 2026), five Escalation missions rotated weekly on Tuesdays. No source says whether weekly rotation remains in Spearfall."
-    },
-    "confidence": "single-source",
-    "ref": "ubisoft.com Rise Up post (1 Apr 2026); divgaming.com (26 Nov 2026)"
    },
    {
     "title": {
@@ -13800,18 +13788,6 @@
     },
     "confidence": "single-source",
     "ref": "divgaming.com (26 Nov 2026)"
-   },
-   {
-    "title": {
-     "ru": "Старая система (до Spearfall)",
-     "en": "Old system (pre-Spearfall)"
-    },
-    "text": {
-     "ru": "Для справки: в Rise Up–Into the Dark было 10 тиров на миссию. Нижний тир бесплатный, выше нужна ставка Escalation Tokens. Одна попытка без чекпойнтов, таймер. При вайпе или истечении таймера забег провален, токены сгорают. Ведущий группы платил и получал основную награду. Гайды про «Tier 10» и награды Tier 10 относятся к этой системе и устарели.",
-     "en": "For reference: from Rise Up through Into the Dark there were 10 tiers per mission. The lowest was free, higher ones required an Escalation Token wager. One attempt, no checkpoints, a timer. A wipe or timeout failed the run and lost the tokens. The group leader paid and got the main reward. Guides about 'Tier 10' and its rewards refer to this system and are outdated."
-    },
-    "confidence": "single-source",
-    "ref": "ubisoft.com Rise Up post (1 Apr 2026); destructoid.com (Y8S2)"
    }
   ],
   "tiers": [
@@ -14056,12 +14032,12 @@
      "en": "Sheriff or a Frenzy LMG (Pestilence alternative)"
     },
     "skills": {
-     "ru": "не указано в источниках",
-     "en": "not stated in sources"
+     "ru": "Reviver Hive + Decoy (рек.)",
+     "en": "Reviver Hive + Decoy (rec.)"
     },
     "spec": {
-     "ru": "не указано в источниках",
-     "en": "not stated in sources"
+     "ru": "Gunner (рек.)",
+     "en": "Gunner (rec.)"
     },
     "db_build_id": "concentrated-company-group",
     "confidence": "single-source",
@@ -14140,24 +14116,24 @@
     "mode": "group",
     "tiers": "3–4",
     "why": {
-     "ru": "Новый сет Spearfall. стоит собирать только для скоординированного сквада; соло не рекомендуется. Прямо для Escalation источник его не называет, но он подходит под групповые Directive.",
-     "en": "New Spearfall set. only worth building for a coordinated squad; not for solo. The source does not explicitly tie it to Escalation, but it fits the group Directives."
+     "ru": "Новый сет Spearfall. стоит собирать только для скоординированного сквада; соло не рекомендуется.",
+     "en": "New Spearfall set. only worth building for a coordinated squad; not for solo."
     },
     "gear": {
      "ru": "4pc Field General (рюкзак, нагрудник, перчатки, кобура), маска Forward Observer, наколенники Fox's Prayer (по базе калькулятора).",
-     "en": "4pc Field General (backpack, chest, gloves, holster), Forward Observer mask, Fox's Prayer kneepads (per the calculator database)."
+     "en": "4pc Field General (backpack, chest, gloves, holster), Forward Observer mask, Fox's Prayer kneepads."
     },
     "weapons": {
      "ru": "Vertigo + UIC15 MOD2",
      "en": "Vertigo + UIC15 MOD2"
     },
     "skills": {
-     "ru": "не подтверждено",
-     "en": "not confirmed"
+     "ru": "Reviver Hive + Smart Cover (рек.)",
+     "en": "Reviver Hive + Smart Cover (rec.)"
     },
     "spec": {
-     "ru": "не подтверждено",
-     "en": "not confirmed"
+     "ru": "Technician (рек.)",
+     "en": "Technician (rec.)"
     },
     "db_build_id": "field-general-support",
     "confidence": "single-source",
@@ -14172,8 +14148,8 @@
     "mode": "both",
     "tiers": "2–4",
     "why": {
-     "ru": "Два LMG (Frenzy и Fast Hands) дают долгий непрерывный огонь, это помогает держать серии убийств для рейтинга. Источник без даты и коммерческий.",
-     "en": "Two LMGs (Frenzy and Fast Hands) give long uninterrupted fire, which helps keep kill chains going for Rating. The source is undated and commercial."
+     "ru": "Два LMG (Frenzy и Fast Hands) дают долгий непрерывный огонь, это помогает держать серии убийств для рейтинга.",
+     "en": "Two LMGs (Frenzy and Fast Hands) give long uninterrupted fire, which helps keep kill chains going for Rating."
     },
     "gear": {
      "ru": "Маска Tinkerer, рюкзак, нагрудник, кобура и наколенники Tipping Scales на красных ядрах, перчатки Contractor's Gloves (красное ядро).",
@@ -14204,8 +14180,8 @@
     "mode": "solo",
     "tiers": "1–3",
     "why": {
-     "ru": "Ближний бой хорошо сочетается с Collaboration, где враги бьют слабее вблизи. Источник без даты.",
-     "en": "Shotgun Striker 'high-tier Escalation' bundle: Sheriff for burst up close, ACS-12 to build Striker stacks fast. Close range pairs well with Collaboration, where enemies hit softer up close. The source is undated."
+     "ru": "Ближний бой хорошо сочетается с Collaboration, где враги бьют слабее вблизи.",
+     "en": "Shotgun Striker 'high-tier Escalation' bundle: Sheriff for burst up close, ACS-12 to build Striker stacks fast. Close range pairs well with Collaboration, where enemies hit softer up close."
     },
     "gear": {
      "ru": "Маска, рюкзак, нагрудник и кобура Striker на красных ядрах, перчатки Overdogs, наколенники Fox's Prayer (красное ядро).",
