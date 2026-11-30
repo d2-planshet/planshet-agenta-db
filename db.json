@@ -9415,7 +9415,7 @@
    ]
   }
  },
- "rev": 5,
+ "rev": 6,
  "materials": [
   {
    "en": "Titanium",
@@ -12956,5 +12956,608 @@
    },
    "ru_conf": "likely"
   }
- ]
+ ],
+ "escalation": {
+  "overview": {
+   "ru": "Escalation в Spearfall (Y8S4, Update 2.43, вышло 26 ноября 2026) полностью переделан. Вместо 10 тиров и ставок Escalation Tokens теперь 4 тира, а Directive и Tier выбираются отдельно в меню подготовки миссии. Таймер забега убран во всех режимах, вместо него появился личный Player Rating (грейды I–V на HUD). Он растёт за хорошую игру, падает, когда вас кладут, и повышает шанс выпадения Prototype Gear. Следующий тир открывается, если пройти миссию на текущем тире с максимальным для него рейтингом и иметь нужный уровень SHD. Escalation Tokens переименованы в Prototype Credits: их дают за прохождение и тратят у вендора, а сам вход бесплатный. Directives три: Marked (под соло), Core Build и Collaboration (под группу и роли).",
+   "en": "Escalation was fully reworked in Spearfall (Y8S4, Update 2.43, live 26 Nov 2026). The old 10 tiers with Escalation Token wagers are gone. There are now 4 Tiers, and you pick a Directive and a Tier separately in mission setup. The run timer is removed everywhere. In its place is a personal Player Rating (grades I–V on the HUD) that rises with good play, drops when you are downed, and raises your Prototype Gear drop chance. To unlock the next Tier, finish a mission at your current Tier at that Tier's maximum Rating and meet the SHD level gate. Escalation Tokens are now Prototype Credits, earned per completion and spent at a vendor; entry is free. There are three Directives: Marked (solo-oriented), Core Build and Collaboration (group and roles)."
+  },
+  "mechanics": [
+   {
+    "title": {
+     "ru": "Запуск и доступ",
+     "en": "How to start"
+    },
+    "text": {
+     "ru": "Escalation и Tier 1 открываются на 40 уровне. Directive и Tier выбираются отдельно в меню подготовки миссии. Открытый тир можно играть с любой Directive. Минимальный баланс токенов для входа убрали ещё в Y8S3.2, вход бесплатный.",
+     "en": "Escalation and Tier 1 unlock at level 40. Directive and Tier are chosen separately in mission setup, and any unlocked Tier works with any Directive. The minimum token balance was removed back in Y8S3.2, so entry is free."
+    },
+    "confidence": "confirmed",
+    "ref": "ubisoft.com (PTS notes 12 Nov 2026; season post 25 Nov 2026); keengamer.com (26 Nov 2026); divgaming.com (26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Количество тиров",
+     "en": "Number of Tiers"
+    },
+    "text": {
+     "ru": "Тиров теперь 4 (раньше было 10). Ubisoft сама говорит только «меньше тиров, но с более заметными скачками сложности» и точное число не называет.",
+     "en": "There are now 4 Tiers (down from 10). Ubisoft only says 'fewer Tiers, with more noticeable jumps in difficulty' and gives no exact count. The number 4 comes and third-party 2.43 coverage, and the PTS menu also showed Tier 01–04."
+    },
+    "confidence": "confirmed",
+    "ref": "divgaming.com (26 Nov 2026); keengamer.com PTS (14 Nov 2026); ubisoft.com (25 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Открытие следующего тира",
+     "en": "Unlocking the next Tier"
+    },
+    "text": {
+     "ru": "Пройдите миссию на текущем тире с максимальным рейтингом этого тира. Плюс есть порог SHD: Tier 2 — 250, Tier 3 — 500, Tier 4 — 1000. Открытые тиры общие для всех Directive. В группе выбранный тир должен быть открыт у всех, включая тех, кто подключается к уже идущему забегу.",
+     "en": "Finish a mission at your current Tier with that Tier's maximum Rating. There is also an SHD gate: Tier 2 needs 250, Tier 3 needs 500, Tier 4 needs 1,000. Unlocks are shared across all Directives. In a group, everyone needs the chosen Tier unlocked, including players joining mid-run."
+    },
+    "confidence": "single-source",
+    "ref": "ubisoft.com (unlock rule, confirmed); divgaming.com (SHD gates only, 26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Масштабирование врагов по тирам",
+     "en": "Enemy scaling per Tier"
+    },
+    "text": {
+     "ru": "Тир задаёт здоровье, броню и урон врагов, потолок Player Rating и набор Prototype-предметов, которые могут выпасть. урон/здоровье/броня врагов — T1 170%/200%/200%, T2 220%/350%/350%, T3 300%/550%/550%, T4 400%/800%/800%. На PTS Ubisoft писала, что масштабирование врагов было ниже задуманного, так что живые значения могли поменяться.",
+     "en": "The Tier sets enemy health, armor and damage, the Player Rating cap, and which Prototype items can drop. enemy damage/health/armor is T1 170%/200%/200%, T2 220%/350%/350%, T3 300%/550%/550%, T4 400%/800%/800%. On the PTS, Ubisoft said enemy scaling was lower than intended, so live values may differ."
+    },
+    "confidence": "single-source",
+    "ref": "ubisoft.com (what Tier controls); divgaming.com (percentages, 26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Таймер и мутаторы",
+     "en": "Timer and mutators"
+    },
+    "text": {
+     "ru": "Таймер забега убран во всех Directive и тирах. Старые случайные мутаторы недели (Harvester, Suppressor, Aid Specialist, Anchor, Hot Foot, Unyielding из Rise Up) заменены мутаторами, которые привязаны к Directive. шансы мутаторов тоже убраны.",
+     "en": "The run timer is removed across all Directives and Tiers. The old random weekly mutators (Harvester, Suppressor, Aid Specialist, Anchor, Hot Foot, Unyielding from Rise Up) are replaced by mutators tied to each Directive. mutator odds were removed as well."
+    },
+    "confidence": "confirmed",
+    "ref": "ubisoft.com (PTS notes 12 Nov 2026); divgaming.com (26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Player Rating",
+     "en": "Player Rating"
+    },
+    "text": {
+     "ru": "Рейтинг личный даже в группе и показан на HUD как грейд I–V. Шкала I = 0–299, II = 300–549, III = 550–799, IV = 800–999, V = 1000. Лучший грейд по тирам: T1 — III, T2 — IV, T3 и T4 — V. Повышают рейтинг (по Ubisoft): серия убийств с интервалом до 5 секунд, хедшоты и убийства гранатой, убийства врагов вне укрытия, поднятие и лечение союзников, бафф союзников через Smart Cover, уничтожение слабых точек. Очки серия +40, Smart Cover +40, граната +20, лечение +20, слабая точка +20, хедшот +5, враг вне укрытия +5. Если вас кладут, рейтинг падает.",
+     "en": "Rating is personal even in a group and shows on the HUD as grade I–V. Scale I = 0–299, II = 300–549, III = 550–799, IV = 800–999, V = 1,000. Best grade by Tier: T1 is III, T2 is IV, T3 and T4 are V. Ubisoft lists these sources: consecutive kills within 5 s, headshot and grenade kills, kills on enemies outside cover, reviving and healing allies, buffing allies with Smart Cover, destroying weak points. Point values chain +40, Smart Cover +40, grenade +20, heal +20, weak point +20, headshot +5, enemy outside cover +5. Getting downed lowers Rating."
+    },
+    "confidence": "single-source",
+    "ref": "ubisoft.com (sources and grades, confirmed); divgaming.com (point values and grade thresholds, community data, 26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Рейтинг за поднятие союзников",
+     "en": "Rating from revives"
+    },
+    "text": {
+     "ru": "Ubisoft включает поднятие союзников в источники рейтинга. Как это работает в живой версии, не подтверждено.",
+     "en": "Ubisoft lists reviving as a Rating source. How it works live is not confirmed."
+    },
+    "confidence": "single-source",
+    "ref": "ubisoft.com (PTS known issues 12 Nov 2026); divgaming.com (26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Шанс Prototype Gear",
+     "en": "Prototype Gear chance"
+    },
+    "text": {
+     "ru": "Шанс Prototype Gear с обычного лута и Targeted Loot зависит от тира и вашего рейтинга. По данным сообщества: при рейтинге 0 — T1 4,5%, T2 7,5%, T3 9,5%, T4 12%. На потолке тира — T1 11,76% (550), T2 33,1% (800), T3 59,5% (1000), T4 72% (1000). Отсюда главное правило: падать нельзя, рейтинг важнее скорости.",
+     "en": "Prototype Gear chance from regular drops and Targeted Loot depends on Tier and your Rating. Community data: at Rating 0, T1 4.5%, T2 7.5%, T3 9.5%, T4 12%. At the Tier cap, T1 11.76% (550), T2 33.1% (800), T3 59.5% (1,000), T4 72% (1,000). The takeaway: don't get downed, Rating matters more than speed."
+    },
+    "confidence": "single-source",
+    "ref": "divgaming.com (community data, not Ubisoft, 26 Nov 2026); ubisoft.com (principle)"
+   },
+   {
+    "title": {
+     "ru": "Награды за прохождение",
+     "en": "Completion rewards"
+    },
+    "text": {
+     "ru": "По разбору r/thedivision первой недели. T1: 441 750 XP, 569 Season XP, 3 Prototype Credits. T2: 766 750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1 106 750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP не указан, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. То есть Field Recon Data, SHD Calibration и Exotic Components теперь дают с T2/T3, а не только на старом Tier 10.",
+     "en": "From a launch-week r/thedivision breakdown. T1: 441,750 XP, 569 Season XP, 3 Prototype Credits. T2: 766,750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. T3: 1,106,750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. T4: XP TBA, 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. So Field Recon Data, SHD Calibration and Exotic Components now come from T2/T3 onward, not only from the old Tier 10."
+    },
+    "confidence": "single-source",
+    "ref": "divgaming.com citing r/thedivision (26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Prototype Credits",
+     "en": "Prototype Credits"
+    },
+    "text": {
+     "ru": "Escalation Tokens переименованы в Prototype Credits и работают так же: их получают за прохождение миссий и тратят у вендора (кэши, награды). Ставок токенами на вход больше нет. Схемы (Prototype Schematics) в основном берутся из кэшей Prototype Requisition Vendor, остальные — с миссий и Legendary-боссов.",
+     "en": "Escalation Tokens were renamed Prototype Credits and work the same way: earned by finishing missions, spent at a vendor (caches, rewards). There is no entry wager any more. Prototype Schematics mainly come from Prototype Requisition Vendor caches, the rest from missions and Legendary bosses."
+    },
+    "confidence": "confirmed",
+    "ref": "keengamer.com (14 Nov 2026); ubisoft.com PTS notes; divgaming.com"
+   },
+   {
+    "title": {
+     "ru": "Directive: Marked (соло)",
+     "en": "Directive: Marked (solo)"
+    },
+    "text": {
+     "ru": "Урон по врагу помечает его как вашу цель. Метка держится до смерти врага. По чужой метке вы бьёте слабее, и часть урона отражается в вас. Убийства дают Hunter stacks. Лимит стаков: соло 12, вдвоём 9, втроём 6, вчетвером по 3. Попадание из пистолета по своей метке тратит 3 стака: цель получает Ensnare, вам чинится часть брони и временно растёт Weapon Handling. Рейтинг дают выстрелы из пистолета с тратой стаков, урон по Ensnared-целям и быстрый набор стаков.",
+     "en": "Damaging an enemy marks it as your target. The mark lasts until the enemy dies. Hitting a teammate's mark deals less damage and reflects some back to you. Kills build Hunter stacks. Stack caps: solo 12, duo 9, trio 6, four players 3 each. A sidearm hit on your mark spends 3 stacks to Ensnare it, repair some Armor and briefly boost Weapon Handling. Rating comes from sidearm shots that spend stacks, damage to Ensnared enemies, and fast stack gain."
+    },
+    "confidence": "confirmed",
+    "ref": "ubisoft.com (PTS notes 12 Nov 2026); keengamer.com (percentages, PTS build)"
+   },
+   {
+    "title": {
+     "ru": "Directive: Core Build",
+     "en": "Directive: Core Build"
+    },
+    "text": {
+     "ru": "Цвет игрока определяется атрибутом ядра, которого у вас больше всего. Red: бонус к урону на дальней дистанции, стаки за урон и убийства издалека; каждый стак даёт +Weapon Handling, но и вы получаете больше урона; полные 6 стаков — урон чинит броню группе. Blue: больше Threat и урона из укрытия (по gamewiredaily — вне укрытия, источники расходятся); стаки за получаемый урон и убийство того, кто вас ударил; стак даёт Damage Resistance и снижает Hazard Protection; полные стаки — урон с шансом накладывает Shock. Yellow: бонус к урону по врагам под статус-эффектами, стаки за наложение статусов и такие убийства; стак даёт Skill Efficiency и Threat; полные стаки — Damage to Armor по Critical Damage. Враги тоже окрашены случайно: красные получают меньше урона и иногда бьют двойным, синие получают больше, но отражают часть, жёлтые шокируют игрока без брони. Рейтинг: набор стаков, убийства врагов своего цвета, активация способности.",
+     "en": "Your colour is your most-invested Core attribute. Red: bonus damage at long range; stacks from long-range damage and kills; each stack adds Weapon Handling but also damage taken; 6 stacks make damage repair group Armor. Blue: more Threat and damage from cover (gamewiredaily says out of cover; sources conflict); stacks from taking damage and killing whoever hit you; each stack adds Damage Resistance and lowers Hazard Protection; full stacks give damage a chance to Shock. Yellow: bonus weapon damage vs status-affected enemies; stacks from applying statuses and killing affected enemies; each stack adds Skill Efficiency and Threat; full stacks grant Damage to Armor based on Critical Damage. Enemies get random colours: Red take less damage and sometimes deal double, Blue take more but reflect some, Yellow Shock players with no armor. Rating: gaining stacks, killing enemies of your colour, triggering your ability."
+    },
+    "confidence": "confirmed",
+    "ref": "ubisoft.com (PTS notes 12 Nov 2026); keengamer.com; gamewiredaily.net (27 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Directive: Collaboration",
+     "en": "Directive: Collaboration"
+    },
+    "text": {
+     "ru": "Режим про роли: агро, статусы, помощь союзникам. Resolve копится у агентов и врагов от получаемого урона. Threat ускоряет набор, статус-эффекты его замедляют. Враги бьют слабее вблизи и сильнее издалека. На полном Resolve следующий выстрел из пистолета тратит его: бонусный урон, Shock по ближайшим врагам, бафф группе. Враги на полном Resolve применяют свою способность при следующей атаке. Wounded накладывается при уроне по здоровью и режет Weapon Handling, скорострельность и Critical Hit Chance. Урон в состоянии Wounded может вызвать Bleed. Снимается полным восстановлением здоровья и брони. Мутатор Active Mesh даёт части врагов повышенные Damage Resistance и Status Resistance. Урон навыков игнорирует Damage Resistance, а Shock или выстрел с Resolve отключает Mesh. Рейтинг: снятие Wounded с союзников, снижение Resolve врагов, активация своей способности Resolve.",
+     "en": "A roles mode: drawing fire, applying statuses, supporting allies. Agents and enemies build Resolve from damage taken; Threat speeds it up, status effects slow it. Enemies deal less damage up close and more at range. At full Resolve your next sidearm hit spends it for bonus damage, Shocks nearby enemies and buffs the group. Enemies at full Resolve trigger their own ability on their next attack. Wounded is applied by health damage and cuts Weapon Handling, Rate of Fire and Critical Hit Chance; more damage while Wounded can cause Bleed; restoring Health and Armor to full clears it. The Active Mesh mutator gives some enemies extra Damage and Status Resistance; skill damage ignores that Damage Resistance, and Shock or a Resolve shot disables Mesh. Rating: clearing Wounded from teammates, lowering enemy Resolve, triggering your Resolve ability."
+    },
+    "confidence": "confirmed",
+    "ref": "ubisoft.com (PTS notes 12 Nov 2026); keengamer.com (percentages)"
+   },
+   {
+    "title": {
+     "ru": "Соло, группа и матчмейкинг",
+     "en": "Solo, group and matchmaking"
+    },
+    "text": {
+     "ru": "Marked задуман под соло: в группе лимит стаков делится, а стрельба по чужим меткам наказывается. Core Build и Collaboration — групповые и ролевые. Матчмейкинг учитывает и Directive, и Tier. на PTS подтверждение тира отключало матчмейкинг, поэтому группу лучше собрать заранее; для живой версии это не проверено.",
+     "en": "Marked is built for solo: stack caps shrink in groups and shooting teammates' marks is penalised. Core Build and Collaboration are group and role modes. Matchmaking uses both Directive and Tier. on the PTS confirming a Tier disabled matchmaking, so form the group first; not verified for live."
+    },
+    "confidence": "confirmed",
+    "ref": "ubisoft.com; keengamer.com (PTS matchmaking note, single-source)"
+   },
+   {
+    "title": {
+     "ru": "Сбросы и ротация",
+     "en": "Resets and rotation"
+    },
+    "text": {
+     "ru": "В Rise Up (апрель 2026) пять миссий Escalation менялись каждую неделю по вторникам. Есть ли еженедельная ротация в Spearfall, источники не говорят.",
+     "en": "In Rise Up (April 2026), five Escalation missions rotated weekly on Tuesdays. No source says whether weekly rotation remains in Spearfall."
+    },
+    "confidence": "outdated",
+    "ref": "ubisoft.com Rise Up post (1 Apr 2026); divgaming.com (26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Список миссий по сложности",
+     "en": "Missions by difficulty"
+    },
+    "text": {
+     "ru": "Самые лёгкие: Lincoln Memorial, DCD Headquarters, American History Museum, Bank Headquarters, Viewpoint Museum, Air & Space Museum, Potomac Event Center. Тяжелее: Jefferson Trade Center, The Pentagon, Camp White Oak, District Union Arena, Roosevelt Island, The Art Museum, Manning National Zoo, Capitol Building. Самая тяжёлая: DARPA Research Labs. Срезки: в The Pentagon уничтожьте Marauder в последней комнате пораньше, в District Union Arena быстро убейте финальную волну босса, чтобы не пошла следующая.",
+     "en": "Easiest: Lincoln Memorial, DCD Headquarters, American History Museum, Bank Headquarters, Viewpoint Museum, Air & Space Museum, Potomac Event Center. Harder: Jefferson Trade Center, The Pentagon, Camp White Oak, District Union Arena, Roosevelt Island, The Art Museum, Manning National Zoo, Capitol Building. Hardest: DARPA Research Labs. Shortcuts: destroy the Marauder in The Pentagon's last room early; kill the final boss wave in District Union Arena fast to stop the next wave."
+    },
+    "confidence": "single-source",
+    "ref": "divgaming.com (26 Nov 2026)"
+   },
+   {
+    "title": {
+     "ru": "Старая система (до Spearfall)",
+     "en": "Old system (pre-Spearfall)"
+    },
+    "text": {
+     "ru": "Для справки: в Rise Up–Into the Dark было 10 тиров на миссию. Нижний тир бесплатный, выше нужна ставка Escalation Tokens. Одна попытка без чекпойнтов, таймер. При вайпе или истечении таймера забег провален, токены сгорают. Ведущий группы платил и получал основную награду. Гайды про «Tier 10» и награды Tier 10 относятся к этой системе и устарели.",
+     "en": "For reference: from Rise Up through Into the Dark there were 10 tiers per mission. The lowest was free, higher ones required an Escalation Token wager. One attempt, no checkpoints, a timer. A wipe or timeout failed the run and lost the tokens. The group leader paid and got the main reward. Guides about 'Tier 10' and its rewards refer to this system and are outdated."
+    },
+    "confidence": "outdated",
+    "ref": "ubisoft.com Rise Up post (1 Apr 2026); destructoid.com (Y8S2)"
+   }
+  ],
+  "tiers": [
+   {
+    "tier": "1",
+    "title": {
+     "ru": "Tier 1 — вход и знакомство с Directive",
+     "en": "Tier 1: entry and learning the Directive"
+    },
+    "expect": {
+     "ru": "Открыт с 40 уровня, без требования по SHD. Враги: 170% урона, 200% здоровья и брони. Лучший грейд — III, по таблице дропа потолок около 550 рейтинга. Чтобы открыть Tier 2, нужно закончить миссию на этом потолке (и иметь 250 SHD).",
+     "en": "Open from level 40, no SHD requirement. Enemies: 170% damage, 200% health and armor. Best grade is III; the drop table suggests a cap around 550 Rating. To unlock Tier 2, finish a mission at that cap (and have SHD 250)."
+    },
+    "dangers": {
+     "ru": "Главная угроза — не враги, а потеря рейтинга: одно падение стоит −200, и выйти на максимум тира уже трудно. В Marked легко сбить стаки, если стрелять не по своей метке в группе.",
+     "en": "The main threat is losing Rating, not the enemies: one down costs −200 and makes the cap hard to reach. In Marked you can waste damage by hitting a teammate's mark in a group."
+    },
+    "tips": {
+     "ru": [
+      "Используйте T1, чтобы освоить механику своей Directive: в Marked добивайте метку пистолетом (3 стака → Ensnare), в Core Build проверьте, какой у вас цвет.",
+      "Набирайте рейтинг сериями убийств с интервалом до 5 секунд (+40) и уничтожением слабых точек (+20).",
+      "Не спешите: таймера нет, рейтинг важнее скорости."
+     ],
+     "en": [
+      "Use T1 to learn your Directive: in Marked, finish your mark with the sidearm (3 stacks → Ensnare); in Core Build, check which colour you are.",
+      "Build Rating with kill chains within 5 s (+40) and weak-point kills (+20).",
+      "Farm the easy missions list (Lincoln Memorial, DCD Headquarters, Bank Headquarters) while you push for the cap to unlock T2.",
+      "No rush: there is no timer, and Rating matters more than speed."
+     ]
+    },
+    "rewards": {
+     "ru": "По данным сообщества: 441 750 XP, 569 Season XP, 3 Prototype Credits. Без Field Recon Data, SHD Calibration и Exotic Components. Шанс Prototype Gear от 4,5% (рейтинг 0) до 11,76% (550).",
+     "en": "Community data: 441,750 XP, 569 Season XP, 3 Prototype Credits. No Field Recon Data, SHD Calibration or Exotic Components. Prototype Gear chance 4.5% (Rating 0) to 11.76% (550)."
+    },
+    "recommended_build": {
+     "ru": "Подойдёт любой собранный эндгейм-билд уровня Heroic: Striker AR, Concentrated Company, Heartbreaker. Главное, чтобы билд подходил под выбранную Directive.",
+     "en": "Any finished Heroic-level endgame build works: Striker AR, Concentrated Company, Heartbreaker. What matters is fitting the chosen Directive."
+    },
+    "confidence": "single-source",
+    "ref": "divgaming.com (26 Nov 2026); ubisoft.com (unlock rules)"
+   },
+   {
+    "tier": "2",
+    "title": {
+     "ru": "Tier 2 — первые материалы",
+     "en": "Tier 2: first materials"
+    },
+    "expect": {
+     "ru": "Нужно 250 SHD. Враги: 220% урона, 350% здоровья и брони. Это первый заметный скачок: враги становятся почти вдвое толще, чем на T1. Лучший грейд — IV, потолок около 800 рейтинга. С этого тира начинают падать Field Recon Data и SHD Calibration.",
+     "en": "Requires SHD 250. Enemies: 220% damage, 350% health and armor, the first big jump (almost twice as tanky as T1). Best grade is IV, cap around 800 Rating. Field Recon Data and SHD Calibration start dropping here."
+    },
+    "dangers": {
+     "ru": "Враги заметно толще, и билды на чистом уроне без сустейна начинают падать. В Core Build красные враги иногда бьют двойным уроном. В Collaboration враги сильнее бьют издалека, так что стоять открыто на дистанции опасно.",
+     "en": "Enemies are much tankier, and pure-damage builds with no sustain start dropping. In Core Build, Red enemies sometimes deal double damage. In Collaboration, enemies hit harder at range, so standing in the open at distance is dangerous."
+    },
+    "tips": {
+     "ru": [
+      "Добавьте сустейн: Reviver Hive, починку брони (Memento, Ensnare в Marked, полные стаки Red Core).",
+      "Порядок целей сначала баферы и хилеры, затем танки, затем все остальные.",
+      "Играйте от высоких укрытий и выглядывайте так, чтобы вас видел только один враг за раз.",
+      "Для рейтинга добавьте хедшоты (+5) и убийства врагов вне укрытия (+5); в группе ставьте Smart Cover союзникам (+40)."
+     ],
+     "en": [
+      "Add sustain: Reviver Hive, armor repair (Memento, Ensnare in Marked, full Red Core stacks).",
+      "Kill order buffers and healers first, then tanks, then everything else.",
+      "Use tall cover and peek so only one enemy can see you at a time.",
+      "For Rating, add headshots (+5) and kills on enemies outside cover (+5); in groups, give allies Smart Cover (+40)."
+     ]
+    },
+    "rewards": {
+     "ru": "По данным сообщества: 766 750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. Шанс Prototype Gear от 7,5% (0) до 33,1% (800).",
+     "en": "Community data: 766,750 XP, 589 Season XP, 4 Prototype Credits, 7 Field Recon Data, 2 SHD Calibration. Prototype Gear chance 7.5% (0) to 33.1% (800)."
+    },
+    "recommended_build": {
+     "ru": "Оптимизированный эндгейм-билд с сустейном: соло — Striker AR (Ratel или Memento-версия), в группе — CoCo, при желании с танком Aegis.",
+     "en": "An optimised endgame build with sustain: solo, Striker AR (Ratel or Memento version); group, CoCo, optionally with an Aegis tank."
+    },
+    "confidence": "single-source",
+    "ref": "divgaming.com (26 Nov 2026); xboosty.com (26 Nov 2026)"
+   },
+   {
+    "tier": "3",
+    "title": {
+     "ru": "Tier 3 — грейд V и Exotic Components",
+     "en": "Tier 3: grade V and Exotic Components"
+    },
+    "expect": {
+     "ru": "Нужно 500 SHD. Враги: 300% урона, 550% здоровья и брони. Это первый тир, где доступен грейд V (1000 рейтинга), и первый, где дают Exotic Components. Для открытия T4 нужно пройти миссию с рейтингом 1000 (и иметь 1000 SHD).",
+     "en": "Requires SHD 500. Enemies: 300% damage, 550% health and armor. First Tier where grade V (1,000 Rating) is possible and the first that awards Exotic Components. To unlock T4, finish at 1,000 Rating (and have SHD 1,000)."
+    },
+    "dangers": {
+     "ru": "Чтобы выйти на рейтинг 1000, нужен почти чистый забег: каждое падение отнимает 200. Тяжёлые миссии (DARPA Research Labs, Capitol Building, The Pentagon) резко повышают риск.",
+     "en": "Reaching 1,000 Rating needs a near-clean run: every down costs 200. Hard missions (DARPA Research Labs, Capitol Building, The Pentagon) sharply raise the risk."
+    },
+    "tips": {
+     "ru": [
+      "Если упал союзник, поднимайте в таком порядке: ближайший союзник, потом саппорт, потом остальные.",
+      "В группе берите роли: танк (Aegis) держит агро, хилер (Future Initiative) лечит и снимает Wounded в Collaboration, остальные наносят урон.",
+      "В Marked держите Ensnare как кнопку починки брони: стаки — это ваш ресурс выживания, не тратьте их впустую."
+     ],
+     "en": [
+      "For 1,000-Rating attempts, pick the easy missions list.",
+      "Revive order closest teammate, then support, then everyone else.",
+      "Use roles in a group: tank (Aegis) holds aggro, healer (Future Initiative) heals and clears Wounded in Collaboration, everyone else deals damage.",
+      "In Marked, treat Ensnare as your armor-repair button: stacks are your survival resource, don't waste them."
+     ]
+    },
+    "rewards": {
+     "ru": "По данным сообщества: 1 106 750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. Шанс Prototype Gear от 9,5% (0) до 59,5% (1000).",
+     "en": "Community data: 1,106,750 XP, 604 Season XP, 5 Prototype Credits, 10 Field Recon Data, 4 SHD Calibration, 2 Exotic Components. Prototype Gear chance 9.5% (0) to 59.5% (1,000)."
+    },
+    "recommended_build": {
+     "ru": "Полностью оптимизированный билд с сустейном. Соло — Striker (Ratel/Memento) или Escalation Striker LMG. В группе — CoCo, танк Aegis, хилер Future Initiative, при координированной игре Field General.",
+     "en": "A fully optimised build with sustain. Solo: Striker (Ratel/Memento) or Escalation Striker LMG. Group: CoCo, Aegis tank, Future Initiative healer, and Field General if the team coordinates."
+    },
+    "confidence": "single-source",
+    "ref": "divgaming.com (26 Nov 2026); xboosty.com (26 Nov 2026)"
+   },
+   {
+    "tier": "4",
+    "title": {
+     "ru": "Tier 4 — максимум (SHD 1000)",
+     "en": "Tier 4: the top (SHD 1,000)"
+    },
+    "expect": {
+     "ru": "Нужно 1000 SHD и рейтинг 1000 на T3. Враги: 400% урона, 800% здоровья и брони. Лучший шанс Prototype Gear в игре: 12% при нуле и 72% при рейтинге 1000. сложнее Escalation в Spearfall только Legendary.",
+     "en": "Requires SHD 1,000 and a 1,000-Rating T3 clear. Enemies: 400% damage, 800% health and armor. Best Prototype Gear odds in the game: 12% at 0 and 72% at 1,000 Rating. only Legendary is harder than Escalation in Spearfall."
+    },
+    "dangers": {
+     "ru": "Враги бьют в 4 раза сильнее базы, так что стекло без брони умирает за секунды.",
+     "en": "Enemies hit for 4x base, so glass cannons with no armor die in seconds."
+    },
+    "tips": {
+     "ru": [
+      "Играйте заранее собранной группой с ролями (танк, хилер, урон), а не через случайный матчмейкинг.",
+      "Соло — только Marked: у вас все 12 Hunter stacks и полный бонус Damage Resistance.",
+      "В Core Build собирайте группу из разных цветов (Red, Blue, Yellow), чтобы у каждого были враги своего цвета для рейтинга.",
+      "В Collaboration держите дистанцию короткой (враги слабее вблизи) и снимайте Active Mesh через Shock или урон навыков."
+     ],
+     "en": [
+      "Run with a pre-made group with roles (tank, healer, DPS), not random matchmaking.",
+      "Solo, play Marked only: you get all 12 Hunter stacks and their full Damage Resistance.",
+      "In Core Build, mix colours (Red, Blue, Yellow) so everyone has enemies of their own colour for Rating.",
+      "In Collaboration, keep fights close (enemies deal less damage up close) and strip Active Mesh with Shock or skill damage."
+     ]
+    },
+    "rewards": {
+     "ru": "По данным сообщества: XP и Season XP не опубликованы; 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. Шанс Prototype Gear от 12% (0) до 72% (1000).",
+     "en": "Community data: XP and Season XP TBA; 7 Prototype Credits, 10 Field Recon Data, 5 SHD Calibration, 4 Exotic Components. Prototype Gear chance 12% (0) to 72% (1,000)."
+    },
+    "recommended_build": {
+     "ru": "Лучшие билды с броней и ролями. Соло — Striker с Memento или Belstone, в Marked. В группе — Aegis-танк, Future Initiative-хилер и CoCo/Escalation Striker на урон. Жёлтый Eclipse подходит для Yellow Core в Core Build.",
+     "en": "Top builds with armor and roles. Solo: Striker with Memento or Belstone, in Marked. Group: Aegis tank, Future Initiative healer, CoCo or Escalation Striker for damage. Yellow Eclipse suits Yellow Core in Core Build."
+    },
+    "confidence": "single-source",
+    "ref": "divgaming.com (26 Nov 2026); xboosty.com (26 Nov 2026)"
+   }
+  ],
+  "builds": [
+   {
+    "id": "striker-ratel-marked",
+    "name": {
+     "ru": "Striker AR (Ratel) для Marked",
+     "en": "Striker AR (Ratel) for Marked"
+    },
+    "mode": "solo",
+    "tiers": "1–4",
+    "why": {
+     "ru": "Бонус Striker умножается на всё остальное в билде, а Prototype-шмот не нужен. Сериями убийств он сам набирает рейтинг (+40 за серию), а добивание метки из пистолета даёт Ensnare с починкой брони.",
+     "en": "Striker's bonus multiplies on top of the rest of the build and it needs no Prototype gear. It earns Rating through kill chains (+40 per chain), and finishing the mark with the sidearm triggers Ensnare and armor repair."
+    },
+    "gear": {
+     "ru": "4pc Striker's Battlegear. Вариант Belstone: маска, рюкзак, кобура, наколенники Striker + нагрудник Everyday Carrier, перчатки свободные. Броневой вариант: маска, нагрудник, кобура, наколенники Striker + рюкзак Memento + перчатки 5.11 Deathgrips.",
+     "en": "4pc Striker's Battlegear. Belstone variant: Striker mask, backpack, holster, kneepads + Everyday Carrier chest, gloves free. Armored variant: Striker mask, chest, holster, kneepads + Memento backpack + 5.11 Deathgrips gloves."
+    },
+    "weapons": "The Ratel (AR) + sidearm for Ensnare",
+    "skills": "Reviver Hive (+ second skill of choice)",
+    "spec": "Technician (Belstone variant); free choice (Armored variant)",
+    "db_build_id": "ratel-striker",
+    "confidence": "single-source",
+    "ref": "xboosty.com (26 Nov 2026)"
+   },
+   {
+    "id": "escalation-striker-lmg",
+    "name": {
+     "ru": "Escalation Striker (LMG + Overdogs)",
+     "en": "Escalation Striker (LMG + Overdogs)"
+    },
+    "mode": "both",
+    "tiers": "1–4",
+    "why": {
+     "ru": "LMG с Frenzy держит длинную серию огня и стаки Striker, а Overdogs и Reviver Hive дают сустейн.",
+     "en": "A Frenzy LMG sustains long fire and Striker stacks; Overdogs and Reviver Hive add sustain."
+    },
+    "gear": {
+     "ru": "Striker's Battlegear (включая нагрудник и рюкзак), перчатки Overdogs, маска The Hollow Man, аугмент Echo.",
+     "en": "Striker's Battlegear (including chest and backpack), Overdogs gloves, The Hollow Man mask, Echo augment."
+    },
+    "weapons": "LMG with Frenzy + fast AR",
+    "skills": "Reviver Hive + Decoy or EMP Sticky Bomb",
+    "spec": "Gunner",
+    "db_build_id": null,
+    "confidence": "single-source",
+    "ref": "divgaming.com escalation guide (26 Nov 2026; build carried over from Y8S3)"
+   },
+   {
+    "id": "coco-group",
+    "name": {
+     "ru": "Concentrated Company (CoCo) — групповой урон",
+     "en": "Concentrated Company (CoCo): group DPS"
+    },
+    "mode": "group",
+    "tiers": "1–4",
+    "why": {
+     "ru": "групповой выбор для Escalation. CoCo помечает врагов, и каждое убийство помеченного даёт стак урона оружия и крита каждому участнику. На полных стаках бьёт примерно на 18% сильнее Striker с той же пушкой, в группе стаки набираются за ~90 секунд. Pestilence LMG тоже работает: его DoT перекидывается на других при смерти цели.",
+     "en": "CoCo marks enemies, and every marked kill gives each contributing ally a stack of weapon and crit damage. At full stacks it hits about 18% harder than Striker with the same gun, and a group fills stacks in ~90 s. Pestilence LMG also works, since its DoT spreads when the target dies."
+    },
+    "gear": {
+     "ru": "4pc Concentrated Company, нагрудник Equalizer (безопаснее в матчмейкинге) или Perfect Glass Cannon (+~5% урона в голову, но +60% получаемого урона), два аугмента Paradox, около 60% шанса крита.",
+     "en": "4pc Concentrated Company, Equalizer chest (safer in matchmaking) or Perfect Glass Cannon (+~5% headshot damage but +60% damage taken), two Paradox augments, ~60% crit chance."
+    },
+    "weapons": "Sheriff or a Frenzy LMG (Pestilence alternative)",
+    "skills": "not listed in source",
+    "spec": "not listed in source",
+    "db_build_id": "concentrated-company-group",
+    "confidence": "single-source",
+    "ref": "xboosty.com (26 Nov 2026)"
+   },
+   {
+    "id": "aegis-smg-tank",
+    "name": {
+     "ru": "Aegis — SMG-танк",
+     "en": "Aegis SMG tank"
+    },
+    "mode": "group",
+    "tiers": "2–4",
+    "why": {
+     "ru": "Spearfall удвоил Threat у SMG и добавил +150% Threat двухпредметному бонусу Aegis, так что враги держатся на танке. Aegis даёт 5% Damage Resistance за каждого врага, который в вас целится. Особенно полезен в Collaboration: там награждают за привлечение огня, а у Blue Core ещё и Threat. Соло дополнительный Threat почти бесполезен.",
+     "en": "Spearfall doubled SMG Threat and added +150% Threat to the Aegis 2pc, so enemies stick to the tank. Aegis gives 5% Damage Resistance per enemy targeting you. Especially useful in Collaboration, which rewards drawing fire, and with Blue Core's extra Threat. Extra Threat does little solo."
+    },
+    "gear": {
+     "ru": "4pc Aegis (маска, перчатки, кобура, наколенники), нагрудник Palisade Steelworks с Obliterate, рюкзак с Perfect Clutch. Примерно 5,4 млн здоровья и 2,8 млн брони. Альтернатива — Foundry Bulwark с нагрудником Provocator.",
+     "en": "4pc Aegis (mask, gloves, holster, kneepads), Palisade Steelworks chest with Obliterate, Perfect Clutch backpack. About 5.4M health and 2.8M armor. Alternative: Foundry Bulwark with Provocator chest."
+    },
+    "weapons": "The Apartment + Underboss (SMGs)",
+    "skills": "Striker Ballistic Shield + Defender Drone",
+    "spec": "Firewall",
+    "db_build_id": "aegis-tank",
+    "confidence": "single-source",
+    "ref": "xboosty.com (26 Nov 2026)"
+   },
+   {
+    "id": "future-initiative-healer",
+    "name": {
+     "ru": "Future Initiative — хилер",
+     "en": "Future Initiative healer"
+    },
+    "mode": "group",
+    "tiers": "2–4",
+    "why": {
+     "ru": "Лечение союзников даёт рейтинг (+20), а в Collaboration снятие Wounded (через полное восстановление здоровья и брони) — отдельный источник рейтинга. Хилер помогает группе не падать, а значит не терять по 200 рейтинга.",
+     "en": "Healing allies earns Rating (+20), and in Collaboration clearing Wounded (by restoring full Health and Armor) is its own Rating source. It keeps the group from going down and losing 200 Rating each time."
+    },
+    "gear": {
+     "ru": "Набор Future Initiative, рюкзак The Setup, аугмент Atomize. Future Initiative маска, нагрудник, кобура и наколенники, рюкзак Alps Summit Armament, перчатки BTSU Datagloves, всё на жёлтых ядрах.",
+     "en": "Future Initiative set, The Setup backpack, Atomize augment."
+    },
+    "weapons": "Scorpio + Lefty",
+    "skills": "Reinforcer Chem Launcher + Restorer Hive",
+    "spec": "Survivalist",
+    "db_build_id": "future-initiative-healer",
+    "confidence": "confirmed",
+    "ref": "divgaming.com (26 Nov 2026); grindout.com (undated)"
+   },
+   {
+    "id": "field-general-support",
+    "name": {
+     "ru": "Field General — командная поддержка",
+     "en": "Field General squad support"
+    },
+    "mode": "group",
+    "tiers": "3–4",
+    "why": {
+     "ru": "Новый сет Spearfall. стоит собирать только для скоординированного сквада; соло не рекомендуется. Прямо для Escalation источник его не называет, но он подходит под групповые Directive.",
+     "en": "New Spearfall set. only worth building for a coordinated squad; not for solo. The source does not explicitly tie it to Escalation, but it fits the group Directives."
+    },
+    "gear": {
+     "ru": "4pc Field General (рюкзак, нагрудник, перчатки, кобура), маска Forward Observer, наколенники Fox's Prayer (по базе калькулятора).",
+     "en": "4pc Field General (backpack, chest, gloves, holster), Forward Observer mask, Fox's Prayer kneepads (per the calculator database)."
+    },
+    "weapons": "Vertigo + UIC15 MOD2",
+    "skills": "not confirmed",
+    "spec": "not confirmed",
+    "db_build_id": "field-general-support",
+    "confidence": "single-source",
+    "ref": "xboosty.com (26 Nov 2026); shd.gg (27 Nov 2026, via db.json)"
+   },
+   {
+    "id": "tipping-scales-tinkerer-lmg",
+    "name": {
+     "ru": "Tipping Scales + Tinkerer (LMG)",
+     "en": "Tipping Scales + Tinkerer (LMG)"
+    },
+    "mode": "both",
+    "tiers": "2–4",
+    "why": {
+     "ru": "Два LMG (Frenzy и Fast Hands) дают долгий непрерывный огонь, это помогает держать серии убийств для рейтинга. Источник без даты и коммерческий.",
+     "en": "Two LMGs (Frenzy and Fast Hands) give long uninterrupted fire, which helps keep kill chains going for Rating. The source is undated and commercial."
+    },
+    "gear": {
+     "ru": "Маска Tinkerer, рюкзак, нагрудник, кобура и наколенники Tipping Scales на красных ядрах, перчатки Contractor's Gloves (красное ядро).",
+     "en": "Tinkerer mask; Red Core Tipping Scales backpack, chest, holster and kneepads; Red Core Contractor's Gloves."
+    },
+    "weapons": "Two GR9 or MK46 (one Frenzy, one Fast Hands)",
+    "skills": "Defender Drone, Decoy, Reviver Hive, Banshee Pulse (pick two)",
+    "spec": "Gunner",
+    "db_build_id": "tipping-scales-tinkerer-lmg",
+    "confidence": "single-source",
+    "ref": "grindout.com escalation builds bundle (undated, likely pre-Spearfall)"
+   },
+   {
+    "id": "sheriff-striker-solo",
+    "name": {
+     "ru": "Sheriff Striker — соло",
+     "en": "Sheriff Striker (solo)"
+    },
+    "mode": "solo",
+    "tiers": "1–3",
+    "why": {
+     "ru": "Ближний бой хорошо сочетается с Collaboration, где враги бьют слабее вблизи. Источник без даты.",
+     "en": "Shotgun Striker 'high-tier Escalation' bundle: Sheriff for burst up close, ACS-12 to build Striker stacks fast. Close range pairs well with Collaboration, where enemies hit softer up close. The source is undated."
+    },
+    "gear": {
+     "ru": "Маска, рюкзак, нагрудник и кобура Striker на красных ядрах, перчатки Overdogs, наколенники Fox's Prayer (красное ядро).",
+     "en": "Red Core Striker mask, backpack, chest and holster; Overdogs gloves; Red Core Fox's Prayer kneepads."
+    },
+    "weapons": "Sheriff + ACS-12",
+    "skills": "Crusader Ballistic Shield, Decoy, Pulse, Reviver Hive (pick two)",
+    "spec": "Gunner",
+    "db_build_id": null,
+    "confidence": "single-source",
+    "ref": "grindout.com escalation builds bundle (undated, likely pre-Spearfall)"
+   },
+   {
+    "id": "eclipse-status-yellow",
+    "name": {
+     "ru": "Eclipse Protocol — статусы (Yellow Core)",
+     "en": "Eclipse Protocol status build (Yellow Core)"
+    },
+    "mode": "group",
+    "tiers": "2–4",
+    "why": {
+     "ru": "По Ubisoft, Yellow Core в Core Build получает бонус к урону по врагам под статусами и стаки за наложение статусов. Билд на распространение статусов подходит сюда прямо. Shock также снимает Active Mesh в Collaboration.",
+     "en": "Per Ubisoft, Yellow Core in Core Build gets bonus damage vs status-affected enemies and stacks from applying statuses, so a status-spreading build fits directly. Shock also strips Active Mesh in Collaboration."
+    },
+    "gear": {
+     "ru": "Spearfall-вариант из базы: маска Vile, рюкзак Electrique, 4pc Eclipse Protocol.",
+     "en": "Spearfall variant in the db: Vile mask, Electrique backpack, 4pc Eclipse Protocol."
+    },
+    "weapons": "Scorpio + Lefty; Iron Lung + Lefty (Spearfall db variant)",
+    "skills": "Riot Foam Chem Launcher + Jammer Pulse",
+    "spec": "Survivalist",
+    "db_build_id": "eclipse-status",
+    "confidence": "single-source",
+    "ref": "grindout.com (undated); ubisoft.com (Yellow Core mechanics, 12 Nov 2026)"
+   }
+  ],
+  "general_tips": {
+   "ru": [
+    "Не падать важнее всего: каждое падение стоит около −200 рейтинга, а рейтинг определяет шанс Prototype Gear и открытие следующего тира.",
+    "Таймера больше нет, поэтому играйте медленно и от укрытий: высокие укрытия, выглядывать под один угол.",
+    "Порядок целей: баферы и хилеры, затем танки, затем остальные. Порядок поднятия: ближайший, затем саппорт, затем остальные.",
+    "Выбирайте Directive под билд: соло — Marked; красный DPS — Red Core; танк — Blue Core или Collaboration; статусы — Yellow Core.",
+    "В Marked в группе не стреляйте по чужим меткам: урон падает, и часть отражается в вас.",
+    "Источники рейтинга во всех Directive: серии убийств до 5 секунд, хедшоты, гранаты, убийства врагов вне укрытия, слабые точки, лечение и Smart Cover на союзников.",
+    "Для попыток выйти на потолок рейтинга берите лёгкие миссии (Lincoln Memorial, DCD Headquarters, Bank Headquarters) и обходите DARPA Research Labs.",
+    "Для T2–T4 заранее набирайте SHD: 250 / 500 / 1000."
+   ],
+   "en": [
+    "Not going down matters most: each down costs about −200 Rating, and Rating drives Prototype Gear odds and the next-Tier unlock.",
+    "There is no timer any more, so play slow and from cover: tall cover, peek one angle at a time.",
+    "Kill order: buffers and healers, then tanks, then the rest. Revive order: closest, then support, then everyone else.",
+    "Match the Directive to your build: solo, Marked; red DPS, Red Core; tank, Blue Core or Collaboration; status, Yellow Core.",
+    "In Marked with a group, don't shoot teammates' marks: your damage drops and some reflects back to you.",
+    "Rating sources in every Directive: kill chains within 5 s, headshots, grenades, kills on enemies outside cover, weak points, healing and Smart Cover on allies.",
+    "For cap attempts, pick easy missions (Lincoln Memorial, DCD Headquarters, Bank Headquarters) and avoid DARPA Research Labs.",
+    "Bank SHD levels ahead of time for T2–T4: 250 / 500 / 1,000."
+   ]
+  },
+  "notes": {
+   "ru": "Не подтверждено официально: количество тиров (4) — Ubisoft пишет только «меньше тиров»; проценты урона, здоровья и брони врагов, пороги SHD, очки рейтинга, таблицы шансов Prototype и награды по тирам взяты и из разбора r/thedivision, Ubisoft их не публиковала. Потолок рейтинга T1 (~550) и T2 (~800) выведен из таблицы дропа. Награды XP за T4 неизвестны. Начисление рейтинга за поднятие противоречиво. Источники расходятся, даёт ли Blue Core урон из укрытия или вне его. Расписание сбросов и ротации миссий в Spearfall не найдено; еженедельная ротация по вторникам — данные Rise Up, устарели. Утверждение задачи, что Tier 10 даёт Field Recon Data, SHD Calibration и Exotic Components, относится к старой 10-тировой системе; сейчас эти материалы дают T2–T4.",
+   "en": "Not officially confirmed: the Tier count (4), since Ubisoft only says 'fewer Tiers'. Enemy damage/health/armor percentages, SHD gates, Rating point values, Prototype chance tables and per-Tier rewards come and an r/thedivision breakdown, not from Ubisoft. T1 (~550) and T2 (~800) Rating caps are inferred from the drop table. T4 XP rewards are unknown. Revive Rating is contradictory. Sources conflict on whether Blue Core boosts damage in or out of cover. No Spearfall reset or mission rotation schedule was found; weekly Tuesday rotation is Rise Up-era data and outdated. The brief's claim that Tier 10 gives Field Recon Data, SHD Calibration and Exotic Components refers to the old 10-tier system; those materials now come from T2–T4."
+  }
+ }
 }
