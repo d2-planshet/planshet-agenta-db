@@ -10061,7 +10061,7 @@
    ]
   }
  },
- "rev": 13,
+ "rev": 14,
  "materials": [
   {
    "en": "Titanium",
@@ -10399,7 +10399,7 @@
     "ru": {
      "talent": "Убрать оружие в кобуру для заряда: временный бонус к скорострельности и урону",
      "sources": [
-      "Трек сезонного пропуска Y8S1 (изначальный источник)",
+      "Трек сезонного пропуска Y8S1",
       "Countdown, целевой лут на штурмовые винтовки"
      ],
      "best_farm": "Countdown с целевым лутом на штурмовые винтовки",
@@ -10408,7 +10408,7 @@
     "en": {
      "talent": "Holster to prime: temporary rate-of-fire/damage boost",
      "sources": [
-      "Y8S1 Season Pass track (original source)",
+      "Y8S1 Season Pass track",
       "Countdown targeted loot (assault rifles)"
      ],
      "best_farm": "Countdown with targeted loot set to assault rifles",
@@ -12303,7 +12303,7 @@
     "ru": {
      "talent": "Slotted",
      "sources": [
-      "Season Track Y8S1, уровень 29 (изначальный источник)",
+      "Season Track Y8S1, уровень 29",
       "Целевой лут: маски / Countdown",
       "Чертёж: Retaliation — Истинные сыны, полное прохождение"
      ],
@@ -12313,7 +12313,7 @@
     "en": {
      "talent": "Slotted",
      "sources": [
-      "Y8S1 Season Track level 29 (original source)",
+      "Y8S1 Season Track level 29",
       "Targeted loot: masks / Countdown",
       "Blueprint: Retaliation — True Sons completion"
      ],
@@ -12661,7 +12661,7 @@
     "ru": {
      "talent": "Ablative Nano-Plating",
      "sources": [
-      "Боссы Истинных сынов (изначальный источник)",
+      "Боссы Истинных сынов",
       "Целевой лут: бронежилеты / Countdown",
       "Чертёж: Retaliation — Истинные сыны, полное прохождение"
      ],
@@ -12671,7 +12671,7 @@
     "en": {
      "talent": "Ablative Nano-Plating",
      "sources": [
-      "True Sons bosses (original source)",
+      "True Sons bosses",
       "Targeted loot: body armor / Countdown",
       "Blueprint: Retaliation — True Sons completion"
      ],
@@ -12879,7 +12879,7 @@
     "ru": {
      "talent": "Resolved",
      "sources": [
-      "Season Track Y8S3 Red Horizon, бесплатный уровень 29 (изначальный источник)",
+      "Season Track Y8S3 Red Horizon, бесплатный уровень 29",
       "Целевой лут: бронежилеты / Countdown",
       "Чертёж: Retaliation — ряд «Зеки»"
      ],
@@ -12889,7 +12889,7 @@
     "en": {
      "talent": "Resolved",
      "sources": [
-      "Y8S3 Red Horizon Season Track, free tier 29 (original source)",
+      "Y8S3 Red Horizon Season Track, free tier 29",
       "Targeted loot: body armor / Countdown",
       "Blueprint: Retaliation — Rikers row"
      ],
@@ -13580,7 +13580,7 @@
     "ru": {
      "talent": "Impervious",
      "sources": [
-      "Season Track Y8S2 Into the Dark (изначальный источник)",
+      "Season Track Y8S2 Into the Dark",
       "Экзотические кэши",
       "Целевой лут: наколенники / Countdown",
       "Чертёж: Retaliation"
@@ -13591,7 +13591,7 @@
     "en": {
      "talent": "Impervious",
      "sources": [
-      "Y8S2 Into the Dark Season Track (original source)",
+      "Y8S2 Into the Dark Season Track",
       "Exotic caches",
       "Targeted loot: kneepads / Countdown",
       "Blueprint: Retaliation"
