@@ -5985,7 +5985,7 @@
      ]
     },
     "calc_basis": {
-     "chc": "target 55-60% CHC, rest into CHD",
+     "chc": "Target 55-60% CHC, rest into CHD",
      "wd": "5 red cores x 15% = 75% + fixed +15% weapon damage on Tinkerer = 90%; 60% if holster/kneepads use armor cores"
     }
    },
@@ -5994,7 +5994,7 @@
     "wd": 90
    },
    "calc_basis": {
-    "chc": "Источники: цель 55–60% шанса крита, остальное в крит. урон",
+    "chc": "Цель 55–60% шанса крита, остальное в крит. урон",
     "wd": "5 красных ядер (рюкзак, нагрудник, перчатки, кобура, наколенники) × 15% = 75% + фикс."
    }
   },
@@ -10061,7 +10061,7 @@
    ]
   }
  },
- "rev": 12,
+ "rev": 13,
  "materials": [
   {
    "en": "Titanium",
