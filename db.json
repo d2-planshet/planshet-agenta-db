@@ -704,8 +704,10 @@
    "n": "Loaded for Bear",
    "slot": "gloves",
    "a": [
-    "loaded for bear"
-   ]
+    "loaded for bear",
+    "медвежья охота"
+   ],
+   "ru": "Медвежья охота"
   },
   {
    "n": "Waveform",
@@ -720,98 +722,111 @@
    "n": "Forward Observer",
    "slot": "mask",
    "a": [
-    "forward observer"
+    "forward observer",
+    "передовой наблюдатель"
    ],
-   "note": "новый экзотик Spearfall; русское название не проверено"
-  },
-  {
-   "n": "Претенденты на победу",
-   "slot": "gloves",
-   "ru": "Претенденты на победу",
-   "a": [
-    "претенденты на победу"
-   ],
-   "note": "экзотические перчатки; английское название не установлено"
+   "note": "новый экзотик Spearfall; русское название не проверено",
+   "ru": "Передовой наблюдатель"
   },
   {
    "n": "Harrier Pride",
    "a": [
-    "harrier pride"
+    "harrier pride",
+    "гордость «харриерс»"
    ],
    "slot": "backpack",
-   "exotic": true
+   "exotic": true,
+   "ru": "Гордость «Харриерс»"
   },
   {
    "n": "Centurion's Scabbard",
    "a": [
-    "centurion's scabbard"
+    "centurion's scabbard",
+    "ножны центуриона"
    ],
    "slot": "holster",
-   "exotic": true
+   "exotic": true,
+   "ru": "Ножны Центуриона"
   },
   {
    "n": "Tinkerer",
    "a": [
-    "tinkerer"
+    "tinkerer",
+    "кустарь"
    ],
    "slot": "mask",
-   "exotic": true
+   "exotic": true,
+   "ru": "Кустарь"
   },
   {
    "n": "Overdogs",
    "a": [
-    "overdogs"
+    "overdogs",
+    "претенденты на победу"
    ],
    "slot": "gloves",
-   "exotic": true
+   "exotic": true,
+   "ru": "Претенденты на победу"
   },
   {
    "n": "Iron Will",
    "a": [
-    "iron will"
+    "iron will",
+    "железная воля"
    ],
    "slot": "chest",
-   "exotic": true
+   "exotic": true,
+   "ru": "Железная воля"
   },
   {
    "n": "BTSU Datagloves",
    "a": [
-    "btsu datagloves"
+    "btsu datagloves",
+    "инфоперчатки черных бивней"
    ],
    "slot": "gloves",
-   "exotic": true
+   "exotic": true,
+   "ru": "Инфоперчатки Черных Бивней"
   },
   {
    "n": "Provocator",
    "a": [
-    "provocator"
+    "provocator",
+    "провокатор"
    ],
    "slot": "chest",
-   "exotic": true
+   "exotic": true,
+   "ru": "Провокатор"
   },
   {
    "n": "Catharsis",
    "a": [
-    "catharsis"
+    "catharsis",
+    "катарсис"
    ],
    "slot": "mask",
-   "exotic": true
+   "exotic": true,
+   "ru": "Катарсис"
   },
   {
    "n": "The Catalyst",
    "a": [
-    "the catalyst"
+    "the catalyst",
+    "катализатор"
    ],
    "slot": "mask",
-   "exotic": true
+   "exotic": true,
+   "ru": "Катализатор"
   },
   {
    "n": "Vile",
    "a": [
-    "vile"
+    "vile",
+    "злодей"
    ],
    "slot": "mask",
-   "exotic": true
+   "exotic": true,
+   "ru": "Злодей"
   }
  ],
  "named": [
@@ -836,13 +851,6 @@
    "slot": "chest",
    "a": [
     "equalizer"
-   ]
-  },
-  {
-   "n": "Overdogs",
-   "slot": "gloves",
-   "a": [
-    "overdogs"
    ]
   },
   {
@@ -1126,7 +1134,7 @@
     "орлоносец",
     "орлиное знамя"
    ],
-   "ru": "Орлиное Знамя"
+   "ru": "Орлиное знамя"
   },
   {
    "n": "Ratel",
@@ -1174,15 +1182,18 @@
    "a": [
     "fafnir",
     "фафнир"
-   ]
+   ],
+   "ru": "Фафнир"
   },
   {
    "n": "Tinkerer",
    "t": "Экзотик",
    "exotic": true,
    "a": [
-    "tinkerer"
-   ]
+    "tinkerer",
+    "кустарь"
+   ],
+   "ru": "Кустарь"
   },
   {
    "n": "Regulus",
@@ -1271,8 +1282,10 @@
    "t": "ПП",
    "exotic": false,
    "a": [
-    "underboss"
-   ]
+    "underboss",
+    "смотрящий"
+   ],
+   "ru": "Смотрящий"
   },
   {
    "n": "Lefty",
@@ -1317,18 +1330,22 @@
   {
    "n": "August",
    "a": [
-    "august"
+    "august",
+    "август"
    ],
    "t": "штурмовая винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Август"
   },
   {
    "n": "Chameleon",
    "a": [
-    "chameleon"
+    "chameleon",
+    "хамелеон"
    ],
    "t": "штурмовая винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Хамелеон"
   },
   {
    "n": "First Bloom",
@@ -1349,10 +1366,12 @@
   {
    "n": "Sheriff",
    "a": [
-    "sheriff"
+    "sheriff",
+    "шериф"
    ],
    "t": "дробовик",
-   "exotic": true
+   "exotic": true,
+   "ru": "Шериф"
   },
   {
    "n": "Black Market T821",
@@ -1413,26 +1432,32 @@
   {
    "n": "Vertigo",
    "a": [
-    "vertigo"
+    "vertigo",
+    "головокружение"
    ],
    "t": "ручной пулемёт",
-   "exotic": true
+   "exotic": true,
+   "ru": "Головокружение"
   },
   {
    "n": "Pakhan",
    "a": [
-    "pakhan"
+    "pakhan",
+    "пахан"
    ],
    "t": "ручной пулемёт",
-   "exotic": true
+   "exotic": true,
+   "ru": "Пахан"
   },
   {
    "n": "Pestilence",
    "a": [
-    "pestilence"
+    "pestilence",
+    "мор"
    ],
    "t": "ручной пулемёт",
-   "exotic": true
+   "exotic": true,
+   "ru": "Мор"
   },
   {
    "n": "RPK-74",
@@ -1453,26 +1478,32 @@
   {
    "n": "The Ratel",
    "a": [
-    "the ratel"
+    "the ratel",
+    "медоед"
    ],
    "t": "штурмовая винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Медоед"
   },
   {
    "n": "Mantis",
    "a": [
-    "mantis"
+    "mantis",
+    "богомол"
    ],
    "t": "снайперская винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Богомол"
   },
   {
    "n": "Prima Donna",
    "a": [
-    "prima donna"
+    "prima donna",
+    "примадонна"
    ],
    "t": "снайперская винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Примадонна"
   },
   {
    "n": "Classic M1A",
@@ -1501,18 +1532,22 @@
   {
    "n": "Nemesis",
    "a": [
-    "nemesis"
+    "nemesis",
+    "немезида"
    ],
    "t": "марксманская винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Немезида"
   },
   {
    "n": "Shroud",
    "a": [
-    "shroud"
+    "shroud",
+    "саван"
    ],
    "t": "марксманская винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Саван"
   },
   {
    "n": "UIC15 MOD2",
@@ -1549,18 +1584,22 @@
   {
    "n": "Liberty",
    "a": [
-    "liberty"
+    "liberty",
+    "свобода"
    ],
    "t": "пистолет",
-   "exotic": true
+   "exotic": true,
+   "ru": "Свобода"
   },
   {
    "n": "Mosquito",
    "a": [
-    "mosquito"
+    "mosquito",
+    "москит"
    ],
    "t": "пистолет",
-   "exotic": true
+   "exotic": true,
+   "ru": "Москит"
   },
   {
    "n": "Gear Shift",
@@ -1573,10 +1612,12 @@
   {
    "n": "Bittersweet",
    "a": [
-    "bittersweet"
+    "bittersweet",
+    "горькая радость"
    ],
    "t": "винтовка",
-   "exotic": true
+   "exotic": true,
+   "ru": "Горькая радость"
   },
   {
    "n": "Cooler",
@@ -1589,10 +1630,12 @@
   {
    "n": "Iron Lung",
    "a": [
-    "iron lung"
+    "iron lung",
+    "железный лун"
    ],
    "t": "ручной пулемёт",
-   "exotic": true
+   "exotic": true,
+   "ru": "Железный лун"
   }
  ],
  "builds": [
@@ -9376,42 +9419,49 @@
    ]
   }
  },
- "rev": 2,
+ "rev": 3,
  "materials": [
   {
    "en": "Titanium",
    "ru": "Титан",
-   "farm_ru": "Разбор снаряжения/оружия, ящики контрольных точек, Скавенджинг SHD Watch (после SHD 1000). Кап 9999 (с июня 2022)."
+   "farm_ru": "Разбор снаряжения/оружия, ящики контрольных точек, Скавенджинг SHD Watch (после SHD 1000).",
+   "cap": 9999
   },
   {
    "en": "Ceramics",
    "ru": "Керамика",
-   "farm_ru": "Разбор, контрольные точки, Скавенджинг. Кап 9999."
+   "farm_ru": "Разбор, контрольные точки, Скавенджинг.",
+   "cap": 9999
   },
   {
    "en": "Polycarbonate",
    "ru": "Поликарбонат",
-   "farm_ru": "Разбор, контрольные точки, Скавенджинг. Кап 9999."
+   "farm_ru": "Разбор, контрольные точки, Скавенджинг.",
+   "cap": 9999
   },
   {
    "en": "Carbon Fiber",
-   "ru": "Углеволокно",
-   "farm_ru": "Разбор, контрольные точки, Скавенджинг. Кап 9999."
+   "ru": "Углепластик",
+   "farm_ru": "Разбор, контрольные точки, Скавенджинг.",
+   "cap": 9999
   },
   {
    "en": "Electronics",
    "ru": "Электроника",
-   "farm_ru": "Разбор, контрольные точки, Скавенджинг. Кап 9999."
+   "farm_ru": "Разбор, контрольные точки, Скавенджинг.",
+   "cap": 9999
   },
   {
    "en": "Steel",
    "ru": "Сталь",
-   "farm_ru": "Разбор, контрольные точки, Скавенджинг. Кап 9999."
+   "farm_ru": "Разбор, контрольные точки, Скавенджинг.",
+   "cap": 9999
   },
   {
    "en": "Printer Filament",
-   "ru": "Нить для принтера",
-   "farm_ru": "Разбор модов (20 модов = 240 нити во время Expertise Surge по allthings.how; обычное значение не указано, вероятно вдвое меньше — вывод, не проверено), таргет-лут «Моды» в Countdown, Retaliation, обмен очков Скавенджинга. Кап 9999."
+   "ru": "Пластик для 3D-принтера",
+   "farm_ru": "Разбор модов (20 модов = 240 нити во время Expertise Surge по allthings.how; обычное значение не указано, вероятно вдвое меньше — вывод, не проверено), таргет-лут «Моды» в Countdown, Retaliation, обмен очков Скавенджинга.",
+   "cap": 9999
   },
   {
    "en": "Receiver Components",
@@ -9425,18 +9475,20 @@
   },
   {
    "en": "SHD Calibration",
-   "ru": "Калибровка ШД",
-   "farm_ru": "Эскалация Т10 (5), Скавенджинг (3 за клейм). Кап 1000."
+   "ru": "Калибратор Спецотряда",
+   "farm_ru": "Эскалация Т10 (5), Скавенджинг (3 за клейм).",
+   "cap": 4000
   },
   {
    "en": "Field Recon Data",
-   "ru": "Данные полевой разведки",
-   "farm_ru": "Эскалация Т10 (10), крафт набора (50 поликарбоната + 50 керамики → 5 FRD), Скавенджинг. Кап 1000."
+   "ru": "Полевые разведданные",
+   "farm_ru": "Эскалация Т10 (10), крафт набора (50 поликарбоната + 50 керамики → 5 FRD), Скавенджинг.",
+   "cap": 4000
   },
   {
    "en": "Exotic Components",
    "ru": "Экзотические компоненты",
-   "farm_ru": "Разбор экзотики (1 шт., нагрудник — 2), DZ Exotic Components Cache (4), Эскалация Т10 (4), проекты (3–5), сундуки Landmark в DZ (шанс 40% PvP / 25% Toxic DZ с Y8S2). Кап 999."
+   "farm_ru": "Разбор экзотики (1 шт., нагрудник — 2), DZ Exotic Components Cache (4), Эскалация Т10 (4), проекты (3–5), сундуки Landmark в DZ (шанс 40% PvP / 25% Toxic DZ с Y8S2)."
   },
   {
    "en": "Prototype Core",
@@ -9464,7 +9516,26 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Стаки шока → следующий магазин заряжается шоковыми патронами",
+     "sources": [
+      "Целевой лут (штурмовые винтовки): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на штурмовые винтовки в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "talent": "Shock stacks → next magazine gets Shock ammo",
+     "sources": [
+      "Targeted loot (assault rifles): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (assault rifles) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Capacitor",
@@ -9484,7 +9555,24 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Summit: выполнить 5 испытаний Summit (первая копия)",
+      "Дубликаты: Countdown, целевой лут на штурмовые винтовки"
+     ],
+     "best_farm": "Первая копия — выполнить испытания Summit; дубликаты — Countdown с целевым лутом на штурмовые винтовки"
+    },
+    "en": {
+     "sources": [
+      "Summit: complete 5 Summit challenges (first copy)",
+      "Extra copies: Countdown targeted loot (assault rifles)"
+     ],
+     "best_farm": "First copy: complete Summit challenges; duplicates: Countdown with targeted loot set to assault rifles"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Eagle Bearer",
@@ -9505,7 +9593,26 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Рейд Operation Dark Hours (еженедельное ограничение)",
+      "Очень редкий случайный дроп в Тёмной зоне"
+     ],
+     "best_farm": "Рейд Dark Hours раз в неделю (после сброса)",
+     "notes": "Основной источник — рейд; шанс выпадения в Тёмной зоне указан только на grindout"
+    },
+    "en": {
+     "sources": [
+      "Operation Dark Hours raid (weekly lockout)",
+      "Very rare random Dark Zone drop"
+     ],
+     "best_farm": "Dark Hours raid once a week (after reset)",
+     "notes": "Main source is the raid; the Dark Zone drop chance is only listed by grindout"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Chameleon",
@@ -9525,7 +9632,22 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Целевой лут (штурмовые винтовки): Countdown / Summit / открытый мир"
+     ],
+     "best_farm": "Целевой лут на штурмовые винтовки в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "sources": [
+      "Targeted loot (assault rifles): Countdown / Summit / open world"
+     ],
+     "best_farm": "Targeted loot (assault rifles) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "The Bighorn",
@@ -9546,11 +9668,34 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Укрепления на легендарной сложности",
+      "Этажи Summit: боссы на легендарной сложности"
+     ],
+     "best_farm": "Summit на легендарной сложности (боссовые этажи) или Укрепления на легендарной сложности",
+     "difficulty": "Легендарная",
+     "dlc": "Warlords of New York (DLC)",
+     "notes": "Шанс 5% — устаревшие данные эпохи WONY"
+    },
+    "en": {
+     "sources": [
+      "Legendary Strongholds",
+      "Summit floors: bosses on Legendary difficulty"
+     ],
+     "best_farm": "Summit on Legendary (boss floors) or Legendary Strongholds",
+     "difficulty": "Legendary",
+     "dlc": "Warlords of New York",
+     "notes": "5% chance — outdated WONY-era data"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Strega",
-   "ru": null,
+   "ru": "Стрега",
    "type": "AR",
    "talent": "Kills grant stacking damage, taking damage removes stacks",
    "sources": [
@@ -9566,11 +9711,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Убийства дают накапливаемый бонус к урону, получение урона снимает стаки",
+     "sources": [
+      "Целевой лут (штурмовые винтовки): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на штурмовые винтовки в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "talent": "Kills grant stacking damage; taking damage removes stacks",
+     "sources": [
+      "Targeted loot (assault rifles): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (assault rifles) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Agitator",
-   "ru": null,
+   "ru": "Агитатор",
    "type": "AR",
    "talent": "Holster to prime: temporary ROF/damage boost",
    "sources": [
@@ -9586,11 +9750,32 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Убрать оружие в кобуру для заряда: временный бонус к скорострельности и урону",
+     "sources": [
+      "Трек сезонного пропуска Y8S1 (изначальный источник)",
+      "Countdown, целевой лут на штурмовые винтовки"
+     ],
+     "best_farm": "Countdown с целевым лутом на штурмовые винтовки",
+     "notes": "Добавлен в Y8S1 (Season Track)"
+    },
+    "en": {
+     "talent": "Holster to prime: temporary rate-of-fire/damage boost",
+     "sources": [
+      "Y8S1 Season Pass track (original source)",
+      "Countdown targeted loot (assault rifles)"
+     ],
+     "best_farm": "Countdown with targeted loot set to assault rifles",
+     "notes": "Added in Y8S1 (Season Track)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Caduceus",
-   "ru": null,
+   "ru": "Кадуцей",
    "type": "AR",
    "talent": "Critical hits heal you and nearby allies",
    "sources": [
@@ -9607,11 +9792,32 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "lfcarry.com (2026-11)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Критические попадания лечат вас и союзников поблизости",
+     "sources": [
+      "Season Track Y8S2",
+      "Целевой лут (штурмовые винтовки) с Y8S3"
+     ],
+     "best_farm": "Countdown с целевым лутом на штурмовые винтовки",
+     "notes": "Из Season Track Y8S2, с Y8S3 падает из целевого лута"
+    },
+    "en": {
+     "talent": "Critical hits heal you and nearby allies",
+     "sources": [
+      "Y8S2 Season Track",
+      "Targeted loot (assault rifles) since Y8S3"
+     ],
+     "best_farm": "Countdown with targeted loot set to assault rifles",
+     "notes": "From the Y8S2 Season Track; drops from targeted loot since Y8S3"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "The Ratel",
-   "ru": null,
+   "ru": "Медоед",
    "type": "AR",
    "talent": "Voracious (bonus damage vs targets missing armor/health, stacks up to 4)",
    "sources": [
@@ -9627,11 +9833,34 @@
     "grindout.com (2026-11-27)",
     "keengamer.com (2026-11-03)",
     "itemlevel.net"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Voracious — бонус к урону по целям с неполной бронёй или здоровьем, до 4 стаков",
+     "sources": [
+      "Echoes of Central Park: первое прохождение Containment после кампании (убить всех 5 Стражей за одну сессию свободного режима)"
+     ],
+     "best_farm": "Пройти кампанию Echoes of Central Park, затем в свободном режиме парка запустить Containment и убить всех 5 Стражей за одну сессию, не покидая парк",
+     "difficulty": "Любая",
+     "dlc": "Echoes of Central Park (DLC)",
+     "notes": "Добавлен с Echoes of Central Park (Y8S3.3); источник дубликатов не подтверждён"
+    },
+    "en": {
+     "talent": "Voracious — bonus damage vs targets missing armor/health, stacks up to 4",
+     "sources": [
+      "Echoes of Central Park: first Containment clear after the campaign (kill all 5 Guardians in one free-roam session)"
+     ],
+     "best_farm": "Finish the Echoes of Central Park campaign, then start Containment in the park's free-roam mode and kill all 5 Guardians in one session without leaving the park",
+     "difficulty": "Any",
+     "dlc": "Echoes of Central Park",
+     "notes": "Added with Central Park (Y8S3.3); source of duplicates unconfirmed"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "August",
-   "ru": null,
+   "ru": "Август",
    "type": "AR",
    "talent": "Convergent (2 body hits = stack; 25 stacks -> on reload +100% Accuracy, +150% HSD for 10s)",
    "sources": [
@@ -9647,7 +9876,26 @@
     "ubisoft.com Spearfall PTS notes (2026-11-12)",
     "keengamer.com (2026-11)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Convergent — 2 попадания в тело = 1 стак; при 25 стаках перезарядка даёт +100% к точности и +150% к урону в голову на 10 с",
+     "sources": [
+      "Награда Season Track Y8S4 Spearfall (ранг 69 по данным grindout)"
+     ],
+     "best_farm": "Прокачать Season Track Spearfall до 69 ранга",
+     "notes": "Новинка Spearfall (Y8S4); ранг 69 указан только на grindout; в течение сезона из целевого лута не падает"
+    },
+    "en": {
+     "talent": "Convergent — 2 body hits = 1 stack; at 25 stacks, reloading grants +100% Accuracy and +150% headshot damage for 10s",
+     "sources": [
+      "Y8S4 Spearfall Season Track reward (rank 69 per grindout)"
+     ],
+     "best_farm": "Level the Spearfall Season Track to rank 69",
+     "notes": "New in Spearfall (Y8S4); rank 69 is only listed by grindout; does not drop from targeted loot during the season"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Ouroboros",
@@ -9666,11 +9914,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Вторжение Paradise Lost: финальный босс / еженедельный финальный сундук"
+     ],
+     "best_farm": "Каждую неделю проходить вторжение Paradise Lost (сундук после сброса) и повторно убивать босса",
+     "notes": "Только из Paradise Lost"
+    },
+    "en": {
+     "sources": [
+      "Paradise Lost Incursion: final boss / weekly final cache"
+     ],
+     "best_farm": "Run the Paradise Lost Incursion weekly (chest after reset) plus repeat boss kills",
+     "notes": "Paradise Lost only"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Underboss",
-   "ru": null,
+   "ru": "Смотрящий",
    "type": "SMG",
    "talent": "Marked enemies take amplified damage, more per ally mark",
    "sources": [
@@ -9686,11 +9951,30 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "lfcarry.com (2026-11)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Отмеченные враги получают повышенный урон, больше — за каждую метку союзника",
+     "sources": [
+      "Финальная миссия Manhunt Y8S2 (Zodiac) — первое прохождение на Мастере"
+     ],
+     "best_farm": "Пройти финальную миссию Manhunt Y8S2 на сложности Мастер",
+     "difficulty": "Мастер"
+    },
+    "en": {
+     "talent": "Marked enemies take amplified damage, more per ally mark",
+     "sources": [
+      "Y8S2 Manhunt Climax (Zodiac) — first Master clear"
+     ],
+     "best_farm": "Clear the Y8S2 Manhunt Climax mission on Master",
+     "difficulty": "Master"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Lady Death",
-   "ru": "Леди Смерть",
+   "ru": "Леди-смерть",
    "type": "SMG",
    "talent": "Movement builds stacks, next mag deals distance-based bonus",
    "sources": [
@@ -9706,11 +9990,30 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Движение накапливает стаки, следующий магазин наносит бонусный урон в зависимости от дистанции",
+     "sources": [
+      "Целевой лут (пистолеты-пулемёты): Countdown / Summit / открытый мир"
+     ],
+     "best_farm": "Целевой лут на пистолеты-пулемёты в Countdown (или Summit: боссовые этажи, максимум директив)",
+     "notes": "Изначально из WONY (боссы Зеков)"
+    },
+    "en": {
+     "talent": "Movement builds stacks; next magazine deals distance-based bonus damage",
+     "sources": [
+      "Targeted loot (SMGs): Countdown / Summit / open world"
+     ],
+     "best_farm": "Targeted loot (SMGs) in Countdown (or Summit: boss floors, max directives)",
+     "notes": "Originally from WONY (Rikers bosses)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Backfire",
-   "ru": null,
+   "ru": "Обратный удар",
    "type": "SMG",
    "talent": "Bleed; killing bleeding enemy refills mag",
    "sources": [
@@ -9726,7 +10029,26 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Кровотечение; убийство кровоточащего врага пополняет магазин",
+     "sources": [
+      "Целевой лут (пистолеты-пулемёты): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на пистолеты-пулемёты в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "talent": "Bleed; killing a bleeding enemy refills the magazine",
+     "sources": [
+      "Targeted loot (SMGs): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (SMGs) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "The Chatterbox",
@@ -9747,11 +10069,32 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Перезарядка рядом с врагами повышает скорострельность",
+     "sources": [
+      "Экзотический квест: 3 части из тайников Гиен + чертёж (Bank HQ)",
+      "Дубликаты: Countdown, целевой лут на пистолеты-пулемёты"
+     ],
+     "best_farm": "Первая копия — квест (части из тайников Гиен + чертёж); дубликаты — Countdown с целевым лутом на пистолеты-пулемёты",
+     "notes": "Собирается из частей на станции крафта"
+    },
+    "en": {
+     "talent": "Reloading near enemies boosts RPM",
+     "sources": [
+      "Exotic quest: 3 parts from Hyena caches + blueprint (Bank HQ)",
+      "Extra copies: Countdown targeted loot (SMGs)"
+     ],
+     "best_farm": "First copy: quest (parts from Hyena caches + blueprint); duplicates: Countdown with targeted loot set to SMGs",
+     "notes": "Assembled from parts at the crafting station"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Oxpecker",
-   "ru": null,
+   "ru": "Волоклюй",
    "type": "SMG",
    "talent": "Healing-related",
    "sources": [
@@ -9767,7 +10110,26 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Связан с лечением",
+     "sources": [
+      "Season Track Y6S3 (ранг 69)",
+      "Целевой лут (пистолеты-пулемёты)"
+     ],
+     "best_farm": "Countdown с целевым лутом на пистолеты-пулемёты"
+    },
+    "en": {
+     "talent": "Healing-related",
+     "sources": [
+      "Y6S3 Season Track (rank 69)",
+      "Targeted loot (SMGs)"
+     ],
+     "best_farm": "Countdown with targeted loot set to SMGs"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Pestilence",
@@ -9788,11 +10150,32 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Периодический урон, распространяющийся при смерти врага",
+     "sources": [
+      "Целевой лут (ручные пулемёты): Countdown / Summit / открытый мир",
+      "Дроп в Тёмной зоне"
+     ],
+     "best_farm": "Целевой лут на ручные пулемёты в Countdown (или Summit: боссовые этажи, максимум директив)",
+     "notes": "По данным grindout, шанс «низкий» (в пуле много ручных пулемётов)"
+    },
+    "en": {
+     "talent": "DoT that spreads on enemy death",
+     "sources": [
+      "Targeted loot (LMGs): Countdown / Summit / open world",
+      "Dark Zone drops"
+     ],
+     "best_farm": "Targeted loot (LMGs) in Countdown (or Summit: boss floors, max directives)",
+     "notes": "Per grindout, the chance is 'low' (many LMGs in the pool)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Bluescreen",
-   "ru": null,
+   "ru": "Синий экран",
    "type": "LMG",
    "talent": "Marks enemies, skills trigger effects on marks",
    "sources": [
@@ -9808,11 +10191,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Отмечает врагов, навыки вызывают эффекты на отмеченных целях",
+     "sources": [
+      "Награда Manhunt за Captain Lewis (чертёж)",
+      "Countdown, целевой лут на ручные пулемёты"
+     ],
+     "best_farm": "Countdown с целевым лутом на ручные пулемёты"
+    },
+    "en": {
+     "talent": "Marks enemies; skills trigger effects on marks",
+     "sources": [
+      "Captain Lewis Manhunt reward (blueprint)",
+      "Countdown targeted loot (LMGs)"
+     ],
+     "best_farm": "Countdown with targeted loot set to LMGs"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Bullet King",
-   "ru": "Король Стрелков",
+   "ru": "Король стрелков",
    "type": "LMG",
    "talent": "Never needs to reload",
    "sources": [
@@ -9829,11 +10231,32 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Не требует перезарядки",
+     "sources": [
+      "Именные боссы Зеков",
+      "Целевой лут (ручные пулемёты)"
+     ],
+     "best_farm": "Countdown с целевым лутом на ручные пулемёты",
+     "dlc": "Warlords of New York (DLC, изначальный источник)"
+    },
+    "en": {
+     "talent": "Never needs to reload",
+     "sources": [
+      "Rikers named bosses",
+      "Targeted loot (LMGs)"
+     ],
+     "best_farm": "Countdown with targeted loot set to LMGs",
+     "dlc": "Warlords of New York (original source)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Iron Lung",
-   "ru": null,
+   "ru": "Железный лун",
    "type": "LMG",
    "talent": "Sustained fire applies burn",
    "sources": [
@@ -9849,11 +10272,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Непрерывная стрельба поджигает цель",
+     "sources": [
+      "Целевой лут (ручные пулемёты): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на ручные пулемёты в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "talent": "Sustained fire applies burn",
+     "sources": [
+      "Targeted loot (LMGs): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (LMGs) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Pakhan",
-   "ru": null,
+   "ru": "Пахан",
    "type": "LMG",
    "talent": "Damage bonus on kills",
    "sources": [
@@ -9869,11 +10311,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Бонус к урону за убийства",
+     "sources": [
+      "Целевой лут (ручные пулемёты): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на ручные пулемёты в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "talent": "Damage bonus on kills",
+     "sources": [
+      "Targeted loot (LMGs): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (LMGs) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Big Alejandro",
-   "ru": null,
+   "ru": "Большой Алехандро",
    "type": "LMG",
    "talent": "Bonus RPM when hip-firing",
    "sources": [
@@ -9889,11 +10350,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Бонус к скорострельности при стрельбе от бедра",
+     "sources": [
+      "Событие в честь 10-летия",
+      "Целевой лут (ручные пулемёты)"
+     ],
+     "best_farm": "Countdown с целевым лутом на ручные пулемёты"
+    },
+    "en": {
+     "talent": "Bonus RPM when hip-firing",
+     "sources": [
+      "10th Anniversary event",
+      "Targeted loot (LMGs)"
+     ],
+     "best_farm": "Countdown with targeted loot set to LMGs"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Vertigo",
-   "ru": null,
+   "ru": "Головокружение",
    "type": "LMG",
    "talent": "Suppression applies Disorient + team damage vs uncovered targets",
    "sources": [
@@ -9908,11 +10388,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Подавление накладывает дезориентацию + урон группы по целям вне укрытия",
+     "sources": [
+      "Событие Red Moon Rising: случайный дроп с Мародёра XB-35 «Phoebe»"
+     ],
+     "best_farm": "Только во время события Red Moon Rising — фарм Мародёра «Phoebe»",
+     "notes": "Ивентовый экзотик; вне события не фармится"
+    },
+    "en": {
+     "talent": "Suppression applies Disorient + team damage vs targets out of cover",
+     "sources": [
+      "Red Moon Rising event: random drop from the XB-35 'Phoebe' Marauder"
+     ],
+     "best_farm": "Only during the Red Moon Rising event — farm the 'Phoebe' Marauder",
+     "notes": "Event exotic; cannot be farmed outside the event"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "The Ravenous",
-   "ru": null,
+   "ru": "Обжора",
    "type": "Rifle",
    "talent": "Left-click primes, right-click detonates",
    "sources": [
@@ -9928,7 +10427,26 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "ЛКМ — подготовка, ПКМ — подрыв",
+     "sources": [
+      "Рейд Iron Horse",
+      "Очень редкий дроп в Тёмной зоне"
+     ],
+     "best_farm": "Рейд Iron Horse раз в неделю"
+    },
+    "en": {
+     "talent": "Left-click primes, right-click detonates",
+     "sources": [
+      "Iron Horse raid",
+      "Very rare Dark Zone drop"
+     ],
+     "best_farm": "Iron Horse raid once a week"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Diamondback",
@@ -9949,7 +10467,26 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Случайные метки; выстрелы по отмеченной цели — гарантированные криты",
+     "sources": [
+      "Экспедиция Kenly College (первое прохождение)",
+      "Countdown, целевой лут на винтовки"
+     ],
+     "best_farm": "Первая копия — экспедиции Kenly College; дубликаты — Countdown с целевым лутом на винтовки"
+    },
+    "en": {
+     "talent": "Random marks; shots on marked targets are guaranteed crits",
+     "sources": [
+      "Kenly College Expedition (first clear)",
+      "Countdown targeted loot (rifles)"
+     ],
+     "best_farm": "First copy: Kenly College Expeditions; duplicates: Countdown with targeted loot set to rifles"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Merciless",
@@ -9970,7 +10507,26 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Стреляет при нажатии и отпускании спуска; пули взрываются",
+     "sources": [
+      "Именные боссы Гиен",
+      "Countdown, целевой лут на винтовки"
+     ],
+     "best_farm": "Countdown с целевым лутом на винтовки"
+    },
+    "en": {
+     "talent": "Fires on trigger pull and release; rounds explode",
+     "sources": [
+      "Hyena named bosses",
+      "Countdown targeted loot (rifles)"
+     ],
+     "best_farm": "Countdown with targeted loot set to rifles"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Ruthless",
@@ -9989,11 +10545,30 @@
    "ref": [
     "landofgames.ru (undated, old)",
     "gosunoob.com"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "То же, что у Merciless (вариант издания)",
+     "sources": [
+      "Бонус Ultimate-издания (контейнер в Белом доме)"
+     ],
+     "best_farm": "Не фармится — бонус издания",
+     "notes": "Вариант Merciless из Ultimate-издания; по данным landofgames, сейчас недоступен"
+    },
+    "en": {
+     "talent": "Same as Merciless (edition variant)",
+     "sources": [
+      "Ultimate Edition bonus (White House container)"
+     ],
+     "best_farm": "Not farmable — edition bonus",
+     "notes": "Ultimate Edition variant of Merciless; per landofgames, currently unavailable"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Vindicator",
-   "ru": null,
+   "ru": "Мститель",
    "type": "Rifle",
    "talent": null,
    "sources": [
@@ -10008,11 +10583,26 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Торговец в Descent: 350 NSA Credits"
+     ],
+     "best_farm": "Режим Descent — накопить NSA Credits и купить у торговца"
+    },
+    "en": {
+     "sources": [
+      "Descent vendor: 350 NSA Credits"
+     ],
+     "best_farm": "Descent mode — save up NSA Credits and buy from the vendor"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Doctor Home",
-   "ru": null,
+   "ru": "Домашний доктор",
    "type": "Rifle",
    "talent": null,
    "sources": [
@@ -10028,11 +10618,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Награда Manhunt за General Anderson (чертёж)",
+      "Countdown, целевой лут на винтовки"
+     ],
+     "best_farm": "Countdown с целевым лутом на винтовки"
+    },
+    "en": {
+     "sources": [
+      "General Anderson Manhunt reward (blueprint)",
+      "Countdown targeted loot (rifles)"
+     ],
+     "best_farm": "Countdown with targeted loot set to rifles"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Steel & Sons ACR",
-   "ru": null,
+   "ru": "ACR «Стил и Сыновья»",
    "type": "Rifle",
    "talent": "Body shots add stacks, headshot consumes for amplified damage",
    "sources": [
@@ -10047,11 +10654,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Попадания в тело дают стаки, хедшот расходует их для усиленного урона",
+     "sources": [
+      "Вторжение Broken Rain (босс / еженедельный сундук)"
+     ],
+     "best_farm": "Каждую неделю — вторжение Broken Rain (финальный сундук) и повторные убийства босса",
+     "notes": "Только из Broken Rain"
+    },
+    "en": {
+     "talent": "Body shots add stacks; a headshot consumes them for amplified damage",
+     "sources": [
+      "Broken Rain Incursion (boss / weekly chest)"
+     ],
+     "best_farm": "Broken Rain Incursion weekly (final chest) plus repeat boss kills",
+     "notes": "Broken Rain only"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Bittersweet",
-   "ru": null,
+   "ru": "Горькая радость",
    "type": "Rifle",
    "talent": "Transfusion (headshots build stacks up to 8; shooting ally/skill repairs)",
    "sources": [
@@ -10065,7 +10691,24 @@
    "confidence": "single-source",
    "ref": [
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Transfusion — хедшоты дают стаки (до 8); выстрел по союзнику или навыку ремонтирует",
+     "sources": [
+      "Countdown / Summit, целевой лут на винтовки"
+     ],
+     "best_farm": "Countdown с целевым лутом на винтовки"
+    },
+    "en": {
+     "talent": "Transfusion — headshots build stacks (up to 8); shooting an ally/skill repairs",
+     "sources": [
+      "Countdown / Summit targeted loot (rifles)"
+     ],
+     "best_farm": "Countdown with targeted loot set to rifles"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Scorpio",
@@ -10084,7 +10727,24 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Нарастающие статус-эффекты в зависимости от стаков попаданий",
+     "sources": [
+      "Целевой лут (дробовики): Countdown / Summit / открытый мир"
+     ],
+     "best_farm": "Целевой лут на дробовики в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "talent": "Escalating status effects based on hit stacks",
+     "sources": [
+      "Targeted loot (shotguns): Countdown / Summit / open world"
+     ],
+     "best_farm": "Targeted loot (shotguns) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Sweet Dreams",
@@ -10105,7 +10765,26 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Взрывной урон в ближнем бою с перезарядкой",
+     "sources": [
+      "Именные боссы Изгоев",
+      "Целевой лут (дробовики)"
+     ],
+     "best_farm": "Countdown с целевым лутом на дробовики"
+    },
+    "en": {
+     "talent": "Melee burst damage with a cooldown",
+     "sources": [
+      "Outcast named bosses",
+      "Targeted loot (shotguns)"
+     ],
+     "best_farm": "Countdown with targeted loot set to shotguns"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Lullaby",
@@ -10126,11 +10805,32 @@
     "landofgames.ru (undated, old)",
     "gamewatcher.com",
     "gosunoob.com"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "То же, что у Sweet Dreams (вариант за предзаказ)",
+     "sources": [
+      "Бонус за предзаказ",
+      "Конвертация Sweet Dreams по чертежу на станции крафта"
+     ],
+     "best_farm": "Не фармится; конвертация из Sweet Dreams по чертежу (старые данные)",
+     "notes": "Бонус за предзаказ; данные 2019–2020 годов"
+    },
+    "en": {
+     "talent": "Same as Sweet Dreams (pre-order variant)",
+     "sources": [
+      "Pre-order bonus",
+      "Convert Sweet Dreams via blueprint at the crafting station"
+     ],
+     "best_farm": "Not farmable; convert from Sweet Dreams via blueprint (old data)",
+     "notes": "Pre-order bonus; 2019–2020 data"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Sheriff",
-   "ru": null,
+   "ru": "Шериф",
    "type": "Shotgun",
    "talent": null,
    "sources": [
@@ -10145,11 +10845,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Финальная миссия Manhunt Y7S3 — первое прохождение на Мастере"
+     ],
+     "best_farm": "Финальная миссия Manhunt Y7S3 на сложности Мастер",
+     "difficulty": "Мастер"
+    },
+    "en": {
+     "sources": [
+      "Y7S3 Manhunt Climax — first Master clear"
+     ],
+     "best_farm": "Y7S3 Manhunt Climax mission on Master",
+     "difficulty": "Master"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Overlord",
-   "ru": null,
+   "ru": "Властелин",
    "type": "Shotgun",
    "talent": null,
    "sources": [
@@ -10165,11 +10882,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Целевой лут (дробовики): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на дробовики в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "sources": [
+      "Targeted loot (shotguns): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (shotguns) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Fafnir",
-   "ru": null,
+   "ru": "Фафнир",
    "type": "Shotgun",
    "talent": "40% chance to apply Burn per shot",
    "sources": [
@@ -10186,7 +10920,28 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "lfcarry.com (2026-11)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "40% шанс поджечь цель при каждом выстреле",
+     "sources": [
+      "Бесплатный трек сезонного пропуска Y8S3",
+      "Countdown, целевой лут на дробовики"
+     ],
+     "best_farm": "Countdown с целевым лутом на дробовики",
+     "notes": "Из трека Y8S3"
+    },
+    "en": {
+     "talent": "40% chance to apply Burn per shot",
+     "sources": [
+      "Y8S3 Season Pass free track",
+      "Countdown targeted loot (shotguns)"
+     ],
+     "best_farm": "Countdown with targeted loot set to shotguns",
+     "notes": "From the Y8S3 track"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Nemesis",
@@ -10207,11 +10962,30 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Заряжаемые выстрелы",
+     "sources": [
+      "Экзотический квест (Tidal Basin, захваченные Укрепления, Grand Washington)",
+      "Дубликаты: целевой лут (снайперские винтовки)"
+     ],
+     "best_farm": "Первая копия — квест; дубликаты — Countdown с целевым лутом на снайперские винтовки"
+    },
+    "en": {
+     "talent": "Charged shots",
+     "sources": [
+      "Exotic quest (Tidal Basin, Invaded Strongholds, Grand Washington)",
+      "Extra copies: targeted loot (marksman rifles)"
+     ],
+     "best_farm": "First copy: quest; duplicates: Countdown with targeted loot set to marksman rifles"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Mantis",
-   "ru": null,
+   "ru": "Богомол",
    "type": "MMR",
    "talent": "Headshot kills reset Decoy cooldown; Decoy grants damage",
    "sources": [
@@ -10226,11 +11000,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Убийства хедшотом сбрасывают перезарядку приманки (Decoy); приманка даёт бонус к урону",
+     "sources": [
+      "Целевой лут (снайперские винтовки): Countdown / Summit / открытый мир"
+     ],
+     "best_farm": "Целевой лут на снайперские винтовки в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "talent": "Headshot kills reset Decoy cooldown; Decoy grants damage",
+     "sources": [
+      "Targeted loot (marksman rifles): Countdown / Summit / open world"
+     ],
+     "best_farm": "Targeted loot (marksman rifles) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Shroud",
-   "ru": null,
+   "ru": "Саван",
    "type": "MMR",
    "talent": null,
    "sources": [
@@ -10246,11 +11037,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Целевой лут (снайперские винтовки): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на снайперские винтовки в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "sources": [
+      "Targeted loot (marksman rifles): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (marksman rifles) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Prima Donna",
-   "ru": null,
+   "ru": "Примадонна",
    "type": "MMR",
    "talent": "Out-of-combat stacks; stack can repair armor",
    "sources": [
@@ -10265,11 +11073,30 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Стаки копятся вне боя; стак может ремонтировать броню",
+     "sources": [
+      "Вторжение Paradise Lost"
+     ],
+     "best_farm": "Каждую неделю — Paradise Lost (сундук) и повторные убийства босса",
+     "notes": "Только из Paradise Lost"
+    },
+    "en": {
+     "talent": "Out-of-combat stacks; a stack can repair armor",
+     "sources": [
+      "Paradise Lost Incursion"
+     ],
+     "best_farm": "Paradise Lost weekly (chest) plus repeat boss kills",
+     "notes": "Paradise Lost only"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Dread Edict",
-   "ru": null,
+   "ru": "Суровый приговор",
    "type": "MMR",
    "talent": null,
    "sources": [
@@ -10285,11 +11112,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Целевой лут (снайперские винтовки): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на снайперские винтовки в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "sources": [
+      "Targeted loot (marksman rifles): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (marksman rifles) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Sacrum Imperium",
-   "ru": null,
+   "ru": "Sacrum Imperium",
    "type": "MMR",
    "talent": null,
    "sources": [
@@ -10305,7 +11149,24 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Целевой лут (снайперские винтовки): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на снайперские винтовки в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "sources": [
+      "Targeted loot (marksman rifles): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (marksman rifles) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Regulus",
@@ -10326,7 +11187,28 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "lfcarry.com (2026-11)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Убийства хедшотом вызывают взрыв",
+     "sources": [
+      "Рейд Iron Horse",
+      "Экзотический квест «Rats Gnaw Our Bones» + крафт"
+     ],
+     "best_farm": "Квест Iron Horse («Rats Gnaw Our Bones») и рейд Iron Horse",
+     "notes": "По данным lfcarry, в целевой лут не входит"
+    },
+    "en": {
+     "talent": "Headshot kills cause an explosion",
+     "sources": [
+      "Iron Horse raid",
+      "Exotic quest 'Rats Gnaw Our Bones' + crafting"
+     ],
+     "best_farm": "Iron Horse quest ('Rats Gnaw Our Bones') and the Iron Horse raid",
+     "notes": "Per lfcarry, not in the targeted loot pool"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Liberty",
@@ -10347,11 +11229,30 @@
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)",
     "landofgames.ru (undated, old)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Убийства хедшотом восстанавливают щит; накапливаемый урон",
+     "sources": [
+      "Экзотический квест (Capitol, American History Museum, Viewpoint Museum, Space Admin HQ)",
+      "Дубликаты: целевой лут (пистолеты)"
+     ],
+     "best_farm": "Первая копия — квест; дубликаты — Countdown с целевым лутом на пистолеты"
+    },
+    "en": {
+     "talent": "Headshot kills repair shield; stacking damage",
+     "sources": [
+      "Exotic quest (Capitol, American History Museum, Viewpoint Museum, Space Admin HQ)",
+      "Extra copies: targeted loot (pistols)"
+     ],
+     "best_farm": "First copy: quest; duplicates: Countdown with targeted loot set to pistols"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Busy Little Bee",
-   "ru": null,
+   "ru": "Трудолюбивая пчелка",
    "type": "Pistol",
    "talent": null,
    "sources": [
@@ -10367,11 +11268,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Целевой лут (пистолеты): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на пистолеты в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "sources": [
+      "Targeted loot (pistols): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (pistols) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Mosquito",
-   "ru": null,
+   "ru": "Москит",
    "type": "Pistol",
    "talent": null,
    "sources": [
@@ -10387,11 +11305,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Целевой лут (пистолеты): Countdown / Summit / открытый мир",
+      "Экзотические кэши"
+     ],
+     "best_farm": "Целевой лут на пистолеты в Countdown (или Summit: боссовые этажи, максимум директив)"
+    },
+    "en": {
+     "sources": [
+      "Targeted loot (pistols): Countdown / Summit / open world",
+      "Exotic caches"
+     ],
+     "best_farm": "Targeted loot (pistols) in Countdown (or Summit: boss floors, max directives)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Tempest",
-   "ru": null,
+   "ru": "Буря",
    "type": "Pistol",
    "talent": null,
    "sources": [
@@ -10406,11 +11341,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "sources": [
+      "Финальная миссия Manhunt Y7S2 — первое прохождение на Мастере"
+     ],
+     "best_farm": "Финальная миссия Manhunt Y7S2 на сложности Мастер",
+     "difficulty": "Мастер"
+    },
+    "en": {
+     "sources": [
+      "Y7S2 Manhunt Climax — first Master clear"
+     ],
+     "best_farm": "Y7S2 Manhunt Climax mission on Master",
+     "difficulty": "Master"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Whiplash",
-   "ru": null,
+   "ru": "Хлыст",
    "type": "Pistol",
    "talent": "Holster to prime; swapping reloads both; ROF/damage boost",
    "sources": [
@@ -10425,7 +11377,28 @@
    "ref": [
     "raigulus.github.io (2026-10-31)",
     "grindout.com (2026-11-27)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Убрать в кобуру для заряда; смена оружия перезаряжает оба ствола; бонус к скорострельности и урону",
+     "sources": [
+      "Финальная миссия Manhunt Y8S1 (Pentagon) — первое прохождение на Мастере"
+     ],
+     "best_farm": "Финальная миссия Manhunt Y8S1 (Pentagon) на сложности Мастер",
+     "difficulty": "Мастер",
+     "notes": "Добавлен в Y8S1.3, бесплатно"
+    },
+    "en": {
+     "talent": "Holster to prime; swapping reloads both; rate-of-fire/damage boost",
+     "sources": [
+      "Y8S1 Manhunt Climax (Pentagon) — first Master clear"
+     ],
+     "best_farm": "Y8S1 Manhunt Climax mission (Pentagon) on Master",
+     "difficulty": "Master",
+     "notes": "Added in Y8S1.3, free"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Coyote's Mask",
@@ -10451,7 +11424,36 @@
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)",
     "primagames.com (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Pack Instincts",
+     "sources": [
+      "Мировой дроп / экзотические кэши",
+      "Целевой лут: маски",
+      "Countdown (целевой лут на маски)",
+      "Summit",
+      "Финальный босс Jefferson Trade Center (с шансом)",
+      "Чертёж: Retaliation — Гиены, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на маски; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Чертёж — Гиены, отряд ликвидаторов (Retaliation)."
+    },
+    "en": {
+     "talent": "Pack Instincts",
+     "sources": [
+      "World drop / exotic caches",
+      "Targeted loot: masks",
+      "Countdown (targeted loot: masks)",
+      "Summit",
+      "Jefferson Trade Center final boss (chance)",
+      "Blueprint: Retaliation — Hyenas kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to masks; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "Blueprint — Hyenas kill squad (Retaliation)."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Vile",
@@ -10475,7 +11477,32 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Toxic Delivery",
+     "sources": [
+      "Целевой лут: маски",
+      "Countdown",
+      "Summit",
+      "Еженедельные кэши",
+      "Чертёж: Retaliation — Изгои, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на маски; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Toxic Delivery",
+     "sources": [
+      "Targeted loot: masks",
+      "Countdown",
+      "Summit",
+      "Weekly caches",
+      "Blueprint: Retaliation — Outcasts completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to masks; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Catharsis",
@@ -10498,7 +11525,30 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Vicious Cycle",
+     "sources": [
+      "Целевой лут: маски",
+      "Экзотические кэши",
+      "Countdown",
+      "Чертёж: Retaliation — Истинные сыны, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на маски; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Vicious Cycle",
+     "sources": [
+      "Targeted loot: masks",
+      "Exotic caches",
+      "Countdown",
+      "Blueprint: Retaliation — True Sons kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to masks; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "The Catalyst",
@@ -10519,7 +11569,30 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "primagames.com (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Chemical Agent",
+     "sources": [
+      "Случайный дроп: финальная сюжетная миссия Battle for Brooklyn",
+      "Именные боссы в Бруклине"
+     ],
+     "best_farm": "Фарм финальной сюжетной миссии Battle for Brooklyn и именных боссов Бруклина",
+     "dlc": "Battle for Brooklyn (DLC)",
+     "notes": "Требуется DLC Battle for Brooklyn; чертёж в Retaliation не указан."
+    },
+    "en": {
+     "talent": "Chemical Agent",
+     "sources": [
+      "Random drop: final Battle for Brooklyn campaign mission",
+      "Named bosses in Brooklyn"
+     ],
+     "best_farm": "Farm the final Battle for Brooklyn campaign mission and Brooklyn named bosses",
+     "dlc": "Battle for Brooklyn",
+     "notes": "Requires the Battle for Brooklyn DLC; no Retaliation blueprint listed."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Tinkerer",
@@ -10538,7 +11611,28 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Abridged",
+     "sources": [
+      "Финальная миссия Manhunt Y7S1 (гарантированно за первое прохождение на Мастере)"
+     ],
+     "best_farm": "Финальная миссия Manhunt Y7S1 на сложности Мастер (гарантия за первое прохождение)",
+     "difficulty": "Мастер",
+     "notes": "Награда Manhunt Y7S1; другие источники не указаны."
+    },
+    "en": {
+     "talent": "Abridged",
+     "sources": [
+      "Y7S1 Manhunt Climax mission (guaranteed on first Master clear)"
+     ],
+     "best_farm": "Y7S1 Manhunt Climax mission on Master (guaranteed on first clear)",
+     "difficulty": "Master",
+     "notes": "Y7S1 Manhunt reward; no other source listed."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Investor",
@@ -10560,11 +11654,34 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "keengamer.com (2026)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Slotted",
+     "sources": [
+      "Season Track Y8S1, уровень 29 (изначальный источник)",
+      "Целевой лут: маски / Countdown",
+      "Чертёж: Retaliation — Истинные сыны, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на маски; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Изначально — награда Season Track Y8S1 (ур. 29, бесплатно)."
+    },
+    "en": {
+     "talent": "Slotted",
+     "sources": [
+      "Y8S1 Season Track level 29 (original source)",
+      "Targeted loot: masks / Countdown",
+      "Blueprint: Retaliation — True Sons completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to masks; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "Originally a Y8S1 Season Track reward (level 29, free)."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Forward Observer",
-   "ru": null,
+   "ru": "Передовой наблюдатель",
    "type": "mask",
    "talent": "Strike Order",
    "sources": [
@@ -10580,11 +11697,30 @@
     "ubisoft.com Spearfall PTS notes (2026-11-12)",
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Strike Order",
+     "sources": [
+      "Награда Season Track Y8S4 Spearfall (ранг 29)"
+     ],
+     "best_farm": "Прокачать Season Track Spearfall до 29 ранга",
+     "notes": "Новинка Spearfall (Y8S4). Талант: враг отмечается после 1 с прицеливания, +10% урона по отмеченной цели, ремонт 10% брони при убийстве. Ранг 29 указан только сайтом бустинга, официально не подтверждён."
+    },
+    "en": {
+     "talent": "Strike Order",
+     "sources": [
+      "Y8S4 Spearfall Season Track reward (rank 29)"
+     ],
+     "best_farm": "Level the Spearfall Season Track to rank 29",
+     "notes": "New in Spearfall (Y8S4). Talent: marks an enemy after 1s of aiming, +10% damage to the marked target, repairs 10% armor on kill. Rank 29 comes only from a boosting site and is not officially confirmed."
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Memento",
-   "ru": null,
+   "ru": "Memento",
    "type": "backpack",
    "talent": "Kill Confirmed",
    "sources": [
@@ -10606,7 +11742,34 @@
     "metammo.com (2026-10-05)",
     "lfcarry.com (2026-11-21)",
     "primagames.com (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Kill Confirmed",
+     "sources": [
+      "Целевой лут: рюкзаки",
+      "Countdown",
+      "Экзотические кэши",
+      "Лут рейдов и вторжений",
+      "Чертёж: Retaliation — Изгои, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на рюкзаки; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Впервые — сезонный пропуск Concealed Agenda (TU11)."
+    },
+    "en": {
+     "talent": "Kill Confirmed",
+     "sources": [
+      "Targeted loot: backpacks",
+      "Countdown",
+      "Exotic caches",
+      "Raid/Incursion loot",
+      "Blueprint: Retaliation — Outcasts kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to backpacks; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "First introduced in the Concealed Agenda season pass (TU11)."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "NinjaBike Messenger Bag",
@@ -10628,7 +11791,28 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Resourceful",
+     "sources": [
+      "Мировой лут / экзотические кэши",
+      "Целевой лут: рюкзаки / Countdown",
+      "Чертёж: Retaliation — ряд «Зеки»"
+     ],
+     "best_farm": "Countdown с целевым лутом на рюкзаки; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Resourceful",
+     "sources": [
+      "World loot / exotic caches",
+      "Targeted loot: backpacks / Countdown",
+      "Blueprint: Retaliation — Rikers row"
+     ],
+     "best_farm": "Countdown with targeted loot set to backpacks; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Acosta's Go-Bag",
@@ -10650,7 +11834,30 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "One in Hand.../... Two in the Bag",
+     "sources": [
+      "Экзотические кэши",
+      "Целевой лут: рюкзаки / Countdown",
+      "Чертёж: Retaliation — Изгои, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на рюкзаки; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Экзотик Warlords of New York. Grindout указывает тот же чертёж, что и у Memento (Изгои, отряд ликвидаторов), — возможна ошибка сайта."
+    },
+    "en": {
+     "talent": "One in Hand.../... Two in the Bag",
+     "sources": [
+      "Exotic caches",
+      "Targeted loot: backpacks / Countdown",
+      "Blueprint: Retaliation — Outcasts kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to backpacks; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "Warlords of New York exotic. Grindout lists the same blueprint as Memento (Outcasts kill squad) — possibly a site error."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Birdie's Quick Fix Pack",
@@ -10671,11 +11878,34 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Combat Medic",
+     "sources": [
+      "Финальная миссия Manhunt Y6S3 (гарантированно за первое прохождение на Мастере)",
+      "Целевой лут: рюкзаки / Countdown",
+      "Чертёж: Retaliation — ряд «Чёрный бивень»"
+     ],
+     "best_farm": "Countdown с целевым лутом на рюкзаки; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "difficulty": "Мастер (финальная миссия)"
+    },
+    "en": {
+     "talent": "Combat Medic",
+     "sources": [
+      "Y6S3 Manhunt Climax mission (guaranteed on first Master clear)",
+      "Targeted loot: backpacks / Countdown",
+      "Blueprint: Retaliation — Black Tusk row"
+     ],
+     "best_farm": "Countdown with targeted loot set to backpacks; also exotic caches and targeted loot in the open world and Summit",
+     "difficulty": "Master (Climax)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Harrier Pride",
-   "ru": null,
+   "ru": "Гордость «Харриерс»",
    "type": "backpack",
    "talent": "Rebalance",
    "sources": [
@@ -10695,11 +11925,36 @@
     "shd.gg (n.d.)",
     "ubisoft.com 10 years post (2026)",
     "thedivisionresurgence.wiki (2026-04-21)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Rebalance",
+     "sources": [
+      "Пропуск события 10-летия (бесплатный трек)",
+      "Кэш 10-летия (с шансом)",
+      "Целевой лут: рюкзаки / Countdown",
+      "Чертёж: Retaliation — Изгои, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на рюкзаки; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Добавлен в событии 10-летия (2026)."
+    },
+    "en": {
+     "talent": "Rebalance",
+     "sources": [
+      "10th Anniversary Event Pass (free track)",
+      "10 Year Anniversary Cache (chance)",
+      "Targeted loot: backpacks / Countdown",
+      "Blueprint: Retaliation — Outcasts completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to backpacks; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "Added in the 10th Anniversary event (2026)."
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Sarru",
-   "ru": null,
+   "ru": "Сарру",
    "type": "backpack",
    "talent": "Decoy King",
    "sources": [
@@ -10715,11 +11970,30 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Decoy King",
+     "sources": [
+      "Событие Red Moon Rising (Y8S3.1): случайный дроп с Мародёра XB-35 «Phoebe» / пул наград события"
+     ],
+     "best_farm": "Событие Red Moon Rising (если активно); других источников не найдено",
+     "notes": "Добавлен в Y8S3.1 (24.09.2026). Доступность вне события не подтверждена."
+    },
+    "en": {
+     "talent": "Decoy King",
+     "sources": [
+      "Red Moon Rising event (Y8S3.1): random drop from the XB-35 'Phoebe' Marauder / event reward pool"
+     ],
+     "best_farm": "Red Moon Rising event (if active); no other sources found",
+     "notes": "Added in Y8S3.1 (2026-09-24). Availability outside the event is unconfirmed."
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Tardigrade Armor System",
-   "ru": "Система Брони «Тихоходка»",
+   "ru": "Система брони «Тихоходка»",
    "type": "chest",
    "talent": "Ablative Nano-Plating",
    "sources": [
@@ -10738,7 +12012,30 @@
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)",
     "lfcarry.com (2026-11-21)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Ablative Nano-Plating",
+     "sources": [
+      "Боссы Истинных сынов (изначальный источник)",
+      "Целевой лут: бронежилеты / Countdown",
+      "Чертёж: Retaliation — Истинные сыны, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на бронежилеты; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "dlc": "Warlords of New York (DLC, изначальный релиз)"
+    },
+    "en": {
+     "talent": "Ablative Nano-Plating",
+     "sources": [
+      "True Sons bosses (original source)",
+      "Targeted loot: body armor / Countdown",
+      "Blueprint: Retaliation — True Sons completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to body armor; also exotic caches and targeted loot in the open world and Summit",
+     "dlc": "Warlords of New York (original release)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Provocator",
@@ -10758,7 +12055,28 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Challenger",
+     "sources": [
+      "Финальная миссия Manhunt Y6S2 (гарантированно за первое прохождение на Мастере)",
+      "Чертёж: Retaliation — ряд «Чёрный бивень»"
+     ],
+     "best_farm": "Финальная миссия Manhunt Y6S2 на сложности Мастер, далее крафт через Retaliation",
+     "difficulty": "Мастер (финальная миссия)"
+    },
+    "en": {
+     "talent": "Challenger",
+     "sources": [
+      "Y6S2 Manhunt Climax mission (guaranteed on first Master clear)",
+      "Blueprint: Retaliation — Black Tusk row"
+     ],
+     "best_farm": "Y6S2 Manhunt Climax mission on Master, then craft via Retaliation",
+     "difficulty": "Master (Climax)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Ridgeway's Pride",
@@ -10780,7 +12098,28 @@
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)",
     "windowscentral.com (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Bleeding Edge",
+     "sources": [
+      "Экзотический проект: 5 частей из тайников на этажах Summit 1–100 (ключ + чертёж), пройти последний этаж, запустить сигнальную ракету с крыши, завершить проект",
+      "Дубликаты: целевой лут на бронежилеты / Countdown после получения чертежа"
+     ],
+     "best_farm": "Квест в Summit (5 частей на этажах 1–100), затем Countdown с целевым лутом на бронежилеты",
+     "notes": "Компоненты привязаны к квесту Summit."
+    },
+    "en": {
+     "talent": "Bleeding Edge",
+     "sources": [
+      "Exotic project: 5 parts from caches on Summit floors 1–100 (key + blueprint), clear the final floor, fire the flare from the roof, complete the project",
+      "Extra copies: targeted loot (body armor) / Countdown after getting the blueprint"
+     ],
+     "best_farm": "Summit quest (5 parts on floors 1–100), then Countdown with targeted loot set to body armor",
+     "notes": "Components are gated behind the Summit quest."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Collector",
@@ -10800,7 +12139,26 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Hoarder",
+     "sources": [
+      "Целевой лут: бронежилеты / Countdown",
+      "Чертёж: Retaliation — Изгои, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на бронежилеты; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Hoarder",
+     "sources": [
+      "Targeted loot: body armor / Countdown",
+      "Blueprint: Retaliation — Outcasts kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to body armor; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Beacon",
@@ -10824,11 +12182,36 @@
     "shd.gg (n.d.)",
     "gamerch.com (n.d.)",
     "ubisoft.com 10 years post (2026)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Bond",
+     "sources": [
+      "Награда сезона Y7S3, уровень 29 (изначальный источник; по данным dving.net — платный трек Y7S4)",
+      "Кэш 10-летия (с шансом)",
+      "Целевой лут: бронежилеты / Countdown",
+      "Чертёж: Retaliation — ряд «Зеки»"
+     ],
+     "best_farm": "Countdown с целевым лутом на бронежилеты; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Исходный сезон спорный (Y7S3 или Y7S4)."
+    },
+    "en": {
+     "talent": "Bond",
+     "sources": [
+      "Y7S3 Season reward, level 29 (original source; dving.net says Y7S4 paid track)",
+      "10 Year Anniversary Cache (chance)",
+      "Targeted loot: body armor / Countdown",
+      "Blueprint: Retaliation — Rikers row"
+     ],
+     "best_farm": "Countdown with targeted loot set to body armor; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "Original season is disputed (Y7S3 or Y7S4)."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Iron Will",
-   "ru": null,
+   "ru": "Железная воля",
    "type": "chest",
    "talent": "Resolved",
    "sources": [
@@ -10847,7 +12230,30 @@
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)",
     "lfcarry.com (2026-11-21)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Resolved",
+     "sources": [
+      "Season Track Y8S3 Red Horizon, бесплатный уровень 29 (изначальный источник)",
+      "Целевой лут: бронежилеты / Countdown",
+      "Чертёж: Retaliation — ряд «Зеки»"
+     ],
+     "best_farm": "Countdown с целевым лутом на бронежилеты; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Был наградой трека Y8S3; по данным grindout, теперь в общем пуле."
+    },
+    "en": {
+     "talent": "Resolved",
+     "sources": [
+      "Y8S3 Red Horizon Season Track, free tier 29 (original source)",
+      "Targeted loot: body armor / Countdown",
+      "Blueprint: Retaliation — Rikers row"
+     ],
+     "best_farm": "Countdown with targeted loot set to body armor; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "Was a Y8S3 track reward; per grindout, now in the general pool."
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Exodus",
@@ -10867,7 +12273,26 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Smoke Screen",
+     "sources": [
+      "Целевой лут: перчатки / Countdown",
+      "Чертёж: Retaliation — Истинные сыны, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на перчатки; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Smoke Screen",
+     "sources": [
+      "Targeted loot: gloves / Countdown",
+      "Blueprint: Retaliation — True Sons completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to gloves; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "BTSU Datagloves",
@@ -10889,7 +12314,28 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Transference Overclock",
+     "sources": [
+      "Экзотические кэши",
+      "Целевой лут: перчатки / Countdown",
+      "Чертёж: Retaliation — Истинные сыны, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на перчатки; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Transference Overclock",
+     "sources": [
+      "Exotic caches",
+      "Targeted loot: gloves / Countdown",
+      "Blueprint: Retaliation — True Sons completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to gloves; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Rugged Gauntlets",
@@ -10909,7 +12355,26 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Iron Grip",
+     "sources": [
+      "Целевой лут: перчатки / Countdown",
+      "Чертёж: Retaliation — Изгои, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на перчатки; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Iron Grip",
+     "sources": [
+      "Targeted loot: gloves / Countdown",
+      "Blueprint: Retaliation — Outcasts completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to gloves; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Bloody Knuckles",
@@ -10929,11 +12394,30 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Over the Top",
+     "sources": [
+      "Целевой лут: перчатки / Countdown",
+      "Чертёж: Retaliation — ряд «Зеки»"
+     ],
+     "best_farm": "Countdown с целевым лутом на перчатки; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Over the Top",
+     "sources": [
+      "Targeted loot: gloves / Countdown",
+      "Blueprint: Retaliation — Rikers row"
+     ],
+     "best_farm": "Countdown with targeted loot set to gloves; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Overdogs",
-   "ru": null,
+   "ru": "Претенденты на победу",
    "type": "gloves",
    "talent": "Weakest Link",
    "sources": [
@@ -10950,11 +12434,30 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "lfcarry.com (2026-11-21)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Weakest Link",
+     "sources": [
+      "Целевой лут: перчатки / Countdown",
+      "Чертёж: Retaliation — Гиены, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на перчатки; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Weakest Link",
+     "sources": [
+      "Targeted loot: gloves / Countdown",
+      "Blueprint: Retaliation — Hyenas completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to gloves; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Loaded for Bear",
-   "ru": null,
+   "ru": "Медвежья охота",
    "type": "gloves",
    "talent": "Afterburn",
    "sources": [
@@ -10971,11 +12474,32 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "lfcarry.com (2026-11-21)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Afterburn",
+     "sources": [
+      "Финальная миссия Manhunt Y8S3 Red Horizon (гарантированно за первое прохождение на Мастере)",
+      "Чертёж: Retaliation — ряд «Чёрный бивень»"
+     ],
+     "best_farm": "Финальная миссия Manhunt Red Horizon (Y8S3) на сложности Мастер",
+     "difficulty": "Мастер (финальная миссия)"
+    },
+    "en": {
+     "talent": "Afterburn",
+     "sources": [
+      "Y8S3 Red Horizon Manhunt Climax mission (guaranteed on first Master clear)",
+      "Blueprint: Retaliation — Black Tusk row"
+     ],
+     "best_farm": "Red Horizon (Y8S3) Manhunt Climax mission on Master",
+     "difficulty": "Master (Climax)"
+    }
+   },
+   "ru_conf": "likely"
   },
   {
    "n": "Imperial Dynasty",
-   "ru": "Императорская Династия",
+   "ru": "Императорская династия",
    "type": "holster",
    "talent": "Dragon's Glare",
    "sources": [
@@ -10993,7 +12517,28 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Dragon's Glare",
+     "sources": [
+      "Боссы Чистильщиков",
+      "Целевой лут: кобуры / Countdown",
+      "Чертёж: Retaliation — ряд «Чистильщики»"
+     ],
+     "best_farm": "Countdown с целевым лутом на кобуры; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Dragon's Glare",
+     "sources": [
+      "Cleaner bosses",
+      "Targeted loot: holsters / Countdown",
+      "Blueprint: Retaliation — Cleaners row"
+     ],
+     "best_farm": "Countdown with targeted loot set to holsters; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Waveform",
@@ -11014,7 +12559,26 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Alternating Current",
+     "sources": [
+      "Целевой лут: кобуры / Countdown",
+      "Чертёж: Retaliation — Изгои, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на кобуры; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Alternating Current",
+     "sources": [
+      "Targeted loot: holsters / Countdown",
+      "Blueprint: Retaliation — Outcasts completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to holsters; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Shocker Punch",
@@ -11034,7 +12598,26 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Defibrillator",
+     "sources": [
+      "Целевой лут: кобуры / Countdown",
+      "Чертёж: Retaliation — Истинные сыны, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на кобуры; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Defibrillator",
+     "sources": [
+      "Targeted loot: holsters / Countdown",
+      "Blueprint: Retaliation — True Sons kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to holsters; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Centurion's Scabbard",
@@ -11056,7 +12639,30 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Counter",
+     "sources": [
+      "Экзотические кэши",
+      "Целевой лут: кобуры / Countdown",
+      "Чертёж: Retaliation — Гиены, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на кобуры; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Впервые — сезонный пропуск Shades of Red (TU22)."
+    },
+    "en": {
+     "talent": "Counter",
+     "sources": [
+      "Exotic caches",
+      "Targeted loot: holsters / Countdown",
+      "Blueprint: Retaliation — Hyenas completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to holsters; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "First introduced in the Shades of Red season pass (TU22)."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Dodge City Gunslinger's Holster",
@@ -11078,7 +12684,28 @@
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)",
     "tentonhammer.com (2019-06-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Quick Draw",
+     "sources": [
+      "Экзотический проект с Базы операций (BoO): КТ Riverside Gas Station + КТ Гиен / Истинных сынов / Изгоев (ур. 4) с NPC в ковбойских шляпах + именной противник Чёрного бивня в баре к юго-востоку от Белого дома после 12:00; крафт с кобурами Providence и Petrov",
+      "Дубликаты: целевой лут на кобуры / Countdown после получения чертежа"
+     ],
+     "best_farm": "Пройти проект (контрольные точки + бар у Белого дома), затем Countdown с целевым лутом на кобуры",
+     "notes": "Для крафта нужны кобуры Providence и Petrov. Шаги квеста — из гайда 2019 года."
+    },
+    "en": {
+     "talent": "Quick Draw",
+     "sources": [
+      "Exotic project from the BoO: Riverside Gas Station CP + Hyena / True Sons / Outcast CP (level 4) cowboy-hat NPCs + Black Tusk named enemy in the bar SE of the White House after 12:00; craft with the Providence and Petrov holsters",
+      "Extra copies: targeted loot (holsters) / Countdown after getting the blueprint"
+     ],
+     "best_farm": "Complete the project (control points + bar near the White House), then Countdown with targeted loot set to holsters",
+     "notes": "Crafting requires the Providence and Petrov holsters. Quest steps are from a 2019 guide."
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Nimble Holster",
@@ -11098,7 +12725,26 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Bob and Weave",
+     "sources": [
+      "Целевой лут: кобуры / Countdown",
+      "Чертёж: Retaliation — Изгои, полное прохождение"
+     ],
+     "best_farm": "Countdown с целевым лутом на кобуры; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Bob and Weave",
+     "sources": [
+      "Targeted loot: holsters / Countdown",
+      "Blueprint: Retaliation — Outcasts completion"
+     ],
+     "best_farm": "Countdown with targeted loot set to holsters; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Sawyer's Kneepads",
@@ -11120,7 +12766,28 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Stand Your Ground",
+     "sources": [
+      "Мировой лут",
+      "Целевой лут: наколенники / Countdown",
+      "Чертёж: Retaliation — Гиены, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на наколенники; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Stand Your Ground",
+     "sources": [
+      "World loot",
+      "Targeted loot: kneepads / Countdown",
+      "Blueprint: Retaliation — Hyenas kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to kneepads; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Acosta's Kneepads",
@@ -11141,7 +12808,26 @@
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)",
     "lfcarry.com (2026-11-21)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Escape Plan",
+     "sources": [
+      "Целевой лут: наколенники / Countdown",
+      "Чертёж: Retaliation — Изгои, отряд ликвидаторов"
+     ],
+     "best_farm": "Countdown с целевым лутом на наколенники; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Escape Plan",
+     "sources": [
+      "Targeted loot: kneepads / Countdown",
+      "Blueprint: Retaliation — Outcasts kill squad"
+     ],
+     "best_farm": "Countdown with targeted loot set to kneepads; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "NinjaBike Messenger Kneepads",
@@ -11161,7 +12847,26 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Parkour!",
+     "sources": [
+      "Целевой лут: наколенники / Countdown",
+      "Чертёж: Retaliation — ряд «Чистильщики»"
+     ],
+     "best_farm": "Countdown с целевым лутом на наколенники; также экзотические кэши и целевой лут в открытом мире и Summit"
+    },
+    "en": {
+     "talent": "Parkour!",
+     "sources": [
+      "Targeted loot: kneepads / Countdown",
+      "Blueprint: Retaliation — Cleaners row"
+     ],
+     "best_farm": "Countdown with targeted loot set to kneepads; also exotic caches and targeted loot in the open world and Summit"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Blacklisters",
@@ -11181,11 +12886,32 @@
    "ref": [
     "grindout.com (2026-11-27)",
     "shd.gg (n.d.)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Ostracize",
+     "sources": [
+      "Финальная миссия Manhunt Y7S2 (гарантированно за первое прохождение на Мастере)",
+      "Чертёж: Retaliation — ряд «Чёрный бивень»"
+     ],
+     "best_farm": "Финальная миссия Manhunt Y7S2 на сложности Мастер, затем крафт",
+     "difficulty": "Мастер (финальная миссия)"
+    },
+    "en": {
+     "talent": "Ostracize",
+     "sources": [
+      "Y7S2 Manhunt Climax mission (guaranteed on first Master clear)",
+      "Blueprint: Retaliation — Black Tusk row"
+     ],
+     "best_farm": "Y7S2 Manhunt Climax mission on Master, then craft",
+     "difficulty": "Master (Climax)"
+    }
+   },
+   "ru_conf": "confirmed"
   },
   {
    "n": "Nurse's Kneepads",
-   "ru": null,
+   "ru": "Наколенники медсестры",
    "type": "kneepads",
    "talent": "Impervious",
    "sources": [
@@ -11205,7 +12931,32 @@
     "shd.gg (n.d.)",
     "metammo.com (2026-10-05)",
     "lfcarry.com (2026-11-21)"
-   ]
+   ],
+   "tr": {
+    "ru": {
+     "talent": "Impervious",
+     "sources": [
+      "Season Track Y8S2 Into the Dark (изначальный источник)",
+      "Экзотические кэши",
+      "Целевой лут: наколенники / Countdown",
+      "Чертёж: Retaliation (по grindout — ряд «Чистильщики»; по metammo — Гиены)"
+     ],
+     "best_farm": "Countdown с целевым лутом на наколенники; также экзотические кэши и целевой лут в открытом мире и Summit",
+     "notes": "Источник чертежа на разных сайтах указан по-разному."
+    },
+    "en": {
+     "talent": "Impervious",
+     "sources": [
+      "Y8S2 Into the Dark Season Track (original source)",
+      "Exotic caches",
+      "Targeted loot: kneepads / Countdown",
+      "Blueprint: Retaliation (grindout: Cleaners row; metammo: Hyenas)"
+     ],
+     "best_farm": "Countdown with targeted loot set to kneepads; also exotic caches and targeted loot in the open world and Summit",
+     "notes": "Blueprint source differs between sites."
+    }
+   },
+   "ru_conf": "likely"
   }
  ]
 }
