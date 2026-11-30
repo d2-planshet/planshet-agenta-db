@@ -3115,7 +3115,8 @@
     "chest": "set:Hunter's Fury",
     "gloves": "set:Hunter's Fury",
     "holster": "set:Hunter's Fury",
-    "primary": "weapon:Ouroboros"
+    "primary": "weapon:Ouroboros",
+    "kneepads": "set:Hunter's Fury"
    },
    "weapon_type": "SMG",
    "en": {
@@ -3502,7 +3503,8 @@
     "holster": "set:Aegis",
     "kneepads": "set:Aegis",
     "primary": "weapon:The Apartment",
-    "secondary": "weapon:Underboss"
+    "secondary": "weapon:Underboss",
+    "backpack": "item:Perfect Clutch"
    },
    "en": {
     "name": "Aegis — group SMG tank (Spearfall update)",
@@ -4454,10 +4456,12 @@
    },
    "loadout": {
     "mask": "set:Striker's Battlegear",
-    "gloves": "set:Striker's Battlegear",
+    "gloves": "",
     "holster": "set:Striker's Battlegear",
     "kneepads": "set:Striker's Battlegear",
-    "primary": "weapon:Ratel"
+    "primary": "weapon:Ratel",
+    "backpack": "set:Striker's Battlegear",
+    "chest": "item:Everyday Carrier"
    },
    "en": {
     "name": "Ratel (new exotic AR) + Striker",
@@ -6515,7 +6519,12 @@
    "loadout": {
     "mask": "set:Concentrated Company",
     "chest": "item:Equalizer",
-    "secondary": "weapon:Sheriff"
+    "secondary": "weapon:Sheriff",
+    "backpack": "set:Concentrated Company",
+    "holster": "set:Concentrated Company",
+    "kneepads": "set:Concentrated Company",
+    "gloves": "",
+    "primary": "weapon:GR9"
    },
    "en": {
     "name": "Concentrated Company + LMG with Frenzy (group farming)",
@@ -9743,7 +9752,7 @@
    ]
   }
  },
- "rev": 8,
+ "rev": 9,
  "materials": [
   {
    "en": "Titanium",
