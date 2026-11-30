@@ -1694,11 +1694,13 @@
      "backpack": {
       "item": "Memento (экзотик)",
       "core": "даёт по одному красному, синему и жёлтому ядру",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Memento"
+      "talent_note": "Экзотический талант Memento",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Česká Výroba или Grupo Sombra; Palisade Steelworks",
@@ -1729,17 +1731,19 @@
      {
       "name": "St. Elmo's Engine (экзотик)",
       "talent": "Actum Est",
-      "mods": "дульная насадка закреплена и даёт +15% шанса крита; прицел, магазин, подствольник — не указано в источниках",
+      "mods": "дульная насадка закреплена (+15% шанса крита, по источнику); прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант St. Elmo's Engine: 100 стаков попаданий → следующий магазин шоковыми патронами"
+      "talent_note": "Экзотический талант St. Elmo's Engine: 100 стаков попаданий → следующий магазин шоковыми патронами",
+      "mods_rec": true
      },
      {
       "name": "GR9 или MK46; ACS-12 / Rock n' Roll или Baker's Dozen",
       "talent": "Frenzy",
-      "mods": "не указано в источниках",
+      "mods": "GR9/MK46: прицел — шанс крита; дульная насадка — крит. урон; магазин — ёмкость; подствольник — шанс крита. ACS-12: магазин — ёмкость и перезарядка",
       "note": "атрибут урон по броне",
       "talent_basis": "source",
-      "talent_note": "Для GR9/MK46; для ACS-12 талант в источниках не указан"
+      "talent_note": "Для GR9/MK46; для ACS-12 талант в источниках не указан",
+      "mods_rec": true
      }
     ],
     "spec": "Пулемётчик",
@@ -1785,8 +1789,8 @@
       "backpack": {
        "item": "Memento (exotic)",
        "core": "gives one red, one blue and one yellow core",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Kill Confirmed",
        "talent_note": "Memento exotic talent Kill Confirmed"
       },
@@ -1818,13 +1822,13 @@
       {
        "name": "St. Elmo's Engine (exotic)",
        "talent": "Actum Est",
-       "mods": "muzzle is fixed and gives +15% Crit Hit Chance; optic, magazine, underbarrel — not stated in sources",
+       "mods": "muzzle is fixed (+15% Crit Hit Chance, per source); optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
        "talent_note": "St. Elmo's Engine exotic talent Actum Est"
       },
       {
        "name": "GR9 or MK46; ACS-12 / Rock n' Roll or Baker's Dozen",
        "talent": "Frenzy",
-       "mods": "not stated in sources",
+       "mods": "GR9/MK46: optic — Crit Hit Chance; muzzle — Crit Hit Damage; magazine — size; underbarrel — Crit Hit Chance. ACS-12: magazine — size and reload",
        "note": "Damage to Armor attribute",
        "talent_note": "Frenzy on GR9/MK46; ACS-12 talent not stated"
       }
@@ -1913,8 +1917,10 @@
      },
      "gloves": {
       "item": "Overdogs (именные)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Striker's Battlegear",
@@ -1931,17 +1937,19 @@
      {
       "name": "St. Elmo's Engine (экзотик)",
       "talent": "Actum Est",
-      "mods": "не указано в источниках",
+      "mods": "дульная насадка закреплена (+15% шанса крита, по источнику); прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант St. Elmo's Engine"
+      "talent_note": "Экзотический талант St. Elmo's Engine",
+      "mods_rec": true
      },
      {
       "name": "GR9 или MK46",
       "talent": "Frenzy",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дульная насадка — крит. урон; магазин — ёмкость магазина; подствольник — шанс крита",
       "note": "атрибут урон по броне",
       "talent_basis": "source",
-      "talent_note": "GR9 или MK46 с уроном по броне и Frenzy"
+      "talent_note": "GR9 или MK46 с уроном по броне и Frenzy",
+      "mods_rec": true
      }
     ],
     "spec": "Пулемётчик",
@@ -2000,8 +2008,8 @@
       },
       "gloves": {
        "item": "Overdogs (named)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
        "item": "Striker's Battlegear",
@@ -2018,13 +2026,13 @@
       {
        "name": "St. Elmo's Engine (exotic)",
        "talent": "Actum Est",
-       "mods": "not stated in sources",
+       "mods": "muzzle is fixed (+15% Crit Hit Chance, per source); optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
        "talent_note": "St. Elmo's Engine exotic talent Actum Est"
       },
       {
        "name": "GR9 or MK46",
        "talent": "Frenzy",
-       "mods": "not stated in sources",
+       "mods": "optic — Crit Hit Chance; muzzle — Crit Hit Damage; magazine — magazine size; underbarrel — Crit Hit Chance",
        "note": "Damage to Armor attribute",
        "talent_note": "Frenzy on GR9/MK46"
       }
@@ -2089,67 +2097,84 @@
     "slots": {
      "mask": {
       "item": "Apex Protocol (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "backpack": {
       "item": "Memento (экзотик)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "фиксированно: по одному красному, синему и жёлтому ядру",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Memento"
+      "talent_note": "Экзотический талант Memento",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Veer Override (именной)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "жёлтое (уровень навыков) — вместе с ядром Memento, Техником и стаками Apex Engine доводит навыки до 6 уровня",
+      "attrs": "ускорение навыков / шанс крита",
+      "mod": "ускорение навыков",
       "talent": "Veer Override",
       "talent_basis": "set",
-      "talent_note": "Veer Override — талант нагрудника сета Apex Protocol: на макс. стаках Apex Engine навыки помечают врагов на 10 с, +20% Amplified Damage по ним"
+      "talent_note": "Veer Override — талант нагрудника сета Apex Protocol: на макс. стаках Apex Engine навыки помечают врагов на 10 с, +20% Amplified Damage по ним",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Apex Protocol (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Apex Protocol (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Apex Protocol (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
       "name": "Capacitor (экзотик)",
       "talent": "Capacitance",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — шанс крита или крит. урон; магазин — ёмкость магазина (Capacitance копит стаки за попадания)",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Capacitor: до +60% урона навыков за 40 попаданий, +7,5% урона оружия за жёлтое ядро"
+      "talent_note": "Экзотический талант Capacitor: до +60% урона навыков за 40 попаданий, +7,5% урона оружия за жёлтое ядро",
+      "mods_rec": true
      },
      {
-      "name": "не указано в источниках",
+      "name": "Harmony (именное оружие с Perfectly In Sync); варианты — Clockwork или Baker's Dozen",
       "talent": "Perfectly In Sync",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дульная насадка — шанс крита; магазин — увеличенный магазин; подствольник — шанс крита (после потолка — крит. урон)",
       "talent_basis": "source",
-      "talent_note": "Второе оружие (21.11.2026) — именное Harmony с Perfectly In Sync; варианты Clockwork или Baker's Dozen без указанного таланта"
+      "talent_note": "Второе оружие (21.11.2026) — именное Harmony с Perfectly In Sync; варианты Clockwork или Baker's Dozen без указанного таланта",
+      "mods_rec": true
      }
     ],
     "spec": "Техник (доводит навыки до 6 уровня)",
-    "skills": "не указано в источниках",
+    "skills": "Штурмовой дрон (Striker Drone) + Штурмовая турель (Assault Turret)",
     "play": "Apex Protocol даёт +65% урона оружия и +1 уровень навыков за каждый стак (100 попаданий), до 3 стаков. Для Central Park: 5 Стражей и Сдерживание.",
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "Этот билд описан только в одном источнике. Какие именно слоты заняты Apex Protocol, там не сказано: «вероятно» — это вывод из того, что броня и рюкзак уже заняты."
+    "alt": "Этот билд описан только в одном источнике. Какие именно слоты заняты Apex Protocol, там не сказано: «вероятно» — это вывод из того, что броня и рюкзак уже заняты.",
+    "skills_rec": true
    },
    "loadout": {
     "mask": "set:Apex Protocol",
@@ -2169,59 +2194,59 @@
     "notes": "Technician specialization. Veer Override chest.",
     "detail": {
      "spec": "Technician (brings skills to Tier 6)",
-     "skills": "not stated in sources",
+     "skills": "Striker Drone + Assault Turret",
      "play": "Apex Protocol gives +65% Weapon Damage and +1 Skill Tier per stack (100 hits), up to 3 stacks. For Central Park: 5 Guardians and Containment.",
      "alt": "This build is described in only one source. It doesn't say which slots Apex Protocol occupies: \"likely\" is inferred from chest and backpack already being taken.",
      "slots": {
       "mask": {
        "item": "Apex Protocol (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)"
       },
       "backpack": {
        "item": "Memento (exotic)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "fixed: one red, one blue and one yellow core",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Kill Confirmed",
        "talent_note": "Memento exotic talent Kill Confirmed (replaces Veer Failsafe)"
       },
       "chest": {
        "item": "Veer Override (named)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "yellow (Skill Tier) — with the Memento core, Technician and Apex Engine stacks it reaches Skill Tier 6",
+       "attrs": "Skill Haste / Crit Hit Chance",
+       "mod": "Skill Haste",
        "talent": "Veer Override",
        "talent_note": "Apex Protocol chest set talent Veer Override"
       },
       "gloves": {
        "item": "Apex Protocol (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
        "item": "Apex Protocol (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "kneepads": {
        "item": "Apex Protocol (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       }
      },
      "weapons": [
       {
        "name": "Capacitor (exotic)",
        "talent": "Capacitance",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — Crit Hit Chance or Crit Hit Damage; magazine — magazine size (Capacitance builds stacks on hits)",
        "talent_note": "Capacitor exotic talent Capacitance"
       },
       {
-       "name": "not stated in sources",
+       "name": "Harmony (named weapon with Perfectly In Sync); alternatives — Clockwork or Baker's Dozen",
        "talent": "Perfectly In Sync",
-       "mods": "not stated in sources",
+       "mods": "optic — Crit Hit Chance; muzzle — Crit Hit Chance; magazine — extended magazine; underbarrel — Crit Hit Chance (Crit Hit Damage once capped)",
        "talent_note": "Secondary named Harmony with Perfectly In Sync"
       }
      ]
@@ -2276,65 +2301,85 @@
     "slots": {
      "mask": {
       "item": "Hunter's Fury (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "регенерация брони / защита от опасных эффектов",
+      "mod": "броня при убийстве",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "backpack": {
       "item": "Memento (экзотик)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "фиксированно: по одному красному, синему и жёлтому ядру",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Memento"
+      "talent_note": "Экзотический талант Memento",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Zero Fs Badger Chest (именной, Badger Tuff)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "синее (броня)",
+      "attrs": "регенерация брони / защита от опасных эффектов",
+      "mod": "броня при убийстве",
       "talent": "Perfectly Unbreakable",
       "talent_basis": "source",
-      "talent_note": "Именной нагрудник Zero F's (Badger Tuff) с Perfectly Unbreakable"
+      "talent_note": "Именной нагрудник Zero F's (Badger Tuff) с Perfectly Unbreakable",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Hunter's Fury (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Hunter's Fury (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "регенерация брони / защита от опасных эффектов",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Hunter's Fury (вероятно)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
       "name": "Scorpio (экзотический дробовик)",
       "talent": "Septic Shock",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — шанс крита или крит. урон; магазин — ёмкость магазина и скорость перезарядки",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Scorpio: стаки яда"
+      "talent_note": "Экзотический талант Scorpio: стаки яда",
+      "mods_rec": true
      },
      {
-      "name": "не указано в источниках",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "name": "Chatterbox (экзотический ПП)",
+      "talent": "Incessant Chatter",
+      "mods": "прицел — шанс крита; дульная насадка — крит. урон; магазин — ёмкость магазина; подствольник — шанс крита",
+      "name_rec": true,
+      "talent_basis": "exotic",
+      "mods_rec": true
      }
     ],
-    "spec": "не указано в источниках",
-    "skills": "не указано в источниках",
+    "spec": "Пулемётчик (Gunner) — броня за убийства и запас патронов",
+    "skills": "Reviver Hive + Crusader Ballistic Shield",
     "play": "Ядра: 3 красных / 4 синих / 1 жёлтый — упор на живучесть. Для легендарных цитаделей и появления агентов-изгоев.",
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "Описан только в одном источнике; раскладка по слотам — вывод из состава билда."
+    "alt": "Описан только в одном источнике; раскладка по слотам — вывод из состава билда.",
+    "spec_rec": true,
+    "skills_rec": true
    },
    "loadout": {
     "mask": "set:Hunter's Fury",
@@ -2353,60 +2398,60 @@
     "cores": "3 red / 4 blue / 1 yellow",
     "notes": "Lots of blue cores: the build is meant to survive on Legendary.",
     "detail": {
-     "spec": "not stated in sources",
-     "skills": "not stated in sources",
+     "spec": "Gunner — armor on kills and ammo sustain",
+     "skills": "Reviver Hive + Crusader Ballistic Shield",
      "play": "Cores: 3 red / 4 blue / 1 yellow — focus on survivability. For Legendary strongholds and rogue agent spawns.",
      "alt": "Described in only one source; slot layout is inferred from the build's composition.",
      "slots": {
       "mask": {
        "item": "Hunter's Fury (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Armor Regen / Hazard Protection",
+       "mod": "Armor on Kill"
       },
       "backpack": {
        "item": "Memento (exotic)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "fixed: one red, one blue and one yellow core",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Kill Confirmed",
        "talent_note": "Memento exotic talent Kill Confirmed"
       },
       "chest": {
        "item": "Zero Fs Badger Chest (named, Badger Tuff)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "blue (Armor)",
+       "attrs": "Armor Regen / Hazard Protection",
+       "mod": "Armor on Kill",
        "talent": "Perfectly Unbreakable",
        "talent_note": "Zero F's named chest (Badger Tuff) with Perfectly Unbreakable"
       },
       "gloves": {
        "item": "Hunter's Fury (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
        "item": "Hunter's Fury (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Armor Regen / Hazard Protection"
       },
       "kneepads": {
        "item": "Hunter's Fury (likely)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       }
      },
      "weapons": [
       {
        "name": "Scorpio (exotic shotgun)",
        "talent": "Septic Shock",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — Crit Hit Chance or Crit Hit Damage; magazine — magazine size and reload speed",
        "talent_note": "Scorpio exotic talent Septic Shock"
       },
       {
-       "name": "not stated in sources",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "name": "Chatterbox (exotic SMG)",
+       "talent": "Incessant Chatter",
+       "mods": "optic — Crit Hit Chance; muzzle — Crit Hit Damage; magazine — magazine size; underbarrel — Crit Hit Chance"
       }
      ]
     },
@@ -2461,65 +2506,85 @@
     "slots": {
      "mask": {
       "item": "Hunter's Fury или Grupo Sombra",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "регенерация брони / защита от опасных эффектов",
+      "mod": "броня при убийстве",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "backpack": {
       "item": "Memento (экзотик)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "фиксированно: по одному красному, синему и жёлтому ядру",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Memento"
+      "talent_note": "Экзотический талант Memento",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Hunter's Fury или Grupo Sombra",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Obliterate",
       "talent_basis": "source",
-      "talent_note": "Если нагрудник Hunter's Fury — талант Endless Hunger"
+      "talent_note": "Если нагрудник Hunter's Fury — талант Endless Hunger",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Hunter's Fury или Grupo Sombra",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Hunter's Fury или Grupo Sombra",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "регенерация брони / защита от опасных эффектов",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Hunter's Fury или Grupo Sombra",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
       "name": "Fafnir (экзотический дробовик)",
       "talent": "Dragon's Breath",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — шанс крита или крит. урон; магазин — ёмкость магазина и скорость перезарядки",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Fafnir: зажигательные патроны, урон зависит от статусных эффектов"
+      "talent_note": "Экзотический талант Fafnir: зажигательные патроны, урон зависит от статусных эффектов",
+      "mods_rec": true
      },
      {
-      "name": "не указано в источниках",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "name": "Chatterbox (экзотический ПП)",
+      "talent": "Incessant Chatter",
+      "mods": "прицел — шанс крита; дульная насадка — крит. урон; магазин — ёмкость магазина; подствольник — шанс крита",
+      "name_rec": true,
+      "talent_basis": "exotic",
+      "mods_rec": true
      }
     ],
-    "spec": "не указано в источниках",
-    "skills": "не указано в источниках",
+    "spec": "Пулемётчик (Gunner)",
+    "skills": "Reviver Hive + Crusader Ballistic Shield",
     "play": "4 предмета Hunter's Fury + 1 Grupo Sombra + Memento. Ядра 4 красных / 3 синих / 1 жёлтый. Против сезонных Чистильщиков и модификаторов Эскалации.",
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "В источнике не сказано, на каком слоте Grupo Sombra."
+    "alt": "В источнике не сказано, на каком слоте Grupo Sombra.",
+    "spec_rec": true,
+    "skills_rec": true
    },
    "loadout": {
     "mask": "set:Hunter's Fury",
@@ -2538,60 +2603,60 @@
     "cores": "4 red / 3 blue / 1 yellow",
     "notes": "",
     "detail": {
-     "spec": "not stated in sources",
-     "skills": "not stated in sources",
+     "spec": "Gunner",
+     "skills": "Reviver Hive + Crusader Ballistic Shield",
      "play": "4 Hunter's Fury pieces + 1 Grupo Sombra + Memento. Cores 4 red / 3 blue / 1 yellow. Against seasonal Cleaners and Escalation modifiers.",
      "alt": "The source doesn't say which slot Grupo Sombra goes in.",
      "slots": {
       "mask": {
        "item": "Hunter's Fury or Grupo Sombra",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Armor Regen / Hazard Protection",
+       "mod": "Armor on Kill"
       },
       "backpack": {
        "item": "Memento (exotic)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "fixed: one red, one blue and one yellow core",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Kill Confirmed",
        "talent_note": "Memento exotic talent Kill Confirmed"
       },
       "chest": {
        "item": "Hunter's Fury or Grupo Sombra",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Obliterate",
        "talent_note": "Grupo Sombra chest with Obliterate (Nov 2026); Endless Hunger if Hunter's Fury chest is used"
       },
       "gloves": {
        "item": "Hunter's Fury or Grupo Sombra",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
        "item": "Hunter's Fury or Grupo Sombra",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Armor Regen / Hazard Protection"
       },
       "kneepads": {
        "item": "Hunter's Fury or Grupo Sombra",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       }
      },
      "weapons": [
       {
        "name": "Fafnir (exotic shotgun)",
        "talent": "Dragon's Breath",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — Crit Hit Chance or Crit Hit Damage; magazine — magazine size and reload speed",
        "talent_note": "Fafnir exotic talent Dragon's Breath"
       },
       {
-       "name": "not stated in sources",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "name": "Chatterbox (exotic SMG)",
+       "talent": "Incessant Chatter",
+       "mods": "optic — Crit Hit Chance; muzzle — Crit Hit Damage; magazine — magazine size; underbarrel — Crit Hit Chance"
       }
      ]
     },
@@ -2869,12 +2934,15 @@
      },
      "backpack": {
       "item": "NinjaBike Bag",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "жёлтое (уровень навыков)",
+      "attrs": "урон навыков / ускорение навыков",
+      "mod": "ускорение навыков",
       "talent": "Resourceful",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант NinjaBike Messenger Bag: засчитывается в любой сет/бренд. вариант — рюкзак Wyvern/Hana-U с Combined Arms"
+      "talent_note": "Экзотический талант NinjaBike Messenger Bag: засчитывается в любой сет/бренд. вариант — рюкзак Wyvern/Hana-U с Combined Arms",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Empress International",
@@ -2893,7 +2961,8 @@
      "holster": {
       "item": "Hana-U или Wyvern Wear",
       "core": "жёлтое",
-      "attrs": "не указано в источниках"
+      "attrs": "урон навыков / ускорение навыков",
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Hana-U или Wyvern Wear",
@@ -2905,16 +2974,18 @@
      {
       "name": "Capacitor (экзотик)",
       "talent": "Capacitance",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — шанс крита или крит. урон; магазин — ёмкость магазина (Capacitance копит стаки за попадания)",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Capacitor"
+      "talent_note": "Экзотический талант Capacitor",
+      "mods_rec": true
      },
      {
       "name": "винтовка или ПП",
       "talent": "In Sync",
-      "mods": "не указано в источниках",
+      "mods": "винтовка: прицел — урон в голову, магазин — ёмкость, подствольник — шанс крита; ПП: шанс крита / крит. урон, магазин — ёмкость",
       "talent_basis": "source",
-      "talent_note": "Винтовка или ПП с In Sync"
+      "talent_note": "Винтовка или ПП с In Sync",
+      "mods_rec": true
      }
     ],
     "spec": "Техник",
@@ -2956,9 +3027,9 @@
       },
       "backpack": {
        "item": "NinjaBike Bag",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "yellow (Skill Tier)",
+       "attrs": "Skill Damage / Skill Haste",
+       "mod": "Skill Haste",
        "talent": "Resourceful",
        "talent_note": "NinjaBike Messenger Bag exotic talent Resourceful"
       },
@@ -2978,7 +3049,7 @@
       "holster": {
        "item": "Hana-U or Wyvern Wear",
        "core": "yellow",
-       "attrs": "not stated in sources"
+       "attrs": "Skill Damage / Skill Haste"
       },
       "kneepads": {
        "item": "Hana-U or Wyvern Wear",
@@ -2990,13 +3061,13 @@
       {
        "name": "Capacitor (exotic)",
        "talent": "Capacitance",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — Crit Hit Chance or Crit Hit Damage; magazine — magazine size (Capacitance builds stacks on hits)",
        "talent_note": "Capacitor exotic talent Capacitance"
       },
       {
        "name": "rifle or SMG",
        "talent": "In Sync",
-       "mods": "not stated in sources",
+       "mods": "rifle: optic — Headshot Damage, magazine — size, underbarrel — Crit Hit Chance; SMG: Crit Hit Chance / Crit Hit Damage, magazine — size",
        "talent_note": "Rifle or SMG with In Sync"
       }
      ]
@@ -3046,68 +3117,89 @@
     "slots": {
      "mask": {
       "item": "Coyote's Mask (экзотик)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия); в варианте 4/2 — синее на двух слотах (например, кобура и наколенники)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Pack Instincts",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Coyote's Mask: 0–15 м +25% крит. урона, 15–25 м +10%/+10%, 25+ м +25% шанса крита отряду"
+      "talent_note": "Экзотический талант Coyote's Mask: 0–15 м +25% крит. урона, 15–25 м +10%/+10%, 25+ м +25% шанса крита отряду",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "backpack": {
       "item": "Hunter's Fury или Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия); в варианте 4/2 — синее на двух слотах (например, кобура и наколенники)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Overwhelming Force",
       "talent_basis": "set",
-      "talent_note": "Рюкзак Hunter's Fury → Overwhelming Force. Если Striker — Risk Management"
+      "talent_note": "Рюкзак Hunter's Fury → Overwhelming Force. Если Striker — Risk Management",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Hunter's Fury или Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия); в варианте 4/2 — синее на двух слотах (например, кобура и наколенники)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Endless Hunger",
       "talent_basis": "set",
-      "talent_note": "Нагрудник Hunter's Fury → талант сета Endless Hunger. Если вариант Striker — Press the Advantage"
+      "talent_note": "Нагрудник Hunter's Fury → талант сета Endless Hunger. Если вариант Striker — Press the Advantage",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Hunter's Fury или Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия); в варианте 4/2 — синее на двух слотах (например, кобура и наколенники)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Hunter's Fury или Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия); в варианте 4/2 — синее на двух слотах (например, кобура и наколенники)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Hunter's Fury или Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия); в варианте 4/2 — синее на двух слотах (например, кобура и наколенники)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
       "name": "Ouroboros (экзотический ПП)",
       "talent": "Rule Them All",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дульная насадка — крит. урон; магазин — ёмкость магазина; подствольник — шанс крита",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Ouroboros"
+      "talent_note": "Экзотический талант Ouroboros",
+      "mods_rec": true
      },
      {
-      "name": "не указано в источниках",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "name": "ACS-12",
+      "talent": "Close & Personal",
+      "mods": "прицел/подствольник — шанс крита или крит. урон; магазин — ёмкость магазина и скорость перезарядки",
+      "name_rec": true,
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
-    "spec": "не указано в источниках",
-    "skills": "не указано в источниках",
+    "spec": "Пулемётчик (Gunner)",
+    "skills": "Reviver Hive + Crusader Ballistic Shield",
     "play": "6 красных ядер или 4 красных / 2 синих. Для вторжений Paradise Lost, Broken Rain и героических миссий. Ouroboros не падает из кэшей открытого мира — только с Paradise Lost.",
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
     ],
-    "alt": "Сет на 4 предмета из 5 свободных слотов; на каком слоте пятый предмет, в источнике не сказано."
+    "alt": "Сет на 4 предмета из 5 свободных слотов; на каком слоте пятый предмет, в источнике не сказано.",
+    "spec_rec": true,
+    "skills_rec": true
    },
    "loadout": {
     "mask": "item:Coyote's Mask",
@@ -3126,62 +3218,62 @@
     "cores": "6 red or 4 red / 2 blue",
     "notes": "",
     "detail": {
-     "spec": "not stated in sources",
-     "skills": "not stated in sources",
+     "spec": "Gunner",
+     "skills": "Reviver Hive + Crusader Ballistic Shield",
      "play": "6 red cores or 4 red / 2 blue. For the Paradise Lost and Broken Rain Incursions and Heroic missions. Ouroboros doesn't drop from open-world caches — only from Paradise Lost.",
      "alt": "4-piece set from 5 free slots; the source doesn't say which slot holds the fifth piece.",
      "slots": {
       "mask": {
        "item": "Coyote's Mask (exotic)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (Weapon Damage); in the 4/2 variant — blue on two slots (e.g. holster and kneepads)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Pack Instincts",
        "talent_note": "Coyote's Mask exotic talent Pack Instincts"
       },
       "backpack": {
        "item": "Hunter's Fury or Striker's Battlegear",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (Weapon Damage); in the 4/2 variant — blue on two slots (e.g. holster and kneepads)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Overwhelming Force",
        "talent_note": "Hunter's Fury backpack set talent Overwhelming Force (Risk Management if Striker)"
       },
       "chest": {
        "item": "Hunter's Fury or Striker's Battlegear",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (Weapon Damage); in the 4/2 variant — blue on two slots (e.g. holster and kneepads)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Endless Hunger",
        "talent_note": "Hunter's Fury chest set talent Endless Hunger (Press the Advantage if Striker variant)"
       },
       "gloves": {
        "item": "Hunter's Fury or Striker's Battlegear",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage); in the 4/2 variant — blue on two slots (e.g. holster and kneepads)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
        "item": "Hunter's Fury or Striker's Battlegear",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage); in the 4/2 variant — blue on two slots (e.g. holster and kneepads)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "kneepads": {
        "item": "Hunter's Fury or Striker's Battlegear",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage); in the 4/2 variant — blue on two slots (e.g. holster and kneepads)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       }
      },
      "weapons": [
       {
        "name": "Ouroboros (exotic SMG)",
        "talent": "Rule Them All",
-       "mods": "not stated in sources",
+       "mods": "optic — Crit Hit Chance; muzzle — Crit Hit Damage; magazine — magazine size; underbarrel — Crit Hit Chance",
        "talent_note": "Ouroboros exotic talent Rule Them All"
       },
       {
-       "name": "not stated in sources",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "name": "ACS-12",
+       "talent": "Close & Personal",
+       "mods": "optic/underbarrel — Crit Hit Chance or Crit Hit Damage; magazine — magazine size and reload speed"
       }
      ]
     },
@@ -3260,8 +3352,10 @@
      },
      "gloves": {
       "item": "Overdogs (именные)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Heartbreaker",
@@ -3278,17 +3372,19 @@
      {
       "name": "Lexington, Carbine 7 или Police M4",
       "talent": "Flatline",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дульная насадка — шанс крита; магазин — увеличенный магазин; подствольник — шанс крита (после потолка — крит. урон)",
       "talent_basis": "source",
-      "talent_note": "Lexington / Carbine 7 / Police M4 с Flatline"
+      "talent_note": "Lexington / Carbine 7 / Police M4 с Flatline",
+      "mods_rec": true
      },
      {
       "name": "ACS-12",
       "talent": "Flatline",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — шанс крита; магазин — увеличенный магазин и скорость перезарядки (для быстрого набора стаков)",
       "note": "для набора стаков",
       "talent_basis": "source",
-      "talent_note": "ACS-12 с Flatline"
+      "talent_note": "ACS-12 с Flatline",
+      "mods_rec": true
      }
     ],
     "spec": "Техник (Linked Laser Pointer)",
@@ -3345,8 +3441,8 @@
       },
       "gloves": {
        "item": "Overdogs (named)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
        "item": "Heartbreaker",
@@ -3363,13 +3459,13 @@
       {
        "name": "Lexington, Carbine 7 or Police M4",
        "talent": "Flatline",
-       "mods": "not stated in sources",
+       "mods": "optic — Crit Hit Chance; muzzle — Crit Hit Chance; magazine — extended magazine; underbarrel — Crit Hit Chance (Crit Hit Damage once capped)",
        "talent_note": "Flatline"
       },
       {
        "name": "ACS-12",
        "talent": "Flatline",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — Crit Hit Chance; magazine — extended magazine and reload speed (to build stacks fast)",
        "note": "for building stacks",
        "talent_note": "Flatline on ACS-12"
       }
@@ -3431,59 +3527,64 @@
     "slots": {
      "mask": {
       "item": "Aegis Mask",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "синее (броня)",
+      "attrs": "защита от взрывов / защита от опасных эффектов (все ядра — броня; по близкой сборке Aegis на shd.gg)",
+      "mod": "Protection from Elites (защита от элиты)",
       "talent": "—"
      },
      "backpack": {
-      "item": "не указано в источниках (рюкзак с талантом Perfect Clutch)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "item": "рюкзак Gila Guard или Belstone Armory с талантом Perfect Clutch",
+      "core": "синее (броня)",
+      "attrs": "защита от взрывов / защита от опасных эффектов",
+      "mod": "Protection from Elites (защита от элиты)",
       "talent": "Perfect Clutch",
       "talent_basis": "source",
-      "talent_note": "Рюкзак с Perfect Clutch; сам предмет не назван"
+      "talent_note": "Рюкзак с Perfect Clutch; сам предмет не назван",
+      "item_rec": true
      },
      "chest": {
       "item": "Palisade Steelworks",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "синее (броня)",
+      "attrs": "регенерация брони / защита от опасных эффектов",
+      "mod": "Protection from Elites (защита от элиты)",
       "talent": "Obliterate",
       "talent_basis": "source",
-      "talent_note": "Palisade Steelworks с Obliterate"
+      "talent_note": "Palisade Steelworks с Obliterate",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "gloves": {
       "item": "Aegis Gloves",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "защита от взрывов / защита от опасных эффектов (все ядра — броня; по близкой сборке Aegis на shd.gg)"
      },
      "holster": {
       "item": "Aegis Holster",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "защита от взрывов / защита от опасных эффектов (все ядра — броня; по близкой сборке Aegis на shd.gg)"
      },
      "kneepads": {
       "item": "Aegis Kneepads",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "защита от взрывов / защита от опасных эффектов (все ядра — броня; по близкой сборке Aegis на shd.gg)"
      }
     },
     "weapons": [
      {
       "name": "The Apartment",
       "talent": "Perfectly Measured",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — стабильность и шанс крита; магазин — ёмкость магазина (дольше держать огонь и угрозу)",
       "talent_basis": "set",
-      "talent_note": "The Apartment — именной MPX с фиксированным талантом Perfectly Measured"
+      "talent_note": "The Apartment — именной MPX с фиксированным талантом Perfectly Measured",
+      "mods_rec": true
      },
      {
       "name": "Underboss",
       "talent": "Gangland Hit",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — стабильность и шанс крита; магазин — ёмкость магазина (дольше держать огонь и угрозу)",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Underboss: метка врага, +20% Amplified Damage по ней; по данным сборки в Spearfall +25%"
+      "talent_note": "Экзотический талант Underboss: метка врага, +20% Amplified Damage по ней; по данным сборки в Spearfall +25%",
+      "mods_rec": true
      }
     ],
     "spec": "Firewall",
@@ -3520,54 +3621,54 @@
      "slots": {
       "mask": {
        "item": "Aegis Mask",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "blue (Armor)",
+       "attrs": "Explosive Resistance / Hazard Protection (all Armor cores; per a close Aegis build on shd.gg)",
+       "mod": "Protection from Elites",
        "talent": "—"
       },
       "backpack": {
-       "item": "not stated in sources (backpack with the Perfect Clutch talent)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "item": "Gila Guard or Belstone Armory backpack with the Perfect Clutch talent",
+       "core": "blue (Armor)",
+       "attrs": "Explosive Resistance / Hazard Protection",
+       "mod": "Protection from Elites",
        "talent": "Perfect Clutch",
        "talent_note": "Backpack with Perfect Clutch; item not named"
       },
       "chest": {
        "item": "Palisade Steelworks",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "blue (Armor)",
+       "attrs": "Armor Regen / Hazard Protection",
+       "mod": "Protection from Elites",
        "talent": "Obliterate",
        "talent_note": "Palisade Steelworks with Obliterate"
       },
       "gloves": {
        "item": "Aegis Gloves",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Explosive Resistance / Hazard Protection (all Armor cores; per a close Aegis build on shd.gg)"
       },
       "holster": {
        "item": "Aegis Holster",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Explosive Resistance / Hazard Protection (all Armor cores; per a close Aegis build on shd.gg)"
       },
       "kneepads": {
        "item": "Aegis Kneepads",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Explosive Resistance / Hazard Protection (all Armor cores; per a close Aegis build on shd.gg)"
       }
      },
      "weapons": [
       {
        "name": "The Apartment",
        "talent": "Perfectly Measured",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — stability and Crit Hit Chance; magazine — magazine size (keep firing and holding threat longer)",
        "talent_note": "The Apartment named MPX, fixed talent Perfectly Measured"
       },
       {
        "name": "Underboss",
        "talent": "Gangland Hit",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — stability and Crit Hit Chance; magazine — magazine size (keep firing and holding threat longer)",
        "talent_note": "Underboss exotic talent Gangland Hit"
       }
      ]
@@ -3642,16 +3743,18 @@
      {
       "name": "Capacitor (экзотик)",
       "talent": "Capacitance",
-      "mods": "не указано в источниках",
+      "mods": "прицел/подствольник — шанс крита или крит. урон; магазин — ёмкость магазина (Capacitance копит стаки за попадания)",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Capacitor"
+      "talent_note": "Экзотический талант Capacitor",
+      "mods_rec": true
      },
      {
       "name": "винтовка или ПП",
       "talent": "In Sync",
-      "mods": "не указано в источниках",
+      "mods": "винтовка: прицел — урон в голову, магазин — ёмкость, подствольник — шанс крита; ПП: шанс крита / крит. урон, магазин — ёмкость",
       "talent_basis": "source",
-      "talent_note": "Винтовка или ПП с In Sync"
+      "talent_note": "Винтовка или ПП с In Sync",
+      "mods_rec": true
      }
     ],
     "spec": "Техник",
@@ -3725,13 +3828,13 @@
       {
        "name": "Capacitor (exotic)",
        "talent": "Capacitance",
-       "mods": "not stated in sources",
+       "mods": "optic/underbarrel — Crit Hit Chance or Crit Hit Damage; magazine — magazine size (Capacitance builds stacks on hits)",
        "talent_note": "Capacitor exotic talent Capacitance"
       },
       {
        "name": "rifle or SMG",
        "talent": "In Sync",
-       "mods": "not stated in sources",
+       "mods": "rifle: optic — Headshot Damage, magazine — size, underbarrel — Crit Hit Chance; SMG: Crit Hit Chance / Crit Hit Damage, magazine — size",
        "talent_note": "Rifle or SMG with In Sync"
       }
      ]
@@ -3784,65 +3887,80 @@
      "mask": {
       "item": "Маска Койота (Coyote's Mask, экзотик)",
       "core": "красное",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "attrs": "крит. урон / шанс крита (шанс крита до 50% — остальное даёт Coyote's Mask)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Pack Instincts",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Coyote's Mask (бонус крита отряду по дистанции)"
+      "talent_note": "Экзотический талант Coyote's Mask (бонус крита отряду по дистанции)",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "backpack": {
       "item": "Grupo Vigilance Bag (Grupo Sombra)",
       "core": "красное",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
-      "talent": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
+      "talent": "Vigilance",
+      "attrs_rec": true,
+      "mod_rec": true,
+      "talent_basis": "recommended"
      },
      "chest": {
       "item": "Striker's Battlegear",
       "core": "красное",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не добран потолок)",
       "talent": "Press the Advantage",
       "talent_basis": "set",
-      "talent_note": "Нагрудник Striker's Battlegear (Striker's Harness): макс. стаков 100 → 200"
+      "talent_note": "Нагрудник Striker's Battlegear (Striker's Harness): макс. стаков 100 → 200",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Striker's Battlegear",
       "core": "красное",
-      "attrs": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "attrs_rec": true
      },
      "holster": {
       "item": "Striker's Battlegear",
       "core": "красное",
-      "attrs": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Striker's Battlegear",
       "core": "красное",
-      "attrs": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, остальное в крит. урон)",
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
       "name": "Мотор Святого Эльма (St. Elmo's Engine)",
       "talent": "Actum Est",
-      "mods": "не указано в источниках",
+      "mods": "дульная насадка закреплена (+15% шанса крита, по источнику); прицел — шанс крита или крит. урон; магазин — увеличенный (70 патронов); подствольник — шанс крита или крит. урон",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант St. Elmo's Engine"
+      "talent_note": "Экзотический талант St. Elmo's Engine",
+      "mods_rec": true
      },
      {
       "name": "ACS-12",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках",
-      "note": "для быстрого набора стаков"
+      "talent": "Close & Personal",
+      "mods": "прицел/подствольник — шанс крита; магазин — увеличенный магазин и скорость перезарядки (для быстрого набора стаков)",
+      "note": "для быстрого набора стаков",
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
-    "spec": "не указано в источниках",
-    "skills": "не указано в источниках",
+    "spec": "Пулемётчик (Gunner)",
+    "skills": "Reviver Hive + Decoy",
     "play": "Билд для рейда, где тебя прикрывают. Сам по себе хрупкий. Маска Койота даёт отряду бонус к шансу или урону крита, поэтому шанс крита можно держать на 50%.",
     "src": [
      "lfcarry.com (17.11.2026, Y8S3.3)"
-    ]
+    ],
+    "spec_rec": true,
+    "skills_rec": true
    },
    "loadout": {
     "mask": "item:Coyote's Mask",
@@ -3862,60 +3980,60 @@
     "cores": "6 red",
     "notes": "50% Crit Hit Chance if someone in the group has Coyote's Mask. ACS-12 as secondary to build stacks fast.",
     "detail": {
-     "spec": "not stated in sources",
-     "skills": "not stated in sources",
+     "spec": "Gunner",
+     "skills": "Reviver Hive + Decoy",
      "play": "A raid build where you're covered by the team. Fragile on its own. Coyote's Mask gives the group a Crit Hit Chance or Crit Hit Damage bonus, so Crit Hit Chance can stay at 50%.",
      "slots": {
       "mask": {
        "item": "Coyote's Mask (exotic)",
        "core": "red",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "attrs": "Crit Hit Damage / Crit Hit Chance (CHC to 50% — Coyote's Mask covers the rest)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Pack Instincts",
        "talent_note": "Coyote's Mask exotic talent Pack Instincts"
       },
       "backpack": {
        "item": "Grupo Vigilance Bag (Grupo Sombra)",
        "core": "red",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
-       "talent": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
+       "talent": "Vigilance"
       },
       "chest": {
        "item": "Striker's Battlegear",
        "core": "red",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until capped)",
        "talent": "Press the Advantage",
        "talent_note": "Striker chest set talent Press the Advantage"
       },
       "gloves": {
        "item": "Striker's Battlegear",
        "core": "red",
-       "attrs": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "holster": {
        "item": "Striker's Battlegear",
        "core": "red",
-       "attrs": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       },
       "kneepads": {
        "item": "Striker's Battlegear",
        "core": "red",
-       "attrs": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC to ~55–60%, the rest into CHD)"
       }
      },
      "weapons": [
       {
        "name": "St. Elmo's Engine",
        "talent": "Actum Est",
-       "mods": "not stated in sources",
+       "mods": "muzzle is fixed (+15% Crit Hit Chance, per source); optic — Crit Hit Chance or Crit Hit Damage; magazine — extended (70 rounds); underbarrel — Crit Hit Chance or Crit Hit Damage",
        "talent_note": "St. Elmo's Engine exotic talent Actum Est"
       },
       {
        "name": "ACS-12",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources",
+       "talent": "Close & Personal",
+       "mods": "optic/underbarrel — Crit Hit Chance; magazine — extended magazine and reload speed (to build stacks fast)",
        "note": "for building stacks fast"
       }
      ]
@@ -3987,7 +4105,8 @@
       "core": "Броня",
       "attrs": "Шанс крит. попадания",
       "mod": "Protection from Elites",
-      "talent": "не указано в источниках"
+      "talent": "нет — у предметов сета, кроме нагрудника и рюкзака, таланта нет",
+      "talent_basis": "set"
      },
      "backpack": {
       "item": "Memento",
@@ -4010,7 +4129,8 @@
      "gloves": {
       "item": "Improvised Gloves",
       "core": "Броня",
-      "attrs": "не указано в источниках (крафтовая вещь даёт дополнительный слот мода)"
+      "attrs": "шанс крита / регенерация брони (крафтовые перчатки дают доп. слот мода — Protection from Elites)",
+      "attrs_rec": true
      },
      "holster": {
       "item": "Striker's Battlegear",
@@ -4027,10 +4147,11 @@
      {
       "name": "Eagle Bearer",
       "talent": "Eagle's Strike + Tenacity",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дульная насадка — шанс крита; магазин — увеличенный магазин; подствольник — шанс крита (после потолка — крит. урон)",
       "note": "3-й атрибут: урон по целям вне укрытия",
       "talent_basis": "exotic",
-      "talent_note": "У Eagle Bearer два фиксированных таланта: Eagle's Strike и Tenacity; источник сборки указывает Tenacity"
+      "talent_note": "У Eagle Bearer два фиксированных таланта: Eagle's Strike и Tenacity; источник сборки указывает Tenacity",
+      "mods_rec": true
      },
      {
       "name": "Stack Broker",
@@ -4086,7 +4207,7 @@
        "core": "Armor",
        "attrs": "Crit Hit Chance",
        "mod": "Protection from Elites",
-       "talent": "not stated in sources"
+       "talent": "none — set pieces other than chest and backpack have no talent"
       },
       "backpack": {
        "item": "Memento",
@@ -4107,7 +4228,7 @@
       "gloves": {
        "item": "Improvised Gloves",
        "core": "Armor",
-       "attrs": "not stated in sources (crafted item gives an extra mod slot)"
+       "attrs": "Crit Hit Chance / Armor Regen (crafted gloves add an extra mod slot — Protection from Elites)"
       },
       "holster": {
        "item": "Striker's Battlegear",
@@ -4124,7 +4245,7 @@
       {
        "name": "Eagle Bearer",
        "talent": "Eagle's Strike + Tenacity",
-       "mods": "not stated in sources",
+       "mods": "optic — Crit Hit Chance; muzzle — Crit Hit Chance; magazine — extended magazine; underbarrel — Crit Hit Chance (Crit Hit Damage once capped)",
        "note": "3rd attribute: Damage to Targets Out of Cover",
        "talent_note": "Eagle Bearer fixed talents Eagle's Strike and Tenacity"
       },
@@ -4206,16 +4327,19 @@
       "core": "Броня (синее)",
       "attrs": "Шанс или урон крит. попадания",
       "mod": "Шанс/урон крита",
-      "talent": "не указано в источниках"
+      "talent": "нет — у маски сета нет таланта",
+      "talent_basis": "set"
      },
      "backpack": {
       "item": "Memento",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия) — у Memento фиксировано",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Palisade Steelworks",
@@ -4246,16 +4370,20 @@
      {
       "name": "Chatterbox",
       "talent": "Incessant Chatter",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита; дуло: шанс крита; магазин: размер магазина; подствольник: шанс крита / крит. урон",
       "note": "экзотический SMG",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Chatterbox: +1% скорострельности за попадание (до 60%) до перезарядки — pcgamer.com / gamesradar.com"
+      "talent_note": "Экзотический талант Chatterbox: +1% скорострельности за попадание (до 60%) до перезарядки — pcgamer.com / gamesradar.com",
+      "mods_rec": true
      },
      {
-      "name": "не указано в источниках",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках",
-      "note": ""
+      "name": "ACS-12 (вторичка-дробовик для ближнего боя)",
+      "talent": "Close & Personal",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
+      "note": "",
+      "name_rec": true,
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -4295,13 +4423,13 @@
        "core": "Armor (blue)",
        "attrs": "Crit Hit Chance or Crit Hit Damage",
        "mod": "Crit Hit Chance / Crit Hit Damage",
-       "talent": "not stated in sources"
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
        "item": "Memento",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (weapon damage) — fixed on Memento",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Kill Confirmed",
        "talent_note": "Memento exotic talent Kill Confirmed"
       },
@@ -4333,14 +4461,14 @@
       {
        "name": "Chatterbox",
        "talent": "Incessant Chatter",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Chance / Crit Hit Damage",
        "note": "exotic SMG",
        "talent_note": "Chatterbox exotic talent Incessant Chatter (+1% RPM per hit up to 60% until reload)"
       },
       {
-       "name": "not stated in sources",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources",
+       "name": "ACS-12 (close-range shotgun secondary)",
+       "talent": "Close & Personal",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
        "note": ""
       }
      ]
@@ -4383,50 +4511,62 @@
      "w": 2
     }
    ],
-   "cores": "не указано в источниках",
+   "cores": "красные на урон (рекомендация: крит / крит. урон)",
    "notes": "Ratel (Echoes of Central Park, талант Voracious: усиленный урон растёт с потерянной бронёй/здоровьем цели, до 4 стаков за каждые 100 попаданий) лучше всего садится на Striker; Tipping Scales — альтернатива. Полной раскладки по слотам источники не дают.",
    "src": "keengamer.com (3 Nov 2026); boostroom.com (3 Nov 2026); divgaming.com видео JEJE-TV (Nov 2026)",
    "detail": {
     "slots": {
      "mask": {
       "item": "Striker's Battlegear",
-      "core": "не указано в источниках",
+      "core": "красное (урон оружия)",
       "attrs": "Шанс/урон крит. попадания (общая рекомендация)",
-      "mod": "не указано в источниках",
-      "talent": "не указано в источниках"
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "нет — у маски сета нет таланта",
+      "core_rec": true,
+      "mod_rec": true,
+      "talent_basis": "set"
      },
      "backpack": {
-      "item": "не указано в источниках",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
-      "talent": "Vigilance",
-      "talent_basis": "recommended",
-      "talent_note": "Рюкзак в источниках не указан; Vigilance — частый DPS-талант рюкзака для крит-сборок. Рекомендация"
+      "item": "Striker's Battlegear",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "Risk Management",
+      "talent_basis": "set",
+      "talent_note": "Рюкзак в источниках не указан; Vigilance — частый DPS-талант рюкзака для крит-сборок. Рекомендация",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
-      "item": "не указано в источниках",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
-      "talent": "Obliterate",
-      "talent_basis": "recommended",
-      "talent_note": "Источники нагрудник не называют; при 4pc Striker на маске/перчатках/кобуре/наколенниках стандартный выбор — нагрудник с Obliterate. Рекомендация, не из источника"
+      "item": "Everyday Carrier (Belstone Armory)",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "именной талант нагрудника — ремонт брони каждую секунду",
+      "talent_basis": "source",
+      "talent_note": "Источники нагрудник не называют; при 4pc Striker на маске/перчатках/кобуре/наколенниках стандартный выбор — нагрудник с Obliterate. Рекомендация, не из источника",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "Шанс/урон крит. попадания"
+      "core": "красное (урон оружия)",
+      "attrs": "Шанс/урон крит. попадания",
+      "core_rec": true
      },
      "holster": {
       "item": "Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "Шанс/урон крит. попадания"
+      "core": "красное (урон оружия)",
+      "attrs": "Шанс/урон крит. попадания",
+      "core_rec": true
      },
      "kneepads": {
       "item": "Striker's Battlegear",
-      "core": "не указано в источниках",
-      "attrs": "Шанс/урон крит. попадания"
+      "core": "красное (урон оружия)",
+      "attrs": "Шанс/урон крит. попадания",
+      "core_rec": true
      }
     },
     "weapons": [
@@ -4439,12 +4579,15 @@
       "talent_note": "Экзотический талант Ratel: до 4 стаков (1 за 100 попаданий), +20% макс."
      },
      {
-      "name": "не указано в источниках",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "name": "ACS-12 (вторичка; смена оружия сбрасывает стаки Ratel)",
+      "talent": "Close & Personal",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
+      "name_rec": true,
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
-    "spec": "не указано в источниках",
+    "spec": "Gunner (Стрелок)",
     "skills": "Decoy или Turret (отвлечь агро)",
     "play": "Не переключайтесь с Ratel: стаки Voracious (до +80% макс. усиленного урона и +60% скорости перезарядки) копятся за 100 попаданий каждый и сбрасываются при смене оружия. Добивайте подранков — бонус растёт с потерянной целью бронёй и здоровьем. Decoy/Turret держат врагов, пока вы стреляете.",
     "alt": "Новая экзотическая AR сезона Spearfall — August (талант Convergent) — готовых билдов в источниках пока нет.",
@@ -4452,7 +4595,8 @@
      "keengamer.com/articles/guides/how-to-get-the-ratel-exotic-in-the-division-2-talent-mods-and-farming (3 Nov 2026)",
      "boostroom.com/blog/the-division-2-the-ratel-exotic-weapon-guide-how-to-get-it-and-best-builds (3 Nov 2026)",
      "divgaming.com: видео JEJE-TV «must try The Ratel 90 mag Tipping Scales AR build melts Legendary» (Nov 2026)"
-    ]
+    ],
+    "spec_rec": true
    },
    "loadout": {
     "mask": "set:Striker's Battlegear",
@@ -4467,50 +4611,50 @@
     "name": "Ratel (new exotic AR) + Striker",
     "role": "Damage",
     "for": "Escalation up to Tier 4, Retaliation, Containment (Echoes of Central Park), Legendary",
-    "cores": "not stated in sources",
+    "cores": "red for damage (recommendation: crit chance / crit damage)",
     "notes": "Ratel (Echoes of Central Park, Voracious talent: Amplified Damage grows with the target's lost armor/health, up to 4 stacks, one per 100 hits) fits Striker best; Tipping Scales is an alternative. Sources give no full slot layout.",
     "detail": {
-     "spec": "not stated in sources",
+     "spec": "Gunner",
      "skills": "Decoy or Turret (to draw aggro)",
      "play": "Don't swap off the Ratel: Voracious stacks (up to +80% max Amplified Damage and +60% reload speed) build every 100 hits and reset on weapon swap. Finish off wounded targets — the bonus grows with the target's lost armor and health. Decoy/Turret hold enemies while you shoot.",
      "alt": "The new exotic AR of the Spearfall season is August (Convergent talent) — no ready builds in sources yet.",
      "slots": {
       "mask": {
        "item": "Striker's Battlegear",
-       "core": "not stated in sources",
+       "core": "red (weapon damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (general recommendation)",
-       "mod": "not stated in sources",
-       "talent": "not stated in sources"
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
-       "item": "not stated in sources",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
-       "talent": "Vigilance",
+       "item": "Striker's Battlegear",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "Risk Management",
        "talent_note": "Not named by sources; Vigilance is a common DPS backpack talent (recommendation)"
       },
       "chest": {
-       "item": "not stated in sources",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
-       "talent": "Obliterate",
+       "item": "Everyday Carrier (Belstone Armory)",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "named chest talent — repairs armor every second",
        "talent_note": "Not named by sources; Obliterate chest is the standard choice for a 4pc Striker crit build (recommendation)"
       },
       "gloves": {
        "item": "Striker's Battlegear",
-       "core": "not stated in sources",
+       "core": "red (weapon damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage"
       },
       "holster": {
        "item": "Striker's Battlegear",
-       "core": "not stated in sources",
+       "core": "red (weapon damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage"
       },
       "kneepads": {
        "item": "Striker's Battlegear",
-       "core": "not stated in sources",
+       "core": "red (weapon damage)",
        "attrs": "Crit Hit Chance / Crit Hit Damage"
       }
      },
@@ -4523,9 +4667,9 @@
        "talent_note": "Ratel exotic talent Voracious"
       },
       {
-       "name": "not stated in sources",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "name": "ACS-12 (secondary; swapping resets Ratel stacks)",
+       "talent": "Close & Personal",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage"
       }
      ]
     },
@@ -4582,32 +4726,36 @@
      "mask": {
       "item": "Umbra Initiative",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках (в описании — регенерация брони)",
-      "mod": "не указано в источниках",
-      "talent": "не указано в источниках"
+      "attrs": "регенерация брони",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "нет — у маски сета нет таланта",
+      "mod_rec": true,
+      "talent_basis": "set"
      },
      "backpack": {
       "item": "Harrier Pride",
       "core": "Урон оружия",
       "attrs": "Броня, Уровень навыков",
-      "mod": "не указано в источниках",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Rebalance",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "mod_rec": true
      },
      "chest": {
       "item": "Umbra Initiative",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "attrs": "регенерация брони",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "From the Shadows",
       "talent_basis": "set",
-      "talent_note": "Нагрудник Umbra Initiative: макс."
+      "talent_note": "Нагрудник Umbra Initiative: макс.",
+      "mod_rec": true
      },
      "gloves": {
       "item": "Umbra Initiative",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках"
+      "attrs": "регенерация брони"
      },
      "holster": {
       "item": "Salvo",
@@ -4617,29 +4765,33 @@
      "kneepads": {
       "item": "Umbra Initiative",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках"
+      "attrs": "регенерация брони"
      }
     },
     "weapons": [
      {
       "name": "Chameleon",
       "talent": "Adaptive Instincts",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон (экзотические бонусы Chameleon фиксированы)",
       "note": "экзотическая AR",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "First Bloom",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "talent": "фиксированный талант именного оружия First Bloom (не меняется)",
+      "mods": "прицел/дуло: шанс крита или крит. урон; магазин: размер магазина",
+      "talent_basis": "recommended",
+      "mods_rec": true
      },
      {
       "name": "Quickstep",
       "talent": "Sport Mode",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита; дуло: крит. урон; магазин: размер магазина",
       "talent_basis": "set",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -4675,30 +4827,30 @@
       "mask": {
        "item": "Umbra Initiative",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources (description mentions armor regen)",
-       "mod": "not stated in sources",
-       "talent": "not stated in sources"
+       "attrs": "Armor Regeneration",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
        "item": "Harrier Pride",
        "core": "Weapon Damage",
        "attrs": "Armor, Skill Tier",
-       "mod": "not stated in sources",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Rebalance",
        "talent_note": "Harrier Pride exotic talent Rebalance"
       },
       "chest": {
        "item": "Umbra Initiative",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "attrs": "Armor Regeneration",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "From the Shadows",
        "talent_note": "Umbra Initiative chest talent From the Shadows"
       },
       "gloves": {
        "item": "Umbra Initiative",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources"
+       "attrs": "Armor Regeneration"
       },
       "holster": {
        "item": "Salvo",
@@ -4708,26 +4860,26 @@
       "kneepads": {
        "item": "Umbra Initiative",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources"
+       "attrs": "Armor Regeneration"
       }
      },
      "weapons": [
       {
        "name": "Chameleon",
        "talent": "Adaptive Instincts",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage (exotic bonuses of Chameleon are fixed)",
        "note": "exotic AR",
        "talent_note": "Chameleon exotic talent Adaptive Instincts"
       },
       {
        "name": "First Bloom",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "talent": "First Bloom's fixed named-weapon talent (not changeable)",
+       "mods": "optic/muzzle: Crit Hit Chance or Crit Hit Damage; magazine: Magazine Size"
       },
       {
        "name": "Quickstep",
        "talent": "Sport Mode",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: Magazine Size",
        "talent_note": "Quickstep named pistol, fixed talent Sport Mode"
       }
      ]
@@ -4794,7 +4946,8 @@
       "core": "Урон оружия",
       "attrs": "Шанс крит. попадания, Урон крит. попадания",
       "mod": "Урон крит. попадания",
-      "talent": "не указано в источниках"
+      "talent": "нет — у брендовой маски нет таланта",
+      "talent_basis": "recommended"
      },
      "backpack": {
       "item": "Palisade Steelworks",
@@ -4834,18 +4987,20 @@
      {
       "name": "Vector SBR 9mm",
       "talent": "Killer",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита; дуло: шанс крита; магазин: размер магазина; подствольник: шанс крита / крит. урон",
       "note": "атрибут: урон по броне",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "Sheriff",
       "talent": "Autentico",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
       "note": "атрибут: урон по целям вне укрытия; альтернатива — Black Market T821",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "Quickstep",
@@ -4891,7 +5046,7 @@
        "core": "Weapon Damage",
        "attrs": "Crit Hit Chance, Crit Hit Damage",
        "mod": "Crit Hit Damage",
-       "talent": "not stated in sources"
+       "talent": "none — brand masks have no talent"
       },
       "backpack": {
        "item": "Palisade Steelworks",
@@ -4929,14 +5084,14 @@
       {
        "name": "Vector SBR 9mm",
        "talent": "Killer",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Chance / Crit Hit Damage",
        "note": "attribute: Damage to Armor",
        "talent_note": "Vector SBR 9mm with Killer (source)"
       },
       {
        "name": "Sheriff",
        "talent": "Autentico",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
        "note": "attribute: Damage to Targets Out of Cover; alternative — Black Market T821",
        "talent_note": "Sheriff exotic talent Autentico"
       },
@@ -5004,32 +5159,41 @@
      "mask": {
       "item": "Striker's Battlegear",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
-      "talent": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "нет — у маски сета нет таланта",
+      "attrs_rec": true,
+      "mod_rec": true,
+      "talent_basis": "set"
      },
      "backpack": {
       "item": "Striker's Battlegear",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Risk Management",
       "talent_basis": "set",
-      "talent_note": ""
+      "talent_note": "",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Česká Výroba",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Obliterate",
       "talent_basis": "recommended",
-      "talent_note": "Рекомендация"
+      "talent_note": "Рекомендация",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Striker's Battlegear",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "attrs_rec": true
      },
      "holster": {
       "item": "Centurion's Scabbard",
@@ -5042,30 +5206,35 @@
      "kneepads": {
       "item": "Striker's Battlegear",
       "core": "Урон оружия",
-      "attrs": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
       "name": "Sheriff",
       "talent": "Autentico",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
       "note": "экзотический дробовик; приоритет — шанс крита, затем урон крита",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "ACS-12",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках",
-      "note": "автомат. дробовик для набивки стаков Striker"
+      "talent": "Close & Personal",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
+      "note": "автомат. дробовик для набивки стаков Striker",
+      "talent_basis": "recommended",
+      "mods_rec": true
      },
      {
       "name": "Quickstep",
       "talent": "Sport Mode",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита; дуло: крит. урон; магазин: размер магазина",
       "talent_basis": "set",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -5102,30 +5271,30 @@
       "mask": {
        "item": "Striker's Battlegear",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
-       "talent": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
        "item": "Striker's Battlegear",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Risk Management",
        "talent_note": "Striker backpack set talent Risk Management (0.65% -> 1% per stack)"
       },
       "chest": {
        "item": "Česká Výroba",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Obliterate",
        "talent_note": "Česká Výroba chest talent not stated; Obliterate is the standard choice (recommendation)"
       },
       "gloves": {
        "item": "Striker's Battlegear",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)"
       },
       "holster": {
        "item": "Centurion's Scabbard",
@@ -5137,27 +5306,27 @@
       "kneepads": {
        "item": "Striker's Battlegear",
        "core": "Weapon Damage",
-       "attrs": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)"
       }
      },
      "weapons": [
       {
        "name": "Sheriff",
        "talent": "Autentico",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
        "note": "exotic shotgun; priority — Crit Hit Chance, then Crit Hit Damage",
        "talent_note": "Sheriff exotic talent Autentico"
       },
       {
        "name": "ACS-12",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources",
+       "talent": "Close & Personal",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
        "note": "automatic shotgun for building Striker stacks"
       },
       {
        "name": "Quickstep",
        "talent": "Sport Mode",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: Magazine Size",
        "talent_note": "Quickstep named pistol, fixed talent Sport Mode"
       }
      ]
@@ -5231,19 +5400,22 @@
       "item": "Tinkerer",
       "core": "Урон оружия",
       "attrs": "Шанс крит. попадания, Урон крит. попадания",
-      "mod": "не указано в источниках",
+      "mod": "шанс крита",
       "talent": "Abridged",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "mod_rec": true
      },
      "backpack": {
       "item": "Matador",
       "core": "Броня",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "attrs": "шанс крита / крит. урон",
+      "mod": "шанс крита (или защита от опасных эффектов для танковки)",
       "talent": "Perfect Adrenaline Rush",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Zwiadowka Sp. z o.o.",
@@ -5274,24 +5446,27 @@
      {
       "name": "SPAS-12",
       "talent": "Brazen",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "M870 Express",
       "talent": "Pummel",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
       "note": "перезарядка после трёх убийств",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "Quickstep",
       "talent": "Sport Mode",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита; дуло: крит. урон; магазин: размер магазина",
       "talent_basis": "set",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      }
     ],
     "spec": "Firewall",
@@ -5328,15 +5503,15 @@
        "item": "Tinkerer",
        "core": "Weapon Damage",
        "attrs": "Crit Hit Chance, Crit Hit Damage",
-       "mod": "not stated in sources",
+       "mod": "Crit Hit Chance",
        "talent": "Abridged",
        "talent_note": "Tinkerer exotic mask talent Abridged"
       },
       "backpack": {
        "item": "Matador",
        "core": "Armor",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "attrs": "Crit Hit Chance / Crit Hit Damage",
+       "mod": "Crit Hit Chance (or Hazard Protection for tanking)",
        "talent": "Perfect Adrenaline Rush",
        "talent_note": "Matador named backpack with Perfect Adrenaline Rush (source)"
       },
@@ -5368,20 +5543,20 @@
       {
        "name": "SPAS-12",
        "talent": "Brazen",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
        "talent_note": "SPAS-12 with Brazen (source)"
       },
       {
        "name": "M870 Express",
        "talent": "Pummel",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage",
        "note": "reload after three kills",
        "talent_note": "M870 Express with Pummel (source)"
       },
       {
        "name": "Quickstep",
        "talent": "Sport Mode",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: Magazine Size",
        "talent_note": "Quickstep named pistol, fixed talent Sport Mode"
       }
      ]
@@ -5450,7 +5625,8 @@
       "core": "Урон оружия",
       "attrs": "Шанс крит. попадания, Урон крит. попадания",
       "mod": "Protection from Elites",
-      "talent": "не указано в источниках"
+      "talent": "нет — у брендовой маски нет таланта",
+      "talent_basis": "recommended"
      },
      "backpack": {
       "item": "Bulldog",
@@ -5489,22 +5665,27 @@
     "weapons": [
      {
       "name": "F2000",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "talent": "Strained",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон",
+      "talent_basis": "recommended",
+      "mods_rec": true
      },
      {
       "name": "AK-M",
       "talent": "Close & Personal",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон",
       "note": "атрибут: шанс крита",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "TDI Kard Custom",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках",
-      "note": "пистолет"
+      "talent": "Killer",
+      "mods": "прицел: шанс крита; дуло: крит. урон; магазин: размер магазина",
+      "note": "пистолет",
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -5542,7 +5723,7 @@
        "core": "Weapon Damage",
        "attrs": "Crit Hit Chance, Crit Hit Damage",
        "mod": "Protection from Elites",
-       "talent": "not stated in sources"
+       "talent": "none — brand masks have no talent"
       },
       "backpack": {
        "item": "Bulldog",
@@ -5579,20 +5760,20 @@
      "weapons": [
       {
        "name": "F2000",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "talent": "Strained",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage"
       },
       {
        "name": "AK-M",
        "talent": "Close & Personal",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "attribute: Crit Hit Chance",
        "talent_note": "AK-M with Close & Personal (source)"
       },
       {
        "name": "TDI Kard Custom",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources",
+       "talent": "Killer",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: Magazine Size",
        "note": "pistol"
       }
      ]
@@ -5650,11 +5831,12 @@
      "mask": {
       "item": "Tinkerer",
       "core": "фиксированные статы экзотики",
-      "attrs": "не указано в источниках",
+      "attrs": "шанс крита / крит. урон",
       "mod": "шанс крита / крит. урон",
       "talent": "Abridged",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "attrs_rec": true
      },
      "backpack": {
       "item": "Tipping Scales",
@@ -5694,18 +5876,20 @@
      {
       "name": "GR9",
       "talent": "Frenzy",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон",
       "note": "или MK46; атрибут Damage to Armor; магазин ~300 (330 допустимо)",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "GR9",
       "talent": "Fast Hands",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон",
       "note": "",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -5746,7 +5930,7 @@
       "mask": {
        "item": "Tinkerer",
        "core": "fixed exotic stats",
-       "attrs": "not stated in sources",
+       "attrs": "Crit Hit Chance / Crit Hit Damage",
        "mod": "Crit Hit Chance / Crit Hit Damage",
        "talent": "Abridged",
        "talent_note": "Tinkerer exotic mask talent Abridged"
@@ -5787,14 +5971,14 @@
       {
        "name": "GR9",
        "talent": "Frenzy",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "or MK46; Damage to Armor attribute; ~300 magazine (330 acceptable)",
        "talent_note": "GR9/MK46 with Frenzy (source)"
       },
       {
        "name": "GR9",
        "talent": "Fast Hands",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "",
        "talent_note": "Same-type secondary with Fast Hands"
       }
@@ -5845,68 +6029,84 @@
      "w": 1
     }
    ],
-   "cores": "не указано в источниках",
+   "cores": "красные на урон (рекомендация: крит / крит. урон)",
    "notes": "Экзотический LMG Pakhan расширяет магазин за убийства, что держит стаки Throttle Control. В Spearfall Pakhan изменён: +125% магазина за стак (было 75%), но максимум 3 стака (было 4).",
    "src": "vortexgaming.io (без даты); ubisoft.com Y8S4 Gear Updates PDF (изменения Pakhan и Tipping Scales)",
    "detail": {
     "slots": {
      "mask": {
       "item": "Tipping Scales",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
-      "talent": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "нет — у маски сета нет таланта",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true,
+      "talent_basis": "set"
      },
      "backpack": {
       "item": "Tipping Scales",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Snowball",
       "talent_basis": "set",
-      "talent_note": "Рюкзак Tipping Scales: крит. урон за стак 4% → 7% (Y8S4 PDF)"
+      "talent_note": "Рюкзак Tipping Scales: крит. урон за стак 4% → 7% (Y8S4 PDF)",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Tipping Scales",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Sustainability",
       "talent_basis": "set",
-      "talent_note": ""
+      "talent_note": "",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Contractor's Gloves",
-      "core": "не указано в источниках",
-      "attrs": "10% урона LMG, +8% урона по броне"
+      "core": "красное (урон оружия)",
+      "attrs": "10% урона LMG, +8% урона по броне",
+      "core_rec": true
      },
      "holster": {
       "item": "Salvo",
-      "core": "не указано в источниках",
-      "attrs": "+5% скорострельности (вместе с сетом ~10%)"
+      "core": "красное (урон оружия)",
+      "attrs": "+5% скорострельности (вместе с сетом ~10%)",
+      "core_rec": true
      },
      "kneepads": {
       "item": "Tipping Scales",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
       "name": "Pakhan",
       "talent": "Pakhan",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон (экзотические бонусы Pakhan фиксированы)",
       "note": "атрибуты: урон LMG, урон по целям вне укрытия, урон по броне",
       "talent_basis": "exotic",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "Lexington",
       "talent": "Killer",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон",
       "note": "атрибуты: урон АР, урон по целям вне укрытия",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -5932,7 +6132,7 @@
     "name": "Tipping Scales + Pakhan (Snowball, ~614% Crit Hit Damage)",
     "role": "Damage",
     "for": "Escalation, Requisition, open-world farming, lots of enemies",
-    "cores": "not stated in sources",
+    "cores": "red for damage (recommendation: crit chance / crit damage)",
     "notes": "The exotic Pakhan LMG extends its magazine on kills, which keeps Throttle Control stacks up. In Spearfall Pakhan changed: +125% magazine per stack (was 75%), but max 3 stacks (was 4).",
     "detail": {
      "spec": "Gunner",
@@ -5942,55 +6142,55 @@
      "slots": {
       "mask": {
        "item": "Tipping Scales",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
-       "talent": "not stated in sources"
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
        "item": "Tipping Scales",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Snowball",
        "talent_note": "Tipping Scales backpack set talent Snowball"
       },
       "chest": {
        "item": "Tipping Scales",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Sustainability",
        "talent_note": "Tipping Scales chest set talent Sustainability"
       },
       "gloves": {
        "item": "Contractor's Gloves",
-       "core": "not stated in sources",
+       "core": "red (weapon damage)",
        "attrs": "10% LMG Damage, +8% Damage to Armor"
       },
       "holster": {
        "item": "Salvo",
-       "core": "not stated in sources",
+       "core": "red (weapon damage)",
        "attrs": "+5% rate of fire (~10% with the set)"
       },
       "kneepads": {
        "item": "Tipping Scales",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)"
       }
      },
      "weapons": [
       {
        "name": "Pakhan",
        "talent": "Pakhan",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage (exotic bonuses of Pakhan are fixed)",
        "note": "attributes: LMG Damage, Damage to Targets Out of Cover, Damage to Armor",
        "talent_note": "Pakhan exotic talent Pakhan (kills enlarge next magazine)"
       },
       {
        "name": "Lexington",
        "talent": "Killer",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "attributes: AR Damage, Damage to Targets Out of Cover",
        "talent_note": "Lexington with Killer"
       }
@@ -6057,7 +6257,8 @@
       "core": "урон оружия (красный)",
       "attrs": "шанс крита или крит. урон",
       "mod": "шанс крита / крит. урон",
-      "talent": "не указано в источниках"
+      "talent": "нет — у маски сета нет таланта",
+      "talent_basis": "set"
      },
      "backpack": {
       "item": "Tipping Scales",
@@ -6079,11 +6280,12 @@
      },
      "gloves": {
       "item": "Overdogs",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
+      "core": "красное (урон оружия) — экзотические перчатки Overdogs",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
       "talent": "Weakest Link",
       "talent_basis": "exotic",
-      "talent_note": "Экзотические перчатки Overdogs: +30% урона оружия по врагам низшего ранга"
+      "talent_note": "Экзотические перчатки Overdogs: +30% урона оружия по врагам низшего ранга",
+      "attrs_rec": true
      },
      "holster": {
       "item": "Salvo",
@@ -6108,10 +6310,11 @@
      {
       "name": "GR9",
       "talent": "Frenzy",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон",
       "note": "или MK46, Damage to Armor",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -6151,7 +6354,7 @@
        "core": "Weapon Damage (red)",
        "attrs": "Crit Hit Chance or Crit Hit Damage",
        "mod": "Crit Hit Chance / Crit Hit Damage",
-       "talent": "not stated in sources"
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
        "item": "Tipping Scales",
@@ -6171,8 +6374,8 @@
       },
       "gloves": {
        "item": "Overdogs",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
+       "core": "red (weapon damage) — Overdogs exotic gloves",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "talent": "Weakest Link",
        "talent_note": "Overdogs exotic gloves talent Weakest Link (single boosting-site source)"
       },
@@ -6198,7 +6401,7 @@
       {
        "name": "GR9",
        "talent": "Frenzy",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "or MK46, Damage to Armor",
        "talent_note": "GR9/MK46 with Frenzy (or Fast Hands)"
       }
@@ -6258,34 +6461,39 @@
       "item": "Negotiator's Dilemma",
       "core": "урон оружия (красный)",
       "attrs": "шанс крита / крит. урон (до 60% шанса крита, затем крит. урон)",
-      "mod": "не указано в источниках",
-      "talent": "не указано в источниках"
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "нет — у маски сета нет таланта",
+      "mod_rec": true,
+      "talent_basis": "set"
      },
      "backpack": {
       "item": "Negotiator's Dilemma",
       "core": "урон оружия (красный)",
       "attrs": "шанс крита / крит. урон",
-      "mod": "не указано в источниках",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Critical Measures",
       "talent_basis": "set",
-      "talent_note": "Рюкзак Negotiator's Dilemma: урон по доп."
+      "talent_note": "Рюкзак Negotiator's Dilemma: урон по доп.",
+      "mod_rec": true
      },
      "chest": {
       "item": "Negotiator's Dilemma",
       "core": "урон оружия (красный)",
       "attrs": "шанс крита / крит. урон",
-      "mod": "не указано в источниках",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Target Rich Environment",
       "talent_basis": "set",
-      "talent_note": ""
+      "talent_note": "",
+      "mod_rec": true
      },
      "gloves": {
       "item": "Overdogs",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
+      "core": "красное (урон оружия) — экзотические перчатки Overdogs",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
       "talent": "Weakest Link",
       "talent_basis": "exotic",
-      "talent_note": "Экзотические перчатки Overdogs"
+      "talent_note": "Экзотические перчатки Overdogs",
+      "attrs_rec": true
      },
      "holster": {
       "item": "Negotiator's Dilemma",
@@ -6295,7 +6503,8 @@
      "kneepads": {
       "item": "Turmoil",
       "core": "урон оружия (красный)",
-      "attrs": "не указано в источниках"
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "attrs_rec": true
      }
     },
     "weapons": [
@@ -6308,9 +6517,12 @@
       "talent_note": ""
      },
      {
-      "name": "не указано в источниках",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "name": "ACS-12 (вторичка-дробовик)",
+      "talent": "Close & Personal",
+      "mods": "прицел: шанс крита / крит. урон; магазин: размер магазина (или скорость перезарядки); подствольник: крит. урон",
+      "name_rec": true,
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
     "spec": "Gunner",
@@ -6348,14 +6560,14 @@
        "item": "Negotiator's Dilemma",
        "core": "Weapon Damage (red)",
        "attrs": "Crit Hit Chance / Crit Hit Damage (up to 60% Crit Hit Chance, then Crit Hit Damage)",
-       "mod": "not stated in sources",
-       "talent": "not stated in sources"
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
        "item": "Negotiator's Dilemma",
        "core": "Weapon Damage (red)",
        "attrs": "Crit Hit Chance / Crit Hit Damage",
-       "mod": "not stated in sources",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Critical Measures",
        "talent_note": "Negotiator's Dilemma backpack set talent Critical Measures"
       },
@@ -6363,14 +6575,14 @@
        "item": "Negotiator's Dilemma",
        "core": "Weapon Damage (red)",
        "attrs": "Crit Hit Chance / Crit Hit Damage",
-       "mod": "not stated in sources",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Target Rich Environment",
        "talent_note": "Negotiator's Dilemma chest set talent Target Rich Environment"
       },
       "gloves": {
        "item": "Overdogs",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
+       "core": "red (weapon damage) — Overdogs exotic gloves",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
        "talent": "Weakest Link",
        "talent_note": "Overdogs exotic gloves talent Weakest Link (single source)"
       },
@@ -6382,7 +6594,7 @@
       "kneepads": {
        "item": "Turmoil",
        "core": "Weapon Damage (red)",
-       "attrs": "not stated in sources"
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)"
       }
      },
      "weapons": [
@@ -6394,9 +6606,9 @@
        "talent_note": "Pestilence exotic talent Plague of the Outcasts"
       },
       {
-       "name": "not stated in sources",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "name": "ACS-12 (shotgun secondary)",
+       "talent": "Close & Personal",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; magazine: Magazine Size (or Reload Speed); underbarrel: Crit Hit Damage"
       }
      ]
     },
@@ -6443,60 +6655,81 @@
      "w": 1
     }
    ],
-   "cores": "не указано в источниках",
+   "cores": "красные на урон (рекомендация: крит / крит. урон)",
    "notes": "В Spearfall сет усилен: 4% урона оружия за стак (было 3%), рюкзак — до 7%.",
    "src": "xboosty.com (~27.11.2026, Spearfall); ubisoft.com Y8S4 Gear Updates PDF",
    "detail": {
     "slots": {
      "mask": {
       "item": "Concentrated Company",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
-      "talent": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
+      "talent": "нет — у маски сета нет таланта",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true,
+      "talent_basis": "set"
      },
      "backpack": {
-      "item": "не указано в источниках",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "item": "Concentrated Company (рюкзак сета с One for All)",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "One for All",
       "talent_basis": "recommended",
-      "talent_note": "Рюкзак в источнике не указан; рюкзак Concentrated Company с One for All — естественный выбор. Рекомендация"
+      "talent_note": "Рюкзак в источнике не указан; рюкзак Concentrated Company с One for All — естественный выбор. Рекомендация",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "chest": {
       "item": "Equalizer",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "mod": "крит. урон (или шанс крита, пока не набрано ~55–60%)",
       "talent": "Perfect Obliterate",
       "talent_basis": "set",
-      "talent_note": ""
+      "talent_note": "",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
-      "item": "не указано в источниках",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "item": "Concentrated Company",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "item_rec": true,
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
-      "item": "не указано в источниках",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "item": "Česká Výroba (свободный брендовый слот)",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "item_rec": true,
+      "core_rec": true,
+      "attrs_rec": true
      },
      "kneepads": {
-      "item": "не указано в источниках",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "item": "Concentrated Company",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон (шанс крита до ~55–60%, затем крит. урон)",
+      "item_rec": true,
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
-      "name": "не указано в источниках (любой LMG с Frenzy)",
+      "name": "GR9 (LMG с Frenzy)",
       "talent": "Frenzy",
-      "mods": "не указано в источниках",
+      "mods": "прицел: шанс крита / крит. урон; дуло: шанс крита; магазин: размер магазина; подствольник: крит. урон",
       "note": "альтернатива Sheriff в основном слоте",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "name_rec": true,
+      "mods_rec": true
      },
      {
       "name": "Sheriff",
@@ -6507,14 +6740,16 @@
       "talent_note": ""
      }
     ],
-    "spec": "не указано в источниках",
-    "skills": "не указано в источниках",
+    "spec": "Gunner (Стрелок)",
+    "skills": "Reviver Hive + Defender Drone (или Banshee Pulse)",
     "play": "Помечайте врагов стрельбой (до 4 меток) — каждое убийство помеченной цели даёт стак урона и крит. урона за каждого участника, максимум 35 стаков. Набирайте 60% шанса крита, ставьте две аугментации Paradox. Equalizer безопаснее в матчмейкинге, чем Perfect Glass Cannon.",
     "alt": "Pestilence тоже работает с CoCo — DoT перекидывается на соседей при смерти цели. есть видео «PESTILENCE CONCENTRATED COMPANY BUILD» (ImNexusss), раскладка не показана. Полной раскладки слотов в источниках нет.",
     "src": [
      "xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-... (~27.11.2026, Y8S4)",
      "ubisoft.com — Y8S4 Gear Updates PDF (Concentrated Company, Sheriff)"
-    ]
+    ],
+    "spec_rec": true,
+    "skills_rec": true
    },
    "loadout": {
     "mask": "set:Concentrated Company",
@@ -6530,58 +6765,58 @@
     "name": "Concentrated Company + LMG with Frenzy (group farming)",
     "role": "Damage",
     "for": "group farming, Spearfall squads",
-    "cores": "not stated in sources",
+    "cores": "red for damage (recommendation: crit chance / crit damage)",
     "notes": "In Spearfall the set is buffed: 4% Weapon Damage per stack (was 3%), backpack — up to 7%.",
     "detail": {
-     "spec": "not stated in sources",
-     "skills": "not stated in sources",
+     "spec": "Gunner",
+     "skills": "Reviver Hive + Defender Drone (or Banshee Pulse)",
      "play": "Mark enemies by shooting (up to 4 marks) — each kill of a marked target gives a damage and Crit Hit Damage stack per group member, max 35 stacks. Get 60% Crit Hit Chance, run two Paradox augments. Equalizer is safer in matchmaking than Perfect Glass Cannon.",
      "alt": "Pestilence also works with CoCo — the DoT jumps to neighbors when the target dies. Sources have no full slot layout.",
      "slots": {
       "mask": {
        "item": "Concentrated Company",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
-       "talent": "not stated in sources"
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
+       "talent": "none — gear-set masks have no talent"
       },
       "backpack": {
-       "item": "not stated in sources",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "item": "Concentrated Company (set backpack with One for All)",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "One for All",
        "talent_note": "Not stated; Concentrated Company backpack One for All is the natural choice (recommendation)"
       },
       "chest": {
        "item": "Equalizer",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)",
+       "mod": "Crit Hit Damage (or Crit Hit Chance until ~55–60%)",
        "talent": "Perfect Obliterate",
        "talent_note": "Equalizer named chest, fixed talent Perfect Obliterate"
       },
       "gloves": {
-       "item": "not stated in sources",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "item": "Concentrated Company",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)"
       },
       "holster": {
-       "item": "not stated in sources",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "item": "Česká Výroba (free brand slot)",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)"
       },
       "kneepads": {
-       "item": "not stated in sources",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "item": "Concentrated Company",
+       "core": "red (weapon damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage (CHC up to ~55–60%, then CHD)"
       }
      },
      "weapons": [
       {
-       "name": "not stated in sources (any LMG with Frenzy)",
+       "name": "GR9 (LMG with Frenzy)",
        "talent": "Frenzy",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance / Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Magazine Size; underbarrel: Crit Hit Damage",
        "note": "alternative to Sheriff in the primary slot",
        "talent_note": "Any LMG with Frenzy"
       },
@@ -6646,12 +6881,13 @@
     "slots": {
      "mask": {
       "item": "Coyote's Mask",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита и крит. урон (фиксированные атрибуты Coyote's Mask)",
       "mod": "шанс крита / крит. урон",
       "talent": "Pack Instincts",
       "talent_basis": "exotic",
-      "talent_note": "Экзотическая маска Coyote's Mask: крит."
+      "talent_note": "Экзотическая маска Coyote's Mask: крит.",
+      "core_rec": true
      },
      "backpack": {
       "item": "Heartbreaker",
@@ -6691,16 +6927,19 @@
      {
       "name": "RPK-74",
       "talent": "Flatline",
-      "mods": "не указано в источниках",
+      "mods": "прицел — крит. урон; дуло — шанс крита; магазин — увеличенный (размер магазина); подствольник — шанс крита",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
-      "name": "не указано в источниках (штурмовая винтовка)",
+      "name": "Police M4 (штурмовая винтовка с Flatline)",
       "talent": "Flatline",
-      "mods": "не указано в источниках",
+      "mods": "прицел — крит. урон; дуло — шанс крита; магазин — крит. урон или размер магазина; подствольник — шанс крита",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "name_rec": true,
+      "mods_rec": true
      }
     ],
     "spec": "Technician (Linked Laser Pointer накладывает pulse)",
@@ -6737,8 +6976,8 @@
      "slots": {
       "mask": {
        "item": "Coyote's Mask",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance and Crit Hit Damage (Coyote's Mask fixed attributes)",
        "mod": "Crit Hit Chance / Crit Hit Damage",
        "talent": "Pack Instincts",
        "talent_note": "Coyote's Mask exotic talent Pack Instincts"
@@ -6779,13 +7018,13 @@
       {
        "name": "RPK-74",
        "talent": "Flatline",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Damage; muzzle: Crit Hit Chance; magazine: extended (magazine size); underbarrel: Crit Hit Chance",
        "talent_note": "RPK-74 with Flatline"
       },
       {
-       "name": "not stated in sources (assault rifle)",
+       "name": "Police M4 (assault rifle with Flatline)",
        "talent": "Flatline",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Crit Hit Damage or magazine size; underbarrel: Crit Hit Chance",
        "talent_note": "Assault rifle with Flatline"
       }
      ]
@@ -6840,54 +7079,70 @@
     "slots": {
      "mask": {
       "item": "Core Strength",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
-      "talent": "—"
+      "core": "синее (броня)",
+      "attrs": "шанс крита / крит. урон",
+      "mod": "крит. урон или шанс крита",
+      "talent": "—",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "backpack": {
       "item": "Memento",
       "core": "нет (у Memento нет ядра)",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "attrs": "второстепенных атрибутов нет (только три ядра)",
+      "mod": "крит. урон или шанс крита",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
-      "talent_note": "Фиксированный экзотический талант рюкзака Memento."
+      "talent_note": "Фиксированный экзотический талант рюкзака Memento.",
+      "mod_rec": true
      },
      "chest": {
       "item": "Core Strength",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "синее (броня)",
+      "attrs": "шанс крита / крит. урон",
+      "mod": "крит. урон или шанс крита",
       "talent": "Inner Core",
       "talent_basis": "set",
-      "talent_note": "Талант нагрудника сета Core Strength: повышает долю бонусов от других ядер."
+      "talent_note": "Талант нагрудника сета Core Strength: повышает долю бонусов от других ядер.",
+      "core_rec": true,
+      "attrs_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Core Strength",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "шанс крита / крит. урон",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Salvo",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "шанс крита / крит. урон",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Core Strength",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "синее (броня)",
+      "attrs": "шанс крита / крит. урон",
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
      {
-      "name": "не указано в источниках",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках",
-      "note": "в топе просмотров есть варианты с Fafnir и Chameleon"
+      "name": "Chatterbox (экзотический пистолет-пулемёт, совместим со щитом)",
+      "talent": "Chatterbox",
+      "mods": "прицел — крит. урон; дуло — шанс крита; магазин — увеличенный; подствольник — шанс крита",
+      "note": "в топе просмотров есть варианты с Fafnir и Chameleon",
+      "name_rec": true,
+      "talent_basis": "exotic",
+      "mods_rec": true
      }
     ],
-    "spec": "не указано в источниках",
+    "spec": "Firewall (Striker Shield — вариант Firewall)",
     "skills": "Striker Shield (вариант Firewall) + Reviver Hive",
     "play": "Бронированный гибрид, почти не перезаряжается. Аугмент Paradox на каждой части Prototype Gear. Стоять под щитом и держать огонь, Hive как страховка.",
     "alt": "Распределение слотов Core Strength по частям в источнике не расписано — указаны только Memento и Salvo как отдельные части. В видео YouTube упоминается «Anomaly Core Strength» (вероятно, выбор Mirrored Boost Anomaly), содержимое видео проверить не удалось. Fafnir Core Strength (SHD Workshop) и Chameleon Core Strength (FragSavage) — популярные варианты",
@@ -6895,7 +7150,8 @@
      "xboosty.com (26.11.2026, Spearfall live)",
      "youtube.com/watch?v=UA2fDE9vo78 (ноя 2026, только заголовок)",
      "divgaming.com/division-2/meta-report (17–24.11.2026)"
-    ]
+    ],
+    "spec_rec": true
    },
    "loadout": {
     "mask": "set:Core Strength",
@@ -6912,55 +7168,55 @@
     "cores": "5 blue (Armor) + 2 red, ~2.6M armor",
     "notes": "Core Strength is buffed in Spearfall: share of bonuses from the other two cores 40% → 50% (80% with the chest).",
     "detail": {
-     "spec": "not stated in sources",
+     "spec": "Firewall (Striker Shield is the Firewall variant)",
      "skills": "Striker Shield (Firewall variant) + Reviver Hive",
      "play": "An armored hybrid that barely needs to reload. Paradox augment on every Prototype Gear piece. Stay behind the shield and keep firing, Hive as a safety net.",
      "alt": "The source doesn't break down Core Strength by slot — only Memento and Salvo are listed as separate pieces. A YouTube video mentions \"Anomaly Core Strength\" (likely the Mirrored Boost Anomaly pick); the video's content couldn't be checked. Fafnir Core Strength (SHD Workshop) and Chameleon Core Strength (FragSavage) are popular variants",
      "slots": {
       "mask": {
        "item": "Core Strength",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "blue (Armor)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage",
+       "mod": "Crit Hit Damage or Crit Hit Chance",
        "talent": "—"
       },
       "backpack": {
        "item": "Memento",
        "core": "none (Memento has no core)",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "attrs": "no minor attributes (three cores only)",
+       "mod": "Crit Hit Damage or Crit Hit Chance",
        "talent": "Kill Confirmed",
        "talent_note": "Memento's fixed exotic backpack talent."
       },
       "chest": {
        "item": "Core Strength",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "blue (Armor)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage",
+       "mod": "Crit Hit Damage or Crit Hit Chance",
        "talent": "Inner Core",
        "talent_note": "Core Strength set chest talent: raises the share of the other cores' bonuses."
       },
       "gloves": {
        "item": "Core Strength",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage"
       },
       "holster": {
        "item": "Salvo",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage"
       },
       "kneepads": {
        "item": "Core Strength",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "blue (Armor)",
+       "attrs": "Crit Hit Chance / Crit Hit Damage"
       }
      },
      "weapons": [
       {
-       "name": "not stated in sources",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources",
+       "name": "Chatterbox (exotic SMG, shield-compatible)",
+       "talent": "Chatterbox",
+       "mods": "optic: Crit Hit Damage; muzzle: Crit Hit Chance; magazine: extended; underbarrel: Crit Hit Chance",
        "note": "top-viewed variants use Fafnir and Chameleon"
       }
      ]
@@ -7020,10 +7276,11 @@
     "slots": {
      "mask": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
+      "core": "красное (урон оружия)",
       "attrs": "урон в голову",
       "mod": "Headshot Damage",
-      "talent": "—"
+      "talent": "—",
+      "core_rec": true
      },
      "backpack": {
       "item": "The Gift",
@@ -7045,18 +7302,24 @@
      },
      "gloves": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "урон в голову / крит. урон",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "урон в голову / крит. урон",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "kneepads": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "урон в голову / крит. урон",
+      "core_rec": true,
+      "attrs_rec": true
      }
     },
     "weapons": [
@@ -7071,18 +7334,20 @@
      {
       "name": "GR9",
       "talent": "Frenzy",
-      "mods": "не указано в источниках",
+      "mods": "прицел — крит. урон; дуло — шанс крита; магазин — увеличенный (размер магазина); подствольник — шанс крита",
       "note": "LMG для ближних врагов.",
       "talent_basis": "source",
-      "talent_note": "GR9 с Frenzy."
+      "talent_note": "GR9 с Frenzy.",
+      "mods_rec": true
      },
      {
       "name": "Quickstep",
       "talent": "Sport Mode",
-      "mods": "не указано в источниках",
+      "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (моды на шанс крита / крит. урон)",
       "note": "пистолет ради мобильности",
       "talent_basis": "set",
-      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode."
+      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode.",
+      "mods_rec": true
      }
     ],
     "spec": "Sharpshooter",
@@ -7119,7 +7384,7 @@
      "slots": {
       "mask": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
+       "core": "red (Weapon Damage)",
        "attrs": "Headshot Damage",
        "mod": "Headshot Damage",
        "talent": "—"
@@ -7142,18 +7407,18 @@
       },
       "gloves": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Headshot Damage / Crit Hit Damage"
       },
       "holster": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Headshot Damage / Crit Hit Damage"
       },
       "kneepads": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Headshot Damage / Crit Hit Damage"
       }
      },
      "weapons": [
@@ -7167,14 +7432,14 @@
       {
        "name": "GR9",
        "talent": "Frenzy",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Damage; muzzle: Crit Hit Chance; magazine: extended (magazine size); underbarrel: Crit Hit Chance",
        "note": "LMG for close enemies.",
        "talent_note": "GR9 with Frenzy."
       },
       {
        "name": "Quickstep",
        "talent": "Sport Mode",
-       "mods": "not stated in sources",
+       "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (Crit Hit Chance / Crit Hit Damage rolls)",
        "note": "pistol for mobility",
        "talent_note": "Named Quickstep: fixed talent Sport Mode."
       }
@@ -7253,12 +7518,14 @@
      },
      "chest": {
       "item": "Iron Will",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
-      "mod": "не указано в источниках",
+      "core": "красное (+15% урона оружия)",
+      "attrs": "+10% урона в голову, +8% управляемости оружия",
+      "mod": "урон в голову",
       "talent": "Resolved",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический нагрудник Iron Will: следующий выстрел в тело = хедшот, КД 2 с в PvE; нужен MMR/винтовка/пистолет (ubisoft.com, патч-ноты Red Horizon)."
+      "talent_note": "Экзотический нагрудник Iron Will: следующий выстрел в тело = хедшот, КД 2 с в PvE; нужен MMR/винтовка/пистолет (ubisoft.com, патч-ноты Red Horizon).",
+      "core_rec": true,
+      "mod_rec": true
      },
      "gloves": {
       "item": "Hotshot",
@@ -7280,7 +7547,7 @@
      {
       "name": "Prima Donna",
       "talent": "You Can Look... But You Can't Touch",
-      "mods": "не указано в источниках",
+      "mods": "экзотические моды: +25% и +20% урона в голову, 2× +7.5% управляемости",
       "note": "Атрибуты Health Damage, третий — Detox, если выпадет.",
       "talent_basis": "exotic",
       "talent_note": "Экзотический талант Prima Donna. В Spearfall: 5 стаков по 22%."
@@ -7288,21 +7555,23 @@
      {
       "name": "Quickstep",
       "talent": "Sport Mode",
-      "mods": "не указано в источниках",
+      "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (моды на шанс крита / крит. урон)",
       "note": "",
       "talent_basis": "set",
-      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode."
+      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode.",
+      "mods_rec": true
      }
     ],
     "spec": "Sharpshooter",
-    "skills": "",
+    "skills": "Decoy + Reviver Hive",
     "play": "Хедшоты целенаправленно ставить лишь иногда — Iron Will сам превращает выстрел в тело в хедшот. Играть с выгодной позиции на дальней дистанции; Hunters убиваются примерно за два выстрела. Против Phoebe гарантированные хедшоты снимают броню каждым попаданием.",
     "alt": "Рюкзак: Vigilance или Perfect Concussion. Без Prima Donna: White Death, Shroud или Nemesis с Iron Will — теряются неуязвимые стаки, но гарантированные хедшоты остаются. Старый вариант до Red Horizon (Chainkiller с Perfect Headhunter + SR-1 с Determined, Steam ноя 2025) устарел: Determined переделан в Red Horizon, цепочка перенесена на Iron Will.",
     "src": [
      "grindout.com (2026, без точной даты)",
      "itemlevel.net (28.09.2026, Red Horizon)",
      "lfcarry.com/guides/division-2-gear-sets (ноя 2026, тир-лист)"
-    ]
+    ],
+    "skills_rec": true
    },
    "loadout": {
     "mask": "set:Hotshot",
@@ -7322,7 +7591,7 @@
     "notes": "4 Hotshot (each with Headshot Damage), Iron Will and an Airaldi Holdings backpack. Most enemies die in one shot, named ones in two.",
     "detail": {
      "spec": "Sharpshooter",
-     "skills": "",
+     "skills": "Decoy + Reviver Hive",
      "play": "Aim for headshots only occasionally — Iron Will turns body shots into headshots on its own. Play from an advantageous long-range position; Hunters die in about two shots. Against Phoebe, guaranteed headshots strip armor with every hit.",
      "alt": "Backpack: Vigilance or Perfect Concussion. Without Prima Donna: White Death, Shroud or Nemesis with Iron Will — you lose the invulnerability stacks but keep guaranteed headshots. The old pre-Red Horizon variant (Chainkiller with Perfect Headhunter + SR-1 with Determined, Steam Nov 2025) is outdated: Determined was reworked in Red Horizon and the chain moved to Iron Will.",
      "slots": {
@@ -7343,9 +7612,9 @@
       },
       "chest": {
        "item": "Iron Will",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
-       "mod": "not stated in sources",
+       "core": "red (+15% Weapon Damage)",
+       "attrs": "+10% Headshot Damage, +8% Weapon Handling",
+       "mod": "Headshot Damage",
        "talent": "Resolved",
        "talent_note": "Iron Will exotic chest: next body shot counts as headshot, 2s cooldown in PvE; requires MMR/rifle/pistol (ubisoft.com Red Horizon patch notes)."
       },
@@ -7369,14 +7638,14 @@
       {
        "name": "Prima Donna",
        "talent": "You Can Look... But You Can't Touch",
-       "mods": "not stated in sources",
+       "mods": "exotic mods: +25% and +20% Headshot Damage, 2× +7.5% Weapon Handling",
        "note": "Attributes Health Damage, third — Detox if it rolls.",
        "talent_note": "Prima Donna exotic talent. Spearfall: 5 stacks of 22%."
       },
       {
        "name": "Quickstep",
        "talent": "Sport Mode",
-       "mods": "not stated in sources",
+       "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (Crit Hit Chance / Crit Hit Damage rolls)",
        "note": "",
        "talent_note": "Named Quickstep: fixed talent Sport Mode."
       }
@@ -7426,50 +7695,56 @@
      "w": 1.5
     }
    ],
-   "cores": "не указано в источниках",
+   "cores": "по типу билда (рекомендация)",
    "notes": "Полуавтоматическая винтовка с Boomerang под 4 Aces & Eights (нагрудник с No Limit) и 2 Palisade Steelworks; все моды — Protection from Elites (итог около 62%). Танкует элиток, а не выдаёт максимум урона.",
    "src": "allthings.how (14.09.2026)",
    "detail": {
     "slots": {
      "mask": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
+      "core": "красное (урон оружия)",
       "attrs": "Weapon Damage, Critical Hit Chance",
       "mod": "Protection from Elites",
-      "talent": "—"
+      "talent": "—",
+      "core_rec": true
      },
      "backpack": {
       "item": "Palisade Steelworks",
-      "core": "не указано в источниках",
+      "core": "красное (урон оружия)",
       "attrs": "критические атрибуты",
       "mod": "Protection from Elites",
       "talent": "Vigilance",
       "talent_basis": "source",
-      "talent_note": "Palisade Steelworks с Vigilance; Unstoppable Force, если без щита."
+      "talent_note": "Palisade Steelworks с Vigilance; Unstoppable Force, если без щита.",
+      "core_rec": true
      },
      "chest": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
+      "core": "красное (урон оружия)",
       "attrs": "критические атрибуты",
       "mod": "Protection from Elites",
       "talent": "No Limit",
       "talent_basis": "set",
-      "talent_note": "Талант нагрудника сета Aces & Eights: Dead Man's Hand 30%→50%."
+      "talent_note": "Талант нагрудника сета Aces & Eights: Dead Man's Hand 30%→50%.",
+      "core_rec": true
      },
      "gloves": {
       "item": "Palisade Steelworks",
-      "core": "не указано в источниках",
-      "attrs": "только криты (CHC/CHD)"
+      "core": "красное (урон оружия)",
+      "attrs": "только криты (CHC/CHD)",
+      "core_rec": true
      },
      "holster": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
-      "attrs": "только криты (CHC/CHD)"
+      "core": "красное (урон оружия)",
+      "attrs": "только криты (CHC/CHD)",
+      "core_rec": true
      },
      "kneepads": {
       "item": "Aces & Eights",
-      "core": "не указано в источниках",
-      "attrs": "только криты (CHC/CHD)"
+      "core": "красное (урон оружия)",
+      "attrs": "только криты (CHC/CHD)",
+      "core_rec": true
      }
     },
     "weapons": [
@@ -7503,7 +7778,7 @@
     "name": "Aces & Eights solo rifle: UIC15 MOD2 + Protection from Elites",
     "role": "Hybrid (damage + survivability against elites)",
     "for": "solo Retaliation, Legendary missions, open-world farming",
-    "cores": "not stated in sources",
+    "cores": "by build type (recommendation)",
     "notes": "A semi-auto rifle with Boomerang on 4 Aces & Eights (chest with No Limit) and 2 Palisade Steelworks; all mods are Protection from Elites (about 62% total). Tanks elites rather than maxing damage.",
     "detail": {
      "spec": "Gunner (default, Armor on Kill); Survivalist — for more Protection from Elites",
@@ -7513,14 +7788,14 @@
      "slots": {
       "mask": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
+       "core": "red (Weapon Damage)",
        "attrs": "Weapon Damage, Critical Hit Chance",
        "mod": "Protection from Elites",
        "talent": "—"
       },
       "backpack": {
        "item": "Palisade Steelworks",
-       "core": "not stated in sources",
+       "core": "red (Weapon Damage)",
        "attrs": "crit attributes",
        "mod": "Protection from Elites",
        "talent": "Vigilance",
@@ -7528,7 +7803,7 @@
       },
       "chest": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
+       "core": "red (Weapon Damage)",
        "attrs": "crit attributes",
        "mod": "Protection from Elites",
        "talent": "No Limit",
@@ -7536,17 +7811,17 @@
       },
       "gloves": {
        "item": "Palisade Steelworks",
-       "core": "not stated in sources",
+       "core": "red (Weapon Damage)",
        "attrs": "crits only (CHC/CHD)"
       },
       "holster": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
+       "core": "red (Weapon Damage)",
        "attrs": "crits only (CHC/CHD)"
       },
       "kneepads": {
        "item": "Aces & Eights",
-       "core": "not stated in sources",
+       "core": "red (Weapon Damage)",
        "attrs": "crits only (CHC/CHD)"
       }
      },
@@ -7631,8 +7906,8 @@
      },
      "backpack": {
       "item": "Memento",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
+      "core": "три ядра Memento: урон оружия + броня + уровень навыков",
+      "attrs": "второстепенных атрибутов нет (только три ядра)",
       "mod": "Headshot Damage",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
@@ -7667,37 +7942,41 @@
      {
       "name": "Model 700",
       "talent": "Determined",
-      "mods": "не указано в источниках",
+      "mods": "прицел — урон в голову; дуло — урон в голову; подствольник — урон в голову; магазин — скорость перезарядки",
       "note": "или SR-1; атрибут Damage to Targets Out of Cover",
       "talent_basis": "source",
-      "talent_note": "Model 700 (или SR-1) с Determined. В Red Horizon Determined работает как Perfect Determined."
+      "talent_note": "Model 700 (или SR-1) с Determined. В Red Horizon Determined работает как Perfect Determined.",
+      "mods_rec": true
      },
      {
       "name": "1886",
       "talent": "Determined",
-      "mods": "не указано в источниках",
+      "mods": "прицел и дуло — урон в голову; магазин — скорость перезарядки; подствольник — урон в голову",
       "note": "атрибут Damage to Targets Out of Cover",
       "talent_basis": "source",
-      "talent_note": "1886 с Determined."
+      "talent_note": "1886 с Determined.",
+      "mods_rec": true
      },
      {
       "name": "Regulus",
       "talent": "Regicide",
-      "mods": "не указано в источниках",
+      "mods": "прицел и дуло — урон в голову / крит. урон; магазин — скорость перезарядки",
       "note": "пистолет в 3-м слоте",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Regulus: хедшот-убийство — взрыв 5 м, 400% урона оружия + кровотечение."
+      "talent_note": "Экзотический талант Regulus: хедшот-убийство — взрыв 5 м, 400% урона оружия + кровотечение.",
+      "mods_rec": true
      }
     ],
     "spec": "Technician",
-    "skills": "",
+    "skills": "Decoy + Reviver Hive",
     "play": "Стрелять только в голову: каждое хедшот-убийство через Headhunter и Memento усиливает следующий выстрел. Пистолет Regulus — финальный ваншот, винтовки с Determined продлевают цепочку. Работать из-за баллистического щита.",
     "alt": "Наколенники: Turmoil против Fox's Prayer. Важно: в Red Horizon Determined стал работать как Perfect Determined, поэтому цепочки с Determined слабее, чем описывают эти страницы.",
     "src": [
      "grindout.com/division-2/guides/builds (2026)",
      "skycoach.gg Regulus build (без даты, ~окт 2025)",
      "raigulus.github.io (обн. 10.10.2026: изменение Determined)"
-    ]
+    ],
+    "skills_rec": true
    },
    "loadout": {
     "mask": "item:Punch Drunk",
@@ -7717,7 +7996,7 @@
     "notes": "A headshot build of named items with Memento and the exotic Regulus pistol, Technician specialization. The core matches between two boosting sites, but relies on Determined, which was reworked in Red Horizon.",
     "detail": {
      "spec": "Technician",
-     "skills": "",
+     "skills": "Decoy + Reviver Hive",
      "play": "Shoot only for the head: each headshot kill via Headhunter and Memento boosts the next shot. The Regulus pistol is the final one-shot, rifles with Determined extend the chain. Work from behind the ballistic shield.",
      "alt": "Kneepads: Turmoil vs Fox's Prayer. Note: in Red Horizon Determined became Perfect Determined-like, so Determined chains are weaker than these pages describe.",
      "slots": {
@@ -7730,8 +8009,8 @@
       },
       "backpack": {
        "item": "Memento",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
+       "core": "Memento's three cores: Weapon Damage + Armor + Skill Tier",
+       "attrs": "no minor attributes (three cores only)",
        "mod": "Headshot Damage",
        "talent": "Kill Confirmed",
        "talent_note": "Memento's fixed exotic backpack talent."
@@ -7764,21 +8043,21 @@
       {
        "name": "Model 700",
        "talent": "Determined",
-       "mods": "not stated in sources",
+       "mods": "optic: Headshot Damage; muzzle: Headshot Damage; underbarrel: Headshot Damage; magazine: reload speed",
        "note": "or SR-1; Damage to Targets Out of Cover attribute",
        "talent_note": "Model 700 (or SR-1) with Determined. Since Red Horizon Determined works like Perfect Determined."
       },
       {
        "name": "1886",
        "talent": "Determined",
-       "mods": "not stated in sources",
+       "mods": "optic and muzzle: Headshot Damage; magazine: reload speed; underbarrel: Headshot Damage",
        "note": "Damage to Targets Out of Cover attribute",
        "talent_note": "1886 with Determined."
       },
       {
        "name": "Regulus",
        "talent": "Regicide",
-       "mods": "not stated in sources",
+       "mods": "optic and muzzle: Headshot Damage / Crit Hit Damage; magazine: reload speed",
        "note": "pistol in the 3rd slot",
        "talent_note": "Regulus exotic talent: headshot kill causes 5m explosion, 400% weapon damage + bleed."
       }
@@ -7845,8 +8124,8 @@
      },
      "backpack": {
       "item": "Memento",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
+      "core": "три ядра Memento: урон оружия + броня + уровень навыков",
+      "attrs": "второстепенных атрибутов нет (только три ядра)",
       "mod": "Headshot Damage",
       "talent": "Kill Confirmed",
       "talent_basis": "exotic",
@@ -7881,17 +8160,19 @@
      {
       "name": "1886",
       "talent": "Determined",
-      "mods": "не указано в источниках",
+      "mods": "прицел и дуло — урон в голову; магазин — скорость перезарядки; подствольник — урон в голову",
       "note": "атрибут Damage to Targets Out of Cover",
       "talent_basis": "source",
-      "talent_note": "1886 с Determined."
+      "talent_note": "1886 с Determined.",
+      "mods_rec": true
      },
      {
       "name": "Nemesis",
       "talent": "Electromagnetic Accelerator",
-      "mods": "не указано в источниках",
+      "mods": "прицел — урон в голову; дуло — урон в голову; подствольник — урон в голову; магазин — скорость перезарядки",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Nemesis — заряжаемый выстрел."
+      "talent_note": "Экзотический талант Nemesis — заряжаемый выстрел.",
+      "mods_rec": true
      }
     ],
     "spec": "Sharpshooter",
@@ -7933,8 +8214,8 @@
       },
       "backpack": {
        "item": "Memento",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
+       "core": "Memento's three cores: Weapon Damage + Armor + Skill Tier",
+       "attrs": "no minor attributes (three cores only)",
        "mod": "Headshot Damage",
        "talent": "Kill Confirmed",
        "talent_note": "Memento's fixed exotic backpack talent."
@@ -7967,14 +8248,14 @@
       {
        "name": "1886",
        "talent": "Determined",
-       "mods": "not stated in sources",
+       "mods": "optic and muzzle: Headshot Damage; magazine: reload speed; underbarrel: Headshot Damage",
        "note": "Damage to Targets Out of Cover attribute",
        "talent_note": "1886 with Determined."
       },
       {
        "name": "Nemesis",
        "talent": "Electromagnetic Accelerator",
-       "mods": "not stated in sources",
+       "mods": "optic: Headshot Damage; muzzle: Headshot Damage; underbarrel: Headshot Damage; magazine: reload speed",
        "talent_note": "Nemesis exotic talent — charged shot."
       }
      ]
@@ -8088,13 +8369,14 @@
      {
       "name": "Quickstep",
       "talent": "Sport Mode",
-      "mods": "не указано в источниках",
+      "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (моды на шанс крита / крит. урон)",
       "talent_basis": "set",
-      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode."
+      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode.",
+      "mods_rec": true
      }
     ],
     "spec": "Technician (P-017 Missile Launcher)",
-    "skills": "",
+    "skills": "Scanner Pulse + Reviver Hive",
     "play": "Играть только в слаженной группе: помечайте цель (Forward Observer — 1 с прицеливания) и фокусьте её всей командой, т.к. бонусы Helping Hand выдаются за убийство помеченной цели. Сет каждые 60 с (30 с с рюкзаком Water Boy) выдаёт команде Armor Kit; держите Skill Tier высоким — бонус Skill Efficiency считается за каждый тир.",
     "alt": "есть вариант «endsommer» (27 Nov 2026): Field General 4pc + Loaded for Bear перчатки + Walker, Harris рюкзак + Pestilence; в комментариях YouTube также советуют Pestilence. Значения сета взяты из заметок PTS — в лайве могли поменяться.",
     "src": [
@@ -8103,7 +8385,8 @@
      "ubisoft.com Spearfall PTS patch notes (12 Nov 2026)",
      "keengamer.com Spearfall full update guide (26 Nov 2026)",
      "YouTube «This Is the Best Field General Build I've Found (So Far)» (только заголовок)"
-    ]
+    ],
+    "skills_rec": true
    },
    "loadout": {
     "mask": "item:Forward Observer",
@@ -8123,7 +8406,7 @@
     "notes": "New Spearfall season set: 4pc Helping Hand marks each ally's last target (+40% Amplified Damage), and assisting on a marked target gives allies Skill Efficiency, 200% armor as bonus armor and +30% Damage to Targets Out of Cover. Forward Observer adds another +10% Amplified Damage and repairs 10% armor for allies when a marked target is killed.",
     "detail": {
      "spec": "Technician (P-017 Missile Launcher)",
-     "skills": "",
+     "skills": "Scanner Pulse + Reviver Hive",
      "play": "Play only in a coordinated group: mark a target (Forward Observer — 1 s of aiming) and focus it as a team, since Helping Hand bonuses trigger on killing a marked target. Every 60 s (30 s with the Water Boy backpack) the set gives the team an Armor Kit; keep Skill Tier high — the Skill Efficiency bonus scales per tier.",
      "alt": "Set values are from PTS notes — they may have changed on live.",
      "slots": {
@@ -8184,7 +8467,7 @@
       {
        "name": "Quickstep",
        "talent": "Sport Mode",
-       "mods": "not stated in sources",
+       "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (Crit Hit Chance / Crit Hit Damage rolls)",
        "talent_note": "Named Quickstep: fixed talent Sport Mode."
       }
      ]
@@ -8276,11 +8559,13 @@
      },
      "gloves": {
       "item": "BTSU Datagloves (Exotic)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках",
+      "core": "жёлтое (уровень навыков)",
+      "attrs": "ремонт навыков, ускорение навыков",
       "talent": "Transference Overclock",
       "talent_basis": "exotic",
-      "talent_note": "Экзотические перчатки BTSU Datagloves."
+      "talent_note": "Экзотические перчатки BTSU Datagloves.",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Future Initiative Holster",
@@ -8297,15 +8582,18 @@
      {
       "name": "Scorpio",
       "talent": "Septic Shock",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дуло — крит. урон; магазин — скорость перезарядки; подствольник — стабильность",
       "note": "в Spearfall экзотический прицел: +15% Crit Chance (было +10%)",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант Scorpio: стаки яда/дезориентации/шока, +20% получаемого урона на макс. стаках."
+      "talent_note": "Экзотический талант Scorpio: стаки яда/дезориентации/шока, +20% получаемого урона на макс. стаках.",
+      "mods_rec": true
      },
      {
       "name": "Lefty",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "talent": "Perfect Sledgehammer (фиксированный талант именного дробовика)",
+      "mods": "прицел — шанс крита; магазин — скорость перезарядки; подствольник — стабильность",
+      "talent_basis": "source",
+      "mods_rec": true
      }
     ],
     "spec": "Survivalist",
@@ -8366,8 +8654,8 @@
       },
       "gloves": {
        "item": "BTSU Datagloves (Exotic)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources",
+       "core": "yellow (Skill Tier)",
+       "attrs": "Repair Skills, Skill Haste",
        "talent": "Transference Overclock",
        "talent_note": "Exotic BTSU Datagloves."
       },
@@ -8386,14 +8674,14 @@
       {
        "name": "Scorpio",
        "talent": "Septic Shock",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: reload speed; underbarrel: stability",
        "note": "in Spearfall the exotic optic: +15% Crit Chance (was +10%)",
        "talent_note": "Scorpio exotic talent: poison/disorient/shock stacks, +20% damage taken at max stacks."
       },
       {
        "name": "Lefty",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "talent": "Perfect Sledgehammer (fixed named shotgun talent)",
+       "mods": "optic: Crit Hit Chance; magazine: reload speed; underbarrel: stability"
       }
      ]
     },
@@ -8490,20 +8778,23 @@
     "weapons": [
      {
       "name": "любое предпочтительное оружие (×2)",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках",
-      "note": "после Spearfall выгоднее SMG/дробовик — двойная угроза за пулю"
+      "talent": "Optimist (основное), Killer — альтернатива",
+      "mods": "магазин — увеличенный; прицел/дуло — крит. урон / шанс крита; подствольник — стабильность",
+      "note": "после Spearfall выгоднее SMG/дробовик — двойная угроза за пулю",
+      "talent_basis": "recommended",
+      "mods_rec": true
      },
      {
       "name": "Liberty",
       "talent": "Liberty",
-      "mods": "не указано в источниках",
+      "mods": "прицел и дуло — шанс крита / крит. урон; магазин — скорость перезарядки",
       "note": "пистолет",
       "talent_basis": "exotic",
-      "talent_note": "Экзотический талант пистолета Liberty: +100% урона по вражеской электронике, подсветка слабых мест (pcgamer.com/mein-mmo — данные 2019 г., текущую формулировку проверить)."
+      "talent_note": "Экзотический талант пистолета Liberty: +100% урона по вражеской электронике, подсветка слабых мест (pcgamer.com/mein-mmo — данные 2019 г., текущую формулировку проверить).",
+      "mods_rec": true
      }
     ],
-    "spec": "",
+    "spec": "Firewall",
     "skills": "Artificer Hive + Deflector Shield; у Zaphii — Reviver Hive + Bulwark Ballistic Shield",
     "play": "Стойте впереди со щитом и забирайте агро: 4pc ремонтирует и вас, и щит на 35% полученного урона. Artificer Hive подлечивает щит; используйте SMG/дробовик, если нужно удерживать угрозу.",
     "alt": "",
@@ -8513,7 +8804,8 @@
      "shd.gg/builds/t8zb4fju7u (17 Nov 2026)",
      "xboosty.com (26 Nov 2026)",
      "Ubisoft Y8S4 Gear Updates PDF (ubi.li/Pqi0F, 12 Nov 2026)"
-    ]
+    ],
+    "spec_rec": true
    },
    "loadout": {
     "mask": "set:Foundry Bulwark",
@@ -8531,7 +8823,7 @@
     "cores": "6 blue (Armor)",
     "notes": "In Spearfall the set is significantly buffed: 2pc now gives +150% Increased Threat, 4pc Makeshift Repairs repairs 35% of damage taken over 5 s (was 25% over 10 s), chest — up to 50%, backpack — over 3 s. Threat from SMGs/shotguns/pistols is doubled, from ARs/rifles/MMRs halved.",
     "detail": {
-     "spec": "",
+     "spec": "Firewall",
      "skills": "Artificer Hive + Deflector Shield; Zaphii — Reviver Hive + Bulwark Ballistic Shield",
      "play": "Stand in front with the shield and take aggro: the 4pc repairs both you and the shield for 35% of damage taken. Artificer Hive heals the shield; use an SMG/shotgun if you need to hold threat.",
      "alt": "",
@@ -8578,14 +8870,14 @@
      "weapons": [
       {
        "name": "any preferred weapon (×2)",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources",
+       "talent": "Optimist (primary), Killer as alternative",
+       "mods": "magazine: extended; optic/muzzle: Crit Hit Damage / Crit Hit Chance; underbarrel: stability",
        "note": "after Spearfall an SMG/shotgun is better — double threat per bullet"
       },
       {
        "name": "Liberty",
        "talent": "Liberty",
-       "mods": "not stated in sources",
+       "mods": "optic and muzzle: Crit Hit Chance / Crit Hit Damage; magazine: reload speed",
        "note": "pistol",
        "talent_note": "Liberty pistol exotic talent: +100% damage to hostile electronics, highlights weak points (pcgamer.com/mein-mmo — 2019 data, verify current wording)."
       }
@@ -8648,20 +8940,22 @@
      "backpack": {
       "item": "Concentrated Company Backpack",
       "core": "красный",
-      "attrs": "не указано в источниках",
+      "attrs": "шанс крита / крит. урон",
       "mod": "Crit Damage 12%",
       "talent": "One for All",
       "talent_basis": "set",
-      "talent_note": "Талант рюкзака Concentrated Company: урон оружия за стак 3%→5% (ubisoft.com Mutiny, 01.12.2025; значения до Spearfall)."
+      "talent_note": "Талант рюкзака Concentrated Company: урон оружия за стак 3%→5% (ubisoft.com Mutiny, 01.12.2025; значения до Spearfall).",
+      "attrs_rec": true
      },
      "chest": {
       "item": "Concentrated Company Chest",
       "core": "красный",
-      "attrs": "не указано в источниках",
+      "attrs": "шанс крита / крит. урон",
       "mod": "Crit Chance 6%",
       "talent": "All for One",
       "talent_basis": "set",
-      "talent_note": "Талант нагрудника Concentrated Company: макс. меток 4→8."
+      "talent_note": "Талант нагрудника Concentrated Company: макс. меток 4→8.",
+      "attrs_rec": true
      },
      "gloves": {
       "item": "Overdogs (Exotic)",
@@ -8749,7 +9043,7 @@
       "backpack": {
        "item": "Concentrated Company Backpack",
        "core": "red",
-       "attrs": "not stated in sources",
+       "attrs": "Crit Hit Chance / Crit Hit Damage",
        "mod": "Crit Damage 12%",
        "talent": "One for All",
        "talent_note": "Concentrated Company backpack talent: weapon damage per stack 3%→5% (ubisoft.com Mutiny 1 Dec 2025; pre-Spearfall values)."
@@ -8757,7 +9051,7 @@
       "chest": {
        "item": "Concentrated Company Chest",
        "core": "red",
-       "attrs": "not stated in sources",
+       "attrs": "Crit Hit Chance / Crit Hit Damage",
        "mod": "Crit Chance 6%",
        "talent": "All for One",
        "talent_note": "Concentrated Company chest talent: max marks 4→8."
@@ -9116,24 +9410,27 @@
      {
       "name": "Bittersweet",
       "talent": "Transfusion",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дуло — крит. урон; магазин — скорость перезарядки; подствольник — стабильность",
       "note": "стрельба по союзникам лечит и даёт им броню",
       "talent_basis": "source",
-      "talent_note": ""
+      "talent_note": "",
+      "mods_rec": true
      },
      {
       "name": "Cooler",
       "talent": "Cooler",
-      "mods": "не указано в источниках",
+      "mods": "прицел — шанс крита; дуло — крит. урон; магазин — размер магазина; подствольник — стабильность",
       "talent_basis": "set",
-      "talent_note": "Именной M1A Cooler — фиксированный талант Cooler: водяная струя, стаки на союзниках, +50% Hazard Protection (ubisoft.com Y6S1 Summer Event)."
+      "talent_note": "Именной M1A Cooler — фиксированный талант Cooler: водяная струя, стаки на союзниках, +50% Hazard Protection (ubisoft.com Y6S1 Summer Event).",
+      "mods_rec": true
      },
      {
       "name": "Quickstep",
       "talent": "Sport Mode",
-      "mods": "не указано в источниках",
+      "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (моды на шанс крита / крит. урон)",
       "talent_basis": "set",
-      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode."
+      "talent_note": "Именной Quickstep: фиксированный талант Sport Mode.",
+      "mods_rec": true
      }
     ],
     "spec": "Technician",
@@ -9214,20 +9511,20 @@
       {
        "name": "Bittersweet",
        "talent": "Transfusion",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: reload speed; underbarrel: stability",
        "note": "shooting allies heals them and gives them armor",
        "talent_note": ""
       },
       {
        "name": "Cooler",
        "talent": "Cooler",
-       "mods": "not stated in sources",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: magazine size; underbarrel: stability",
        "talent_note": "Named M1A Cooler — fixed talent Cooler: water stream, stacks on allies, +50% Hazard Protection (ubisoft.com Y6S1 Summer Event)."
       },
       {
        "name": "Quickstep",
        "talent": "Sport Mode",
-       "mods": "not stated in sources",
+       "mods": "Rugged Mini Reflex / Extended Pistol Mag / Compact Small Laser / .45 Flash Hider (Crit Hit Chance / Crit Hit Damage rolls)",
        "talent_note": "Named Quickstep: fixed talent Sport Mode."
       }
      ]
@@ -9290,8 +9587,10 @@
     "slots": {
      "mask": {
       "item": "The Hollow Man (именная маска)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (урон оружия)",
+      "attrs": "крит. урон / шанс крита (+ именной атрибут Damage to Health)",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "backpack": {
       "item": "Striker's Battlegear",
@@ -9309,8 +9608,10 @@
      },
      "gloves": {
       "item": "Overdogs (экзотик)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (+15% урона оружия)",
+      "attrs": "шанс крита 6%, крит. урон 12%",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Striker's Battlegear",
@@ -9328,12 +9629,15 @@
       "name": "Ручной пулемёт с талантом Frenzy (GR9 или MK46)",
       "talent": "Frenzy",
       "talent_basis": "source",
-      "mods": "не указано в источниках"
+      "mods": "прицел — крит. урон; дуло — шанс крита; магазин — увеличенный (размер магазина); подствольник — шанс крита",
+      "mods_rec": true
      },
      {
       "name": "Быстрая штурмовая винтовка",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "talent": "Strained",
+      "mods": "прицел — крит. урон; дуло — шанс крита; магазин — крит. урон или размер магазина; подствольник — шанс крита",
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
     "spec": "Пулемётчик",
@@ -9362,8 +9666,8 @@
      "slots": {
       "mask": {
        "item": "The Hollow Man (named mask)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (Weapon Damage)",
+       "attrs": "Crit Hit Damage / Crit Hit Chance (+ named Damage to Health)"
       },
       "backpack": {
        "core": "red",
@@ -9375,8 +9679,8 @@
       },
       "gloves": {
        "item": "Overdogs (exotic)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (+15% Weapon Damage)",
+       "attrs": "Crit Hit Chance 6%, Crit Hit Damage 12%"
       },
       "holster": {
        "core": "red",
@@ -9390,12 +9694,12 @@
      "weapons": [
       {
        "name": "LMG with Frenzy (GR9 or MK46)",
-       "mods": "not stated in sources"
+       "mods": "optic: Crit Hit Damage; muzzle: Crit Hit Chance; magazine: extended (magazine size); underbarrel: Crit Hit Chance"
       },
       {
        "name": "Fast assault rifle",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "talent": "Strained",
+       "mods": "optic: Crit Hit Damage; muzzle: Crit Hit Chance; magazine: Crit Hit Damage or magazine size; underbarrel: Crit Hit Chance"
       }
      ],
      "spec": "Gunner",
@@ -9467,8 +9771,10 @@
      },
      "gloves": {
       "item": "Overdogs (экзотик)",
-      "core": "не указано в источниках",
-      "attrs": "не указано в источниках"
+      "core": "красное (+15% урона оружия)",
+      "attrs": "шанс крита 6%, крит. урон 12%",
+      "core_rec": true,
+      "attrs_rec": true
      },
      "holster": {
       "item": "Striker's Battlegear",
@@ -9486,12 +9792,15 @@
       "name": "Sheriff (экзотический дробовик)",
       "talent": "Autentico",
       "talent_basis": "exotic",
-      "mods": "не указано в источниках"
+      "mods": "Sheriff Muzzle (+15% шанса крита, экзотический мод Spearfall); прочие моды — шанс крита / крит. урон",
+      "mods_rec": true
      },
      {
       "name": "ACS-12",
-      "talent": "не указано в источниках",
-      "mods": "не указано в источниках"
+      "talent": "Strained",
+      "mods": "прицел — шанс крита; дуло — крит. урон; магазин — увеличенный; подствольник — шанс крита",
+      "talent_basis": "recommended",
+      "mods_rec": true
      }
     ],
     "spec": "Пулемётчик",
@@ -9542,19 +9851,19 @@
       },
       "gloves": {
        "item": "Overdogs (exotic)",
-       "core": "not stated in sources",
-       "attrs": "not stated in sources"
+       "core": "red (+15% Weapon Damage)",
+       "attrs": "Crit Hit Chance 6%, Crit Hit Damage 12%"
       }
      },
      "weapons": [
       {
        "name": "Sheriff (exotic shotgun)",
-       "mods": "not stated in sources"
+       "mods": "Sheriff Muzzle (+15% Crit Hit Chance, Spearfall exotic mod); other mods: Crit Hit Chance / Crit Hit Damage"
       },
       {
        "name": "ACS-12",
-       "talent": "not stated in sources",
-       "mods": "not stated in sources"
+       "talent": "Strained",
+       "mods": "optic: Crit Hit Chance; muzzle: Crit Hit Damage; magazine: extended; underbarrel: Crit Hit Chance"
       }
      ],
      "spec": "Gunner",
@@ -9752,7 +10061,7 @@
    ]
   }
  },
- "rev": 9,
+ "rev": 10,
  "materials": [
   {
    "en": "Titanium",
