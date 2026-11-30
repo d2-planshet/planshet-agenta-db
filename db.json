@@ -1108,6 +1108,14 @@
    ],
    "slot": "backpack",
    "brand": "Brazos de Arcabuz"
+  },
+  {
+   "n": "The Hollow Man",
+   "slot": "mask",
+   "a": [
+    "the hollow man",
+    "hollow man"
+   ]
   }
  ],
  "weapons": [
@@ -9225,6 +9233,326 @@
    "calc_basis": {
     "wd": "Ядра жёлтые и синее (рюкзак), красных нет → 0%."
    }
+  },
+  {
+   "id": "escalation-striker-lmg",
+   "name": "Striker для Эскалации (пулемёт + Overdogs)",
+   "tier": "A",
+   "role": "Урон",
+   "for": "Эскалация, уровни 1–4, соло и группа",
+   "weapon_type": "LMG",
+   "confidence": "single-source",
+   "req": [
+    {
+     "k": "set",
+     "n": "Striker's Battlegear",
+     "c": 4,
+     "w": 4
+    },
+    {
+     "k": "item",
+     "n": "Overdogs",
+     "w": 1.5
+    },
+    {
+     "k": "item",
+     "n": "The Hollow Man",
+     "w": 1
+    },
+    {
+     "k": "weapon",
+     "n": "GR9",
+     "alt": [
+      "MK46"
+     ],
+     "w": 1.5
+    }
+   ],
+   "cores": "6 красных",
+   "notes": "Пулемёт с Frenzy держит длинную серию огня и стаки Striker, а Overdogs и Reviver Hive дают живучесть.",
+   "src": "",
+   "calc": {
+    "set": 65
+   },
+   "calc_basis": {
+    "set": "Striker: 0,65% × 100 стаков = 65% (нагрудник Striker может поднять предел стаков)"
+   },
+   "detail": {
+    "slots": {
+     "mask": {
+      "item": "The Hollow Man (именная маска)",
+      "core": "не указано в источниках",
+      "attrs": "не указано в источниках"
+     },
+     "backpack": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон",
+      "talent": "Risk Management",
+      "talent_basis": "set"
+     },
+     "chest": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон",
+      "talent": "Press the Advantage",
+      "talent_basis": "set"
+     },
+     "gloves": {
+      "item": "Overdogs (экзотик)",
+      "core": "не указано в источниках",
+      "attrs": "не указано в источниках"
+     },
+     "holster": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон"
+     },
+     "kneepads": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон"
+     }
+    },
+    "weapons": [
+     {
+      "name": "Ручной пулемёт с талантом Frenzy (GR9 или MK46)",
+      "talent": "Frenzy",
+      "talent_basis": "source",
+      "mods": "не указано в источниках"
+     },
+     {
+      "name": "Быстрая штурмовая винтовка",
+      "talent": "не указано в источниках",
+      "mods": "не указано в источниках"
+     }
+    ],
+    "spec": "Пулемётчик",
+    "skills": "Reviver Hive + Decoy или EMP Sticky Bomb",
+    "play": "Стреляй длинными очередями из укрытия, не давай стакам Striker сгорать. Аугмент Echo. Reviver Hive страхует от смерти."
+   },
+   "loadout": {
+    "mask": "item:The Hollow Man",
+    "backpack": "set:Striker's Battlegear",
+    "chest": "set:Striker's Battlegear",
+    "gloves": "item:Overdogs",
+    "holster": "set:Striker's Battlegear",
+    "kneepads": "set:Striker's Battlegear",
+    "primary": "weapon:GR9"
+   },
+   "en": {
+    "name": "Escalation Striker (LMG + Overdogs)",
+    "role": "Damage",
+    "for": "Escalation, Tiers 1–4, solo and group",
+    "cores": "6 red",
+    "notes": "An LMG with Frenzy keeps a long stream of fire and Striker stacks; Overdogs and Reviver Hive add sustain.",
+    "calc_basis": {
+     "set": "Striker: 0.65% × 100 stacks = 65% (the Striker chest can raise the stack cap)"
+    },
+    "detail": {
+     "slots": {
+      "mask": {
+       "item": "The Hollow Man (named mask)",
+       "core": "not stated in sources",
+       "attrs": "not stated in sources"
+      },
+      "backpack": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "chest": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "gloves": {
+       "item": "Overdogs (exotic)",
+       "core": "not stated in sources",
+       "attrs": "not stated in sources"
+      },
+      "holster": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "kneepads": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      }
+     },
+     "weapons": [
+      {
+       "name": "LMG with Frenzy (GR9 or MK46)",
+       "mods": "not stated in sources"
+      },
+      {
+       "name": "Fast assault rifle",
+       "talent": "not stated in sources",
+       "mods": "not stated in sources"
+      }
+     ],
+     "spec": "Gunner",
+     "skills": "Reviver Hive + Decoy or EMP Sticky Bomb",
+     "play": "Fire long bursts from cover and don't let Striker stacks decay. Echo augment. Reviver Hive saves you from deaths."
+    }
+   }
+  },
+  {
+   "id": "sheriff-striker-solo",
+   "name": "Sheriff + Striker (соло)",
+   "tier": "A",
+   "role": "Урон вблизи",
+   "for": "Эскалация, уровни 1–3, соло",
+   "weapon_type": "Shotgun",
+   "confidence": "single-source",
+   "req": [
+    {
+     "k": "set",
+     "n": "Striker's Battlegear",
+     "c": 4,
+     "w": 4
+    },
+    {
+     "k": "item",
+     "n": "Overdogs",
+     "w": 1.5
+    },
+    {
+     "k": "item",
+     "n": "Fox's Prayer",
+     "w": 1
+    },
+    {
+     "k": "weapon",
+     "n": "Sheriff",
+     "w": 2
+    }
+   ],
+   "cores": "6 красных",
+   "notes": "Соло-вариант Striker с дробовиком Sheriff и ACS-12.",
+   "src": "",
+   "calc": {
+    "set": 65
+   },
+   "calc_basis": {
+    "set": "Striker: 0,65% × 100 стаков = 65%"
+   },
+   "detail": {
+    "slots": {
+     "mask": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон"
+     },
+     "backpack": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон",
+      "talent": "Risk Management",
+      "talent_basis": "set"
+     },
+     "chest": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон",
+      "talent": "Press the Advantage",
+      "talent_basis": "set"
+     },
+     "gloves": {
+      "item": "Overdogs (экзотик)",
+      "core": "не указано в источниках",
+      "attrs": "не указано в источниках"
+     },
+     "holster": {
+      "item": "Striker's Battlegear",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон"
+     },
+     "kneepads": {
+      "item": "Fox's Prayer (именные)",
+      "core": "красное",
+      "attrs": "шанс крита или крит. урон"
+     }
+    },
+    "weapons": [
+     {
+      "name": "Sheriff (экзотический дробовик)",
+      "talent": "Autentico",
+      "talent_basis": "exotic",
+      "mods": "не указано в источниках"
+     },
+     {
+      "name": "ACS-12",
+      "talent": "не указано в источниках",
+      "mods": "не указано в источниках"
+     }
+    ],
+    "spec": "Пулемётчик",
+    "skills": "Crusader Ballistic Shield, Decoy, Pulse или Reviver Hive — любые два",
+    "play": "Держись близко к врагам, но не вылезай без щита. ACS-12 быстро набирает стаки Striker, Sheriff добивает."
+   },
+   "loadout": {
+    "mask": "set:Striker's Battlegear",
+    "backpack": "set:Striker's Battlegear",
+    "chest": "set:Striker's Battlegear",
+    "gloves": "item:Overdogs",
+    "holster": "set:Striker's Battlegear",
+    "kneepads": "item:Fox's Prayer",
+    "primary": "weapon:Sheriff",
+    "secondary": "weapon:ACS-12"
+   },
+   "en": {
+    "name": "Sheriff + Striker (solo)",
+    "role": "Close-range damage",
+    "for": "Escalation, Tiers 1–3, solo",
+    "cores": "6 red",
+    "notes": "Solo Striker variant with the Sheriff shotgun and ACS-12.",
+    "calc_basis": {
+     "set": "Striker: 0.65% × 100 stacks = 65%"
+    },
+    "detail": {
+     "slots": {
+      "mask": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "backpack": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "chest": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "holster": {
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "kneepads": {
+       "item": "Fox's Prayer (named)",
+       "core": "red",
+       "attrs": "Crit Hit Chance or Crit Hit Damage"
+      },
+      "gloves": {
+       "item": "Overdogs (exotic)",
+       "core": "not stated in sources",
+       "attrs": "not stated in sources"
+      }
+     },
+     "weapons": [
+      {
+       "name": "Sheriff (exotic shotgun)",
+       "mods": "not stated in sources"
+      },
+      {
+       "name": "ACS-12",
+       "talent": "not stated in sources",
+       "mods": "not stated in sources"
+      }
+     ],
+     "spec": "Gunner",
+     "skills": "Crusader Ballistic Shield, Decoy, Pulse or Reviver Hive — any two",
+     "play": "Stay close but don't push without a shield. ACS-12 builds Striker stacks fast, Sheriff finishes."
+    }
+   }
   }
  ],
  "power": {
@@ -9415,7 +9743,7 @@
    ]
   }
  },
- "rev": 6,
+ "rev": 7,
  "materials": [
   {
    "en": "Titanium",
@@ -10539,7 +10867,7 @@
    "craftable": null,
    "dlc": null,
    "notes_ru": "Вариант Merciless из Ultimate-издания сейчас недоступен",
-   "confidence": "outdated",
+   "confidence": "single-source",
    "ref": [
     "landofgames.ru (undated, old)",
     "gosunoob.com"
@@ -10798,7 +11126,7 @@
    "craftable": null,
    "dlc": null,
    "notes_ru": "Бонус предзаказа; данные 2019–2020",
-   "confidence": "outdated",
+   "confidence": "single-source",
    "ref": [
     "landofgames.ru (undated, old)",
     "gamewatcher.com",
@@ -13140,7 +13468,7 @@
      "ru": "В Rise Up (апрель 2026) пять миссий Escalation менялись каждую неделю по вторникам. Есть ли еженедельная ротация в Spearfall, источники не говорят.",
      "en": "In Rise Up (April 2026), five Escalation missions rotated weekly on Tuesdays. No source says whether weekly rotation remains in Spearfall."
     },
-    "confidence": "outdated",
+    "confidence": "single-source",
     "ref": "ubisoft.com Rise Up post (1 Apr 2026); divgaming.com (26 Nov 2026)"
    },
    {
@@ -13164,7 +13492,7 @@
      "ru": "Для справки: в Rise Up–Into the Dark было 10 тиров на миссию. Нижний тир бесплатный, выше нужна ставка Escalation Tokens. Одна попытка без чекпойнтов, таймер. При вайпе или истечении таймера забег провален, токены сгорают. Ведущий группы платил и получал основную награду. Гайды про «Tier 10» и награды Tier 10 относятся к этой системе и устарели.",
      "en": "For reference: from Rise Up through Into the Dark there were 10 tiers per mission. The lowest was free, higher ones required an Escalation Token wager. One attempt, no checkpoints, a timer. A wipe or timeout failed the run and lost the tokens. The group leader paid and got the main reward. Guides about 'Tier 10' and its rewards refer to this system and are outdated."
     },
-    "confidence": "outdated",
+    "confidence": "single-source",
     "ref": "ubisoft.com Rise Up post (1 Apr 2026); destructoid.com (Y8S2)"
    }
   ],
@@ -13341,9 +13669,18 @@
      "ru": "4pc Striker's Battlegear. Вариант Belstone: маска, рюкзак, кобура, наколенники Striker + нагрудник Everyday Carrier, перчатки свободные. Броневой вариант: маска, нагрудник, кобура, наколенники Striker + рюкзак Memento + перчатки 5.11 Deathgrips.",
      "en": "4pc Striker's Battlegear. Belstone variant: Striker mask, backpack, holster, kneepads + Everyday Carrier chest, gloves free. Armored variant: Striker mask, chest, holster, kneepads + Memento backpack + 5.11 Deathgrips gloves."
     },
-    "weapons": "The Ratel (AR) + sidearm for Ensnare",
-    "skills": "Reviver Hive (+ second skill of choice)",
-    "spec": "Technician (Belstone variant); free choice (Armored variant)",
+    "weapons": {
+     "ru": "The Ratel (AR) + пистолет для Ensnare",
+     "en": "The Ratel (AR) + sidearm for Ensnare"
+    },
+    "skills": {
+     "ru": "Reviver Hive (+ второй навык на выбор)",
+     "en": "Reviver Hive (+ second skill of choice)"
+    },
+    "spec": {
+     "ru": "Техник (вариант с Belstone); любая (броневой вариант)",
+     "en": "Technician (Belstone variant); any (Armored variant)"
+    },
     "db_build_id": "ratel-striker",
     "confidence": "single-source",
     "ref": "xboosty.com (26 Nov 2026)"
@@ -13364,10 +13701,19 @@
      "ru": "Striker's Battlegear (включая нагрудник и рюкзак), перчатки Overdogs, маска The Hollow Man, аугмент Echo.",
      "en": "Striker's Battlegear (including chest and backpack), Overdogs gloves, The Hollow Man mask, Echo augment."
     },
-    "weapons": "LMG with Frenzy + fast AR",
-    "skills": "Reviver Hive + Decoy or EMP Sticky Bomb",
-    "spec": "Gunner",
-    "db_build_id": null,
+    "weapons": {
+     "ru": "Пулемёт с Frenzy + быстрая штурмовая винтовка",
+     "en": "LMG with Frenzy + fast AR"
+    },
+    "skills": {
+     "ru": "Reviver Hive + Decoy или EMP Sticky Bomb",
+     "en": "Reviver Hive + Decoy or EMP Sticky Bomb"
+    },
+    "spec": {
+     "ru": "Пулемётчик",
+     "en": "Gunner"
+    },
+    "db_build_id": "escalation-striker-lmg",
     "confidence": "single-source",
     "ref": "divgaming.com escalation guide (26 Nov 2026; build carried over from Y8S3)"
    },
@@ -13387,9 +13733,18 @@
      "ru": "4pc Concentrated Company, нагрудник Equalizer (безопаснее в матчмейкинге) или Perfect Glass Cannon (+~5% урона в голову, но +60% получаемого урона), два аугмента Paradox, около 60% шанса крита.",
      "en": "4pc Concentrated Company, Equalizer chest (safer in matchmaking) or Perfect Glass Cannon (+~5% headshot damage but +60% damage taken), two Paradox augments, ~60% crit chance."
     },
-    "weapons": "Sheriff or a Frenzy LMG (Pestilence alternative)",
-    "skills": "not listed in source",
-    "spec": "not listed in source",
+    "weapons": {
+     "ru": "Sheriff или пулемёт с Frenzy (вариант — Pestilence)",
+     "en": "Sheriff or a Frenzy LMG (Pestilence alternative)"
+    },
+    "skills": {
+     "ru": "не указано в источниках",
+     "en": "not stated in sources"
+    },
+    "spec": {
+     "ru": "не указано в источниках",
+     "en": "not stated in sources"
+    },
     "db_build_id": "concentrated-company-group",
     "confidence": "single-source",
     "ref": "xboosty.com (26 Nov 2026)"
@@ -13410,9 +13765,18 @@
      "ru": "4pc Aegis (маска, перчатки, кобура, наколенники), нагрудник Palisade Steelworks с Obliterate, рюкзак с Perfect Clutch. Примерно 5,4 млн здоровья и 2,8 млн брони. Альтернатива — Foundry Bulwark с нагрудником Provocator.",
      "en": "4pc Aegis (mask, gloves, holster, kneepads), Palisade Steelworks chest with Obliterate, Perfect Clutch backpack. About 5.4M health and 2.8M armor. Alternative: Foundry Bulwark with Provocator chest."
     },
-    "weapons": "The Apartment + Underboss (SMGs)",
-    "skills": "Striker Ballistic Shield + Defender Drone",
-    "spec": "Firewall",
+    "weapons": {
+     "ru": "The Apartment + Underboss (ПП)",
+     "en": "The Apartment + Underboss (SMGs)"
+    },
+    "skills": {
+     "ru": "Striker Ballistic Shield + Defender Drone",
+     "en": "Striker Ballistic Shield + Defender Drone"
+    },
+    "spec": {
+     "ru": "Firewall",
+     "en": "Firewall"
+    },
     "db_build_id": "aegis-tank",
     "confidence": "single-source",
     "ref": "xboosty.com (26 Nov 2026)"
@@ -13433,9 +13797,18 @@
      "ru": "Набор Future Initiative, рюкзак The Setup, аугмент Atomize. Future Initiative маска, нагрудник, кобура и наколенники, рюкзак Alps Summit Armament, перчатки BTSU Datagloves, всё на жёлтых ядрах.",
      "en": "Future Initiative set, The Setup backpack, Atomize augment."
     },
-    "weapons": "Scorpio + Lefty",
-    "skills": "Reinforcer Chem Launcher + Restorer Hive",
-    "spec": "Survivalist",
+    "weapons": {
+     "ru": "Scorpio + Lefty",
+     "en": "Scorpio + Lefty"
+    },
+    "skills": {
+     "ru": "Reinforcer Chem Launcher + Restorer Hive",
+     "en": "Reinforcer Chem Launcher + Restorer Hive"
+    },
+    "spec": {
+     "ru": "Выживший",
+     "en": "Survivalist"
+    },
     "db_build_id": "future-initiative-healer",
     "confidence": "confirmed",
     "ref": "divgaming.com (26 Nov 2026); grindout.com (undated)"
@@ -13456,9 +13829,18 @@
      "ru": "4pc Field General (рюкзак, нагрудник, перчатки, кобура), маска Forward Observer, наколенники Fox's Prayer (по базе калькулятора).",
      "en": "4pc Field General (backpack, chest, gloves, holster), Forward Observer mask, Fox's Prayer kneepads (per the calculator database)."
     },
-    "weapons": "Vertigo + UIC15 MOD2",
-    "skills": "not confirmed",
-    "spec": "not confirmed",
+    "weapons": {
+     "ru": "Vertigo + UIC15 MOD2",
+     "en": "Vertigo + UIC15 MOD2"
+    },
+    "skills": {
+     "ru": "не подтверждено",
+     "en": "not confirmed"
+    },
+    "spec": {
+     "ru": "не подтверждено",
+     "en": "not confirmed"
+    },
     "db_build_id": "field-general-support",
     "confidence": "single-source",
     "ref": "xboosty.com (26 Nov 2026); shd.gg (27 Nov 2026, via db.json)"
@@ -13479,9 +13861,18 @@
      "ru": "Маска Tinkerer, рюкзак, нагрудник, кобура и наколенники Tipping Scales на красных ядрах, перчатки Contractor's Gloves (красное ядро).",
      "en": "Tinkerer mask; Red Core Tipping Scales backpack, chest, holster and kneepads; Red Core Contractor's Gloves."
     },
-    "weapons": "Two GR9 or MK46 (one Frenzy, one Fast Hands)",
-    "skills": "Defender Drone, Decoy, Reviver Hive, Banshee Pulse (pick two)",
-    "spec": "Gunner",
+    "weapons": {
+     "ru": "Два GR9 или MK46 (один с Frenzy, второй с Fast Hands)",
+     "en": "Two GR9 or MK46 (one Frenzy, one Fast Hands)"
+    },
+    "skills": {
+     "ru": "Defender Drone, Decoy, Reviver Hive, Banshee Pulse — любые два",
+     "en": "Defender Drone, Decoy, Reviver Hive, Banshee Pulse (pick two)"
+    },
+    "spec": {
+     "ru": "Пулемётчик",
+     "en": "Gunner"
+    },
     "db_build_id": "tipping-scales-tinkerer-lmg",
     "confidence": "single-source",
     "ref": "grindout.com escalation builds bundle (undated, likely pre-Spearfall)"
@@ -13502,10 +13893,19 @@
      "ru": "Маска, рюкзак, нагрудник и кобура Striker на красных ядрах, перчатки Overdogs, наколенники Fox's Prayer (красное ядро).",
      "en": "Red Core Striker mask, backpack, chest and holster; Overdogs gloves; Red Core Fox's Prayer kneepads."
     },
-    "weapons": "Sheriff + ACS-12",
-    "skills": "Crusader Ballistic Shield, Decoy, Pulse, Reviver Hive (pick two)",
-    "spec": "Gunner",
-    "db_build_id": null,
+    "weapons": {
+     "ru": "Sheriff + ACS-12",
+     "en": "Sheriff + ACS-12"
+    },
+    "skills": {
+     "ru": "Crusader Ballistic Shield, Decoy, Pulse, Reviver Hive — любые два",
+     "en": "Crusader Ballistic Shield, Decoy, Pulse, Reviver Hive (pick two)"
+    },
+    "spec": {
+     "ru": "Пулемётчик",
+     "en": "Gunner"
+    },
+    "db_build_id": "sheriff-striker-solo",
     "confidence": "single-source",
     "ref": "grindout.com escalation builds bundle (undated, likely pre-Spearfall)"
    },
@@ -13525,9 +13925,18 @@
      "ru": "Spearfall-вариант из базы: маска Vile, рюкзак Electrique, 4pc Eclipse Protocol.",
      "en": "Spearfall variant in the db: Vile mask, Electrique backpack, 4pc Eclipse Protocol."
     },
-    "weapons": "Scorpio + Lefty; Iron Lung + Lefty (Spearfall db variant)",
-    "skills": "Riot Foam Chem Launcher + Jammer Pulse",
-    "spec": "Survivalist",
+    "weapons": {
+     "ru": "Scorpio + Lefty; Iron Lung + Lefty (вариант Spearfall)",
+     "en": "Scorpio + Lefty; Iron Lung + Lefty (Spearfall variant)"
+    },
+    "skills": {
+     "ru": "Riot Foam Chem Launcher + Jammer Pulse",
+     "en": "Riot Foam Chem Launcher + Jammer Pulse"
+    },
+    "spec": {
+     "ru": "Выживший",
+     "en": "Survivalist"
+    },
     "db_build_id": "eclipse-status",
     "confidence": "single-source",
     "ref": "grindout.com (undated); ubisoft.com (Yellow Core mechanics, 12 Nov 2026)"
